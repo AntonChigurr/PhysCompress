@@ -1,6 +1,41 @@
 module
 
-public import PhysCompress.NonVacuity
+import all PhysCompress.Geometry
+import all PhysCompress.Certificates
+import all PhysCompress.NonVacuity
+import all PhysCompress.ExactScalarExtrema
+import all PhysCompress.Perturbations
+import all PhysCompress.MasslessExtrema
+import all PhysCompress.RobustCertificate
+import all PhysCompress.ExponentialExtrema
+import all PhysCompress.MassiveExtrema
+public import PhysCompress.ExtremaWitnesses
+import all PhysCompress.ExtremaWitnesses
+meta import Lean
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let root := `PhysCompress
+  let owners := env.header.moduleNames
+  for owner in owners do
+    if root.isPrefixOf owner then
+      logInfo m!"PHYS-MODULE {owner}"
+  let mut entries : Array (Name × Name) := #[]
+  for (name, info) in env.constants.toList do
+    let owner := match env.getModuleIdxFor? name with
+      | some idx => owners[idx.toNat]!
+      | none => env.mainModule
+    if root.isPrefixOf owner then
+      if info.isAxiom then
+        throwError "project-owned unproved declaration {name} in {owner}"
+      if info.isTheorem then
+        entries := entries.push (name, owner)
+  for (name, owner) in entries.qsort (fun a b => a.1.quickLt b.1) do
+    let dependencies ← collectAxioms name
+    unless dependencies.all (fun n => n == `propext || n == `Classical.choice || n == `Quot.sound) do
+      throwError "unexpected kernel dependency for {name}: {dependencies}"
+    logInfo m!"PHYS-THEOREM {owner} {name} [{String.intercalate ", " (dependencies.toList.map Name.toString)}]"
 
 #print axioms PhysCompress.minkowski_signature
 #print axioms PhysCompress.lightCone_coordinates

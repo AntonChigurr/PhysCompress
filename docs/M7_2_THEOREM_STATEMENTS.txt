@@ -1,0 +1,2491 @@
+theorem PhysCompress.square_interval_bounds : ∀ (d h e : Real)
+  (he : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e) h),
+  And
+    (@LE.le.{0} Real Real.instLE
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@Max.max.{0} Real Real.instMax (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@abs.{0} Real Real.lattice Real.instAddGroup d) h))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) d e)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+    (@LE.le.{0} Real Real.instLE
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) d e)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (@abs.{0} Real Real.lattice Real.instAddGroup d) h)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) :=
+⋯
+PhysCompress.square_interval_bounds : ∀ (d h e : Real)
+  (he : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e) h),
+  And
+    (@LE.le.{0} Real Real.instLE
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@Max.max.{0} Real Real.instMax (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@abs.{0} Real Real.lattice Real.instAddGroup d) h))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) d e)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+    (@LE.le.{0} Real Real.instLE
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) d e)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (@abs.{0} Real Real.lattice Real.instAddGroup d) h)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+theorem PhysCompress.square_interval_min : ∀ (d h : Real)
+  (hh : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) h),
+  @Exists.{1} Real fun (e : Real) =>
+    And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e) h)
+      (@Eq.{1} Real
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) d e)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@Max.max.{0} Real Real.instMax (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@abs.{0} Real Real.lattice Real.instAddGroup d) h))
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) :=
+⋯
+PhysCompress.square_interval_min : ∀ (d h : Real)
+  (hh : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) h),
+  @Exists.{1} Real fun (e : Real) =>
+    And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e) h)
+      (@Eq.{1} Real
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) d e)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@Max.max.{0} Real Real.instMax (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@abs.{0} Real Real.lattice Real.instAddGroup d) h))
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+theorem PhysCompress.square_interval_max : ∀ (d h : Real)
+  (hh : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) h),
+  @Exists.{1} Real fun (e : Real) =>
+    And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e) h)
+      (@Eq.{1} Real
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) d e)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (@abs.{0} Real Real.lattice Real.instAddGroup d) h)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) :=
+⋯
+PhysCompress.square_interval_max : ∀ (d h : Real)
+  (hh : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) h),
+  @Exists.{1} Real fun (e : Real) =>
+    And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e) h)
+      (@Eq.{1} Real
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) d e)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (@abs.{0} Real Real.lattice Real.instAddGroup d) h)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+theorem PhysCompress.interval_difference : ∀ (a b e : Real)
+  (ha : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) a)
+  (hb : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b),
+  Iff
+    (@Exists.{1} Real fun (u : Real) =>
+      @Exists.{1} Real fun (v : Real) =>
+        And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) a)
+          (And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) b)
+            (@Eq.{1} Real (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) u v) e)))
+    (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e)
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) a b)) :=
+⋯
+PhysCompress.interval_difference : ∀ (a b e : Real)
+  (ha : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) a)
+  (hb : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) b),
+  Iff
+    (@Exists.{1} Real fun (u : Real) =>
+      @Exists.{1} Real fun (v : Real) =>
+        And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) a)
+          (And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) b)
+            (@Eq.{1} Real (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) u v) e)))
+    (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e)
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) a b))
+theorem PhysCompress.square_extrema_dominance : ∀ (d h : Real),
+  @LE.le.{0} Real Real.instLE
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) d
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (@abs.{0} Real Real.lattice Real.instAddGroup d) h)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@Max.max.{0} Real Real.instMax (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@abs.{0} Real Real.lattice Real.instAddGroup d) h))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) :=
+⋯
+PhysCompress.square_extrema_dominance : ∀ (d h : Real),
+  @LE.le.{0} Real Real.instLE
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@OfNat.ofNat.{0} Real (nat_lit 2)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) d
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (@abs.{0} Real Real.lattice Real.instAddGroup d) h)
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@Max.max.{0} Real Real.instMax (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@abs.{0} Real Real.lattice Real.instAddGroup d) h))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+def PhysCompress.expCurve : (α β t : Real) → Real :=
+fun (α β t : Real) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) α (Real.exp t))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) β
+      (Real.exp (@Neg.neg.{0} Real Real.instNeg t)))
+def PhysCompress.clip : (x l h : Real) → Real :=
+fun (x l h : Real) => @Max.max.{0} Real Real.instMax l (@Min.min.{0} Real Real.instMin h x)
+def PhysCompress.expArgmin : (α β l h : Real) → Real :=
+fun (α β l h : Real) =>
+  @ite.{1} Real (@Eq.{1} Real α (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (Real.decidableEq α (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) h
+    (@ite.{1} Real (@Eq.{1} Real β (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (Real.decidableEq β (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) l
+      (PhysCompress.clip
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (Real.log
+            (@HDiv.hDiv.{0, 0, 0} Real Real Real
+              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) β α))
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.expArgmin._proof_1)))
+        l h))
+theorem PhysCompress.exp_curve_difference : ∀ (α β x y : Real),
+  @Eq.{1} Real
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.expCurve α β y)
+      (PhysCompress.expCurve α β x))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (Real.exp y) (Real.exp x))
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) α
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) β
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (Real.exp x) (Real.exp y))))) :=
+⋯
+PhysCompress.exp_curve_difference : ∀ (α β x y : Real),
+  @Eq.{1} Real
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.expCurve α β y)
+      (PhysCompress.expCurve α β x))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (Real.exp y) (Real.exp x))
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) α
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) β
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (Real.exp x) (Real.exp y)))))
+theorem PhysCompress.exp_curve_increasing_step : ∀ (α β x y : Real) (hxy : @LE.le.{0} Real Real.instLE x y)
+  (h :
+    @LE.le.{0} Real Real.instLE β
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) α
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (Real.exp x) (Real.exp y)))),
+  @LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β x) (PhysCompress.expCurve α β y) :=
+⋯
+PhysCompress.exp_curve_increasing_step : ∀ (α β x y : Real) (hxy : @LE.le.{0} Real Real.instLE x y)
+  (h :
+    @LE.le.{0} Real Real.instLE β
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) α
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (Real.exp x) (Real.exp y)))),
+  @LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β x) (PhysCompress.expCurve α β y)
+theorem PhysCompress.exp_curve_decreasing_step : ∀ (α β x y : Real) (hxy : @LE.le.{0} Real Real.instLE x y)
+  (h :
+    @LE.le.{0} Real Real.instLE
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) α
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (Real.exp x) (Real.exp y)))
+      β),
+  @LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β y) (PhysCompress.expCurve α β x) :=
+⋯
+PhysCompress.exp_curve_decreasing_step : ∀ (α β x y : Real) (hxy : @LE.le.{0} Real Real.instLE x y)
+  (h :
+    @LE.le.{0} Real Real.instLE
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) α
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (Real.exp x) (Real.exp y)))
+      β),
+  @LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β y) (PhysCompress.expCurve α β x)
+theorem PhysCompress.exp_curve_endpoint : ∀ (α β l h t : Real)
+  (hα : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) α)
+  (hlt : @LE.le.{0} Real Real.instLE l t) (hth : @LE.le.{0} Real Real.instLE t h),
+  Or (@LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β t) (PhysCompress.expCurve α β l))
+    (@LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β t) (PhysCompress.expCurve α β h)) :=
+⋯
+PhysCompress.exp_curve_endpoint : ∀ (α β l h t : Real)
+  (hα : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) α)
+  (hlt : @LE.le.{0} Real Real.instLE l t) (hth : @LE.le.{0} Real Real.instLE t h),
+  Or (@LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β t) (PhysCompress.expCurve α β l))
+    (@LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β t) (PhysCompress.expCurve α β h))
+theorem PhysCompress.clipped_stationary_minimum : ∀ (α β l h : Real)
+  (hα : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) α)
+  (hβ : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) β)
+  (hlh : @LE.le.{0} Real Real.instLE l h),
+  have z : Real :=
+    PhysCompress.clip
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (Real.log
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            β α))
+        (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+      l h;
+  And (@LE.le.{0} Real Real.instLE l z)
+    (And (@LE.le.{0} Real Real.instLE z h)
+      (∀ (t : Real),
+        @LE.le.{0} Real Real.instLE l t →
+          @LE.le.{0} Real Real.instLE t h →
+            @LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β z) (PhysCompress.expCurve α β t))) :=
+⋯
+PhysCompress.clipped_stationary_minimum : ∀ (α β l h : Real)
+  (hα : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) α)
+  (hβ : @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) β)
+  (hlh : @LE.le.{0} Real Real.instLE l h),
+  have z : Real :=
+    PhysCompress.clip
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (Real.log
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            β α))
+        (@OfNat.ofNat.{0} Real (nat_lit 2)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+      l h;
+  And (@LE.le.{0} Real Real.instLE l z)
+    (And (@LE.le.{0} Real Real.instLE z h)
+      (∀ (t : Real),
+        @LE.le.{0} Real Real.instLE l t →
+          @LE.le.{0} Real Real.instLE t h →
+            @LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β z) (PhysCompress.expCurve α β t)))
+theorem PhysCompress.exp_argmin_spec : ∀ (α β l h : Real)
+  (hα : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) α)
+  (hβ : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) β)
+  (hlh : @LE.le.{0} Real Real.instLE l h),
+  have z : Real := PhysCompress.expArgmin α β l h;
+  And (@LE.le.{0} Real Real.instLE l z)
+    (And (@LE.le.{0} Real Real.instLE z h)
+      (∀ (t : Real),
+        @LE.le.{0} Real Real.instLE l t →
+          @LE.le.{0} Real Real.instLE t h →
+            @LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β z) (PhysCompress.expCurve α β t))) :=
+⋯
+PhysCompress.exp_argmin_spec : ∀ (α β l h : Real)
+  (hα : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) α)
+  (hβ : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) β)
+  (hlh : @LE.le.{0} Real Real.instLE l h),
+  have z : Real := PhysCompress.expArgmin α β l h;
+  And (@LE.le.{0} Real Real.instLE l z)
+    (And (@LE.le.{0} Real Real.instLE z h)
+      (∀ (t : Real),
+        @LE.le.{0} Real Real.instLE l t →
+          @LE.le.{0} Real Real.instLE t h →
+            @LE.le.{0} Real Real.instLE (PhysCompress.expCurve α β z) (PhysCompress.expCurve α β t)))
+def PhysCompress.ExtremaWitnesses.probe : PhysCompress.ChartParticle :=
+PhysCompress.ChartParticle.mk (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (Real.log
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def PhysCompress.ExtremaWitnesses.anchor : PhysCompress.ChartParticle :=
+PhysCompress.ChartParticle.mk (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def PhysCompress.ExtremaWitnesses.upperShift : PhysCompress.Perturbation :=
+PhysCompress.Perturbation.mk
+  (Real.log
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def PhysCompress.ExtremaWitnesses.lowerShift : PhysCompress.Perturbation :=
+PhysCompress.Perturbation.mk
+  (@Neg.neg.{0} Real Real.instNeg
+    (Real.log
+      (@OfNat.ofNat.{0} Real (nat_lit 2)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1))))
+  (@Neg.neg.{0} Real Real.instNeg
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 2)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1))))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+theorem PhysCompress.ExtremaWitnesses.witness_log_two_pos : @LT.lt.{0} Real Real.instLT
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))) :=
+⋯
+PhysCompress.ExtremaWitnesses.witness_log_two_pos : @LT.lt.{0} Real Real.instLT
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (Real.log
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+theorem PhysCompress.ExtremaWitnesses.witness_exp_two : @Eq.{1} Real
+  (Real.exp
+    (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))))
+  (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)) :=
+⋯
+PhysCompress.ExtremaWitnesses.witness_exp_two : @Eq.{1} Real
+  (Real.exp
+    (Real.log
+      (@OfNat.ofNat.{0} Real (nat_lit 2)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))))
+  (@OfNat.ofNat.{0} Real (nat_lit 2)
+    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+theorem PhysCompress.ExtremaWitnesses.probe_valid : And
+  (PhysCompress.ChartParticle.Valid PhysCompress.ExtremaWitnesses.probe)
+  (PhysCompress.ChartParticle.Valid PhysCompress.ExtremaWitnesses.anchor) :=
+⋯
+PhysCompress.ExtremaWitnesses.probe_valid : And (PhysCompress.ChartParticle.Valid PhysCompress.ExtremaWitnesses.probe)
+  (PhysCompress.ChartParticle.Valid PhysCompress.ExtremaWitnesses.anchor)
+theorem PhysCompress.ExtremaWitnesses.probe_shifts : And
+  (PhysCompress.ChartParticle.Admits PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.upperShift)
+  (And (PhysCompress.ChartParticle.Admits PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.lowerShift)
+    (And
+      (@Ne.{1} Real (PhysCompress.Perturbation.energy PhysCompress.ExtremaWitnesses.upperShift)
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Ne.{1} Real (PhysCompress.Perturbation.x PhysCompress.ExtremaWitnesses.upperShift)
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))) :=
+⋯
+PhysCompress.ExtremaWitnesses.probe_shifts : And
+  (PhysCompress.ChartParticle.Admits PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.upperShift)
+  (And (PhysCompress.ChartParticle.Admits PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.lowerShift)
+    (And
+      (@Ne.{1} Real (PhysCompress.Perturbation.energy PhysCompress.ExtremaWitnesses.upperShift)
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Ne.{1} Real (PhysCompress.Perturbation.x PhysCompress.ExtremaWitnesses.upperShift)
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))))
+theorem PhysCompress.ExtremaWitnesses.probe_exact_values : And
+  (@Eq.{1} Real (PhysCompress.nullReference PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+  (And
+    (@Eq.{1} Real (PhysCompress.nullMaximum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 9) (@instOfNatAtLeastTwo.{0} Real (nat_lit 9) Real.instNatCast ⋯))
+        (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))))
+    (@Eq.{1} Real (PhysCompress.nullMinimum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 8) (@instOfNatAtLeastTwo.{0} Real (nat_lit 8) Real.instNatCast ⋯))))) :=
+⋯
+PhysCompress.ExtremaWitnesses.probe_exact_values : And
+  (@Eq.{1} Real (PhysCompress.nullReference PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+  (And
+    (@Eq.{1} Real (PhysCompress.nullMaximum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 9)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 9) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 2)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))))
+    (@Eq.{1} Real (PhysCompress.nullMinimum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 8)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 8) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6))))))))))
+theorem PhysCompress.ExtremaWitnesses.probe_exact_attainment : And
+  (@Eq.{1} Real
+    (PhysCompress.nullPairSq PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor
+      PhysCompress.ExtremaWitnesses.upperShift PhysCompress.unchanged)
+    (PhysCompress.nullMaximum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor))
+  (And
+    (@Eq.{1} Real
+      (PhysCompress.nullPairSq PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor
+        PhysCompress.ExtremaWitnesses.lowerShift PhysCompress.unchanged)
+      (PhysCompress.nullMinimum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor))
+    (And
+      (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (PhysCompress.nullMaximum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+          (PhysCompress.nullReference PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)))
+      (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (PhysCompress.nullReference PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+          (PhysCompress.nullMinimum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor))))) :=
+⋯
+PhysCompress.ExtremaWitnesses.probe_exact_attainment : And
+  (@Eq.{1} Real
+    (PhysCompress.nullPairSq PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor
+      PhysCompress.ExtremaWitnesses.upperShift PhysCompress.unchanged)
+    (PhysCompress.nullMaximum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor))
+  (And
+    (@Eq.{1} Real
+      (PhysCompress.nullPairSq PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor
+        PhysCompress.ExtremaWitnesses.lowerShift PhysCompress.unchanged)
+      (PhysCompress.nullMinimum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor))
+    (And
+      (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (PhysCompress.nullMaximum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+          (PhysCompress.nullReference PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)))
+      (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (PhysCompress.nullReference PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)
+          (PhysCompress.nullMinimum PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor)))))
+theorem PhysCompress.ExtremaWitnesses.probe_accepted_and_rejected : And
+  (PhysCompress.NullRobust PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 7) (@instOfNatAtLeastTwo.{0} Real (nat_lit 7) Real.instNatCast ⋯))
+      (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))))
+  (Not
+    (PhysCompress.NullRobust PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))) :=
+⋯
+PhysCompress.ExtremaWitnesses.probe_accepted_and_rejected : And
+  (PhysCompress.NullRobust PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 7)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 7) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5)))))))
+      (@OfNat.ofNat.{0} Real (nat_lit 2)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))))
+  (Not
+    (PhysCompress.NullRobust PhysCompress.ExtremaWitnesses.probe PhysCompress.ExtremaWitnesses.anchor
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+def PhysCompress.ExtremaWitnesses.fullProbe : PhysCompress.ChartParticle :=
+PhysCompress.ChartParticle.mk (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (Real.log
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+def PhysCompress.ExtremaWitnesses.fullAnchor : PhysCompress.ChartParticle :=
+PhysCompress.ChartParticle.mk (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (Real.log
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1)))
+theorem PhysCompress.ExtremaWitnesses.all_positive_radii : And
+  (And
+    (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.ChartParticle.r PhysCompress.ExtremaWitnesses.fullProbe))
+    (And
+      (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (PhysCompress.ChartParticle.a PhysCompress.ExtremaWitnesses.fullProbe))
+      (And
+        (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (PhysCompress.ChartParticle.b PhysCompress.ExtremaWitnesses.fullProbe))
+        (And
+          (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+            (PhysCompress.ChartParticle.r PhysCompress.ExtremaWitnesses.fullAnchor))
+          (And
+            (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (PhysCompress.ChartParticle.a PhysCompress.ExtremaWitnesses.fullAnchor))
+            (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (PhysCompress.ChartParticle.b PhysCompress.ExtremaWitnesses.fullAnchor)))))))
+  (And
+    (PhysCompress.NullRobust PhysCompress.ExtremaWitnesses.fullProbe PhysCompress.ExtremaWitnesses.fullAnchor
+      (@OfNat.ofNat.{0} Real (nat_lit 19) (@instOfNatAtLeastTwo.{0} Real (nat_lit 19) Real.instNatCast ⋯)))
+    (Not
+      (PhysCompress.NullRobust PhysCompress.ExtremaWitnesses.fullProbe PhysCompress.ExtremaWitnesses.fullAnchor
+        (@OfNat.ofNat.{0} Real (nat_lit 18) (@instOfNatAtLeastTwo.{0} Real (nat_lit 18) Real.instNatCast ⋯))))) :=
+⋯
+PhysCompress.ExtremaWitnesses.all_positive_radii : And
+  (And
+    (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.ChartParticle.r PhysCompress.ExtremaWitnesses.fullProbe))
+    (And
+      (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (PhysCompress.ChartParticle.a PhysCompress.ExtremaWitnesses.fullProbe))
+      (And
+        (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (PhysCompress.ChartParticle.b PhysCompress.ExtremaWitnesses.fullProbe))
+        (And
+          (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+            (PhysCompress.ChartParticle.r PhysCompress.ExtremaWitnesses.fullAnchor))
+          (And
+            (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (PhysCompress.ChartParticle.a PhysCompress.ExtremaWitnesses.fullAnchor))
+            (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (PhysCompress.ChartParticle.b PhysCompress.ExtremaWitnesses.fullAnchor)))))))
+  (And
+    (PhysCompress.NullRobust PhysCompress.ExtremaWitnesses.fullProbe PhysCompress.ExtremaWitnesses.fullAnchor
+      (@OfNat.ofNat.{0} Real (nat_lit 19)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 19) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 18) (instOfNatNat (nat_lit 18)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 17) (instOfNatNat (nat_lit 17))))))))
+    (Not
+      (PhysCompress.NullRobust PhysCompress.ExtremaWitnesses.fullProbe PhysCompress.ExtremaWitnesses.fullAnchor
+        (@OfNat.ofNat.{0} Real (nat_lit 18)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 18) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 17) (instOfNatNat (nat_lit 17)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16))))))))))
+def PhysCompress.ExtremaWitnesses.axial : (r a : Real) → PhysCompress.ChartParticle :=
+fun (r a : Real) =>
+  PhysCompress.ChartParticle.mk (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) r a
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+theorem PhysCompress.ExtremaWitnesses.exact_collinearity : And
+  (@Eq.{1} Real
+    (PhysCompress.nullReference
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+  (PhysCompress.NullRobust
+    (PhysCompress.ExtremaWitnesses.axial
+      (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (PhysCompress.ExtremaWitnesses.axial (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) :=
+⋯
+PhysCompress.ExtremaWitnesses.exact_collinearity : And
+  (@Eq.{1} Real
+    (PhysCompress.nullReference
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+  (PhysCompress.NullRobust
+    (PhysCompress.ExtremaWitnesses.axial
+      (Real.log
+        (@OfNat.ofNat.{0} Real (nat_lit 2)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (PhysCompress.ExtremaWitnesses.axial (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+theorem PhysCompress.ExtremaWitnesses.collinear_positive_angular_fails : ∀ (ε : Real),
+  And
+    (@Eq.{1} Real
+      (PhysCompress.referenceAngular
+        (PhysCompress.ExtremaWitnesses.axial
+          (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+            (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))))
+        (PhysCompress.ExtremaWitnesses.axial (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (Not
+      (PhysCompress.NullRobust
+        (PhysCompress.ExtremaWitnesses.axial
+          (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+            (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))))
+        (PhysCompress.ExtremaWitnesses.axial (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+        ε)) :=
+⋯
+PhysCompress.ExtremaWitnesses.collinear_positive_angular_fails : ∀ (ε : Real),
+  And
+    (@Eq.{1} Real
+      (PhysCompress.referenceAngular
+        (PhysCompress.ExtremaWitnesses.axial
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 2)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+            (@OfNat.ofNat.{0} Real (nat_lit 2)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))))
+        (PhysCompress.ExtremaWitnesses.axial (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (Not
+      (PhysCompress.NullRobust
+        (PhysCompress.ExtremaWitnesses.axial
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 2)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+            (@OfNat.ofNat.{0} Real (nat_lit 2)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))))
+        (PhysCompress.ExtremaWitnesses.axial (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+        ε))
+def PhysCompress.ExtremaWitnesses.near : (x : Real) → PhysCompress.ChartParticle :=
+fun (x : Real) =>
+  PhysCompress.ChartParticle.mk
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.ExtremaWitnesses.probe._proof_1))
+    x (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+theorem PhysCompress.ExtremaWitnesses.near_collinear_massive : And
+  (@Eq.{1} Real
+    (PhysCompress.referenceAngular
+      (PhysCompress.ExtremaWitnesses.near
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯))))
+      (PhysCompress.ExtremaWitnesses.near (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 10000) (@instOfNatAtLeastTwo.{0} Real (nat_lit 10000) Real.instNatCast ⋯))))
+  (And
+    (@Eq.{1} Real
+      (PhysCompress.massivePairSq
+        (PhysCompress.ExtremaWitnesses.near
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+            (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯))))
+        (PhysCompress.ExtremaWitnesses.near (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) PhysCompress.unchanged
+        PhysCompress.unchanged)
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 5001) (@instOfNatAtLeastTwo.{0} Real (nat_lit 5001) Real.instNatCast ⋯))
+        (@OfNat.ofNat.{0} Real (nat_lit 2500) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2500) Real.instNatCast ⋯))))
+    (And
+      (@Eq.{1} Real
+        (PhysCompress.minkowski
+          (PhysCompress.reconstruct
+            (PhysCompress.ExtremaWitnesses.near
+              (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯))))
+            PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+          (PhysCompress.reconstruct
+            (PhysCompress.ExtremaWitnesses.near
+              (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯))))
+            PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+      (And
+        (@Eq.{1} Real
+          (PhysCompress.minkowski
+            (PhysCompress.reconstruct
+              (PhysCompress.ExtremaWitnesses.near
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+            (PhysCompress.reconstruct
+              (PhysCompress.ExtremaWitnesses.near
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+        (And
+          (@Ne.{1} Real
+            (PhysCompress.FourMomentum.px
+              (PhysCompress.reconstruct
+                (PhysCompress.ExtremaWitnesses.near
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                    (@OfNat.ofNat.{0} Real (nat_lit 100)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯))))
+                PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+          (@Ne.{1} Real
+            (PhysCompress.FourMomentum.pz
+              (PhysCompress.reconstruct
+                (PhysCompress.ExtremaWitnesses.near
+                  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+                PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))))) :=
+⋯
+PhysCompress.ExtremaWitnesses.near_collinear_massive : And
+  (@Eq.{1} Real
+    (PhysCompress.referenceAngular
+      (PhysCompress.ExtremaWitnesses.near
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@OfNat.ofNat.{0} Real (nat_lit 100)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99) (instOfNatNat (nat_lit 99)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 98) (instOfNatNat (nat_lit 98)))))))))
+      (PhysCompress.ExtremaWitnesses.near (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 10000)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 10000) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 9999) (instOfNatNat (nat_lit 9999)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 9998) (instOfNatNat (nat_lit 9998)))))))))
+  (And
+    (@Eq.{1} Real
+      (PhysCompress.massivePairSq
+        (PhysCompress.ExtremaWitnesses.near
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+            (@OfNat.ofNat.{0} Real (nat_lit 100)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99) (instOfNatNat (nat_lit 99)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 98) (instOfNatNat (nat_lit 98)))))))))
+        (PhysCompress.ExtremaWitnesses.near (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) PhysCompress.unchanged
+        PhysCompress.unchanged)
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 5001)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 5001) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 5000) (instOfNatNat (nat_lit 5000)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 4999) (instOfNatNat (nat_lit 4999)))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 2500)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2500) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2499) (instOfNatNat (nat_lit 2499)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2498) (instOfNatNat (nat_lit 2498)))))))))
+    (And
+      (@Eq.{1} Real
+        (PhysCompress.minkowski
+          (PhysCompress.reconstruct
+            (PhysCompress.ExtremaWitnesses.near
+              (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                (@OfNat.ofNat.{0} Real (nat_lit 100)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99) (instOfNatNat (nat_lit 99)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 98) (instOfNatNat (nat_lit 98)))))))))
+            PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+          (PhysCompress.reconstruct
+            (PhysCompress.ExtremaWitnesses.near
+              (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                (@OfNat.ofNat.{0} Real (nat_lit 100)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99) (instOfNatNat (nat_lit 99)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 98) (instOfNatNat (nat_lit 98)))))))))
+            PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+      (And
+        (@Eq.{1} Real
+          (PhysCompress.minkowski
+            (PhysCompress.reconstruct
+              (PhysCompress.ExtremaWitnesses.near
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+            (PhysCompress.reconstruct
+              (PhysCompress.ExtremaWitnesses.near
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+        (And
+          (@Ne.{1} Real
+            (PhysCompress.FourMomentum.px
+              (PhysCompress.reconstruct
+                (PhysCompress.ExtremaWitnesses.near
+                  (@HDiv.hDiv.{0, 0, 0} Real Real Real
+                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                    (@OfNat.ofNat.{0} Real (nat_lit 100)
+                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast
+                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 99) (instOfNatNat (nat_lit 99)))
+                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 98) (instOfNatNat (nat_lit 98)))))))))
+                PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+          (@Ne.{1} Real
+            (PhysCompress.FourMomentum.pz
+              (PhysCompress.reconstruct
+                (PhysCompress.ExtremaWitnesses.near
+                  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+                PhysCompress.unchanged (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))))))
+theorem PhysCompress.ExtremaWitnesses.witness_log_four_eq : @Eq.{1} Real
+  (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+    (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))) :=
+⋯
+PhysCompress.ExtremaWitnesses.witness_log_four_eq : @Eq.{1} Real
+  (Real.log
+    (@OfNat.ofNat.{0} Real (nat_lit 4)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (Real.log
+      (@OfNat.ofNat.{0} Real (nat_lit 2)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+    (Real.log
+      (@OfNat.ofNat.{0} Real (nat_lit 2)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))))
+theorem PhysCompress.ExtremaWitnesses.witness_exp_four : @Eq.{1} Real
+  (Real.exp
+    (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯))))
+  (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)) :=
+⋯
+PhysCompress.ExtremaWitnesses.witness_exp_four : @Eq.{1} Real
+  (Real.exp
+    (Real.log
+      (@OfNat.ofNat.{0} Real (nat_lit 4)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))
+  (@OfNat.ofNat.{0} Real (nat_lit 4)
+    (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))
+theorem PhysCompress.ExtremaWitnesses.axial_massive_valid : And
+  (PhysCompress.ChartParticle.Valid
+    (PhysCompress.ExtremaWitnesses.axial
+      (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+  (PhysCompress.ChartParticle.Valid
+    (PhysCompress.ExtremaWitnesses.axial
+      (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))) :=
+⋯
+PhysCompress.ExtremaWitnesses.axial_massive_valid : And
+  (PhysCompress.ChartParticle.Valid
+    (PhysCompress.ExtremaWitnesses.axial
+      (Real.log
+        (@OfNat.ofNat.{0} Real (nat_lit 2)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+  (PhysCompress.ChartParticle.Valid
+    (PhysCompress.ExtremaWitnesses.axial
+      (Real.log
+        (@OfNat.ofNat.{0} Real (nat_lit 4)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+theorem PhysCompress.ExtremaWitnesses.axial_massive_formula : ∀ (e f : PhysCompress.Perturbation)
+  (he :
+    PhysCompress.ChartParticle.Admits
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      e)
+  (hf :
+    PhysCompress.ChartParticle.Admits
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      f),
+  @Eq.{1} Real
+    (PhysCompress.massivePairSq
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) e f)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (Real.exp
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.Perturbation.energy f)
+          (PhysCompress.Perturbation.energy e)))
+      (Real.exp
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.Perturbation.energy e)
+          (PhysCompress.Perturbation.energy f)))) :=
+⋯
+PhysCompress.ExtremaWitnesses.axial_massive_formula : ∀ (e f : PhysCompress.Perturbation)
+  (he :
+    PhysCompress.ChartParticle.Admits
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      e)
+  (hf :
+    PhysCompress.ChartParticle.Admits
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 4)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      f),
+  @Eq.{1} Real
+    (PhysCompress.massivePairSq
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 4)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) e f)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (Real.exp
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.Perturbation.energy f)
+          (PhysCompress.Perturbation.energy e)))
+      (Real.exp
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.Perturbation.energy e)
+          (PhysCompress.Perturbation.energy f))))
+theorem PhysCompress.ExtremaWitnesses.massive_noncorner_minimum : have z : PhysCompress.Perturbation :=
+  PhysCompress.Perturbation.mk
+    (@Neg.neg.{0} Real Real.instNeg
+      (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero));
+And
+  (PhysCompress.ChartParticle.Admits
+    (PhysCompress.ExtremaWitnesses.axial
+      (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    z)
+  (And
+    (PhysCompress.ChartParticle.Admits
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      z)
+    (And
+      (@LT.lt.{0} Real Real.instLT
+        (@Neg.neg.{0} Real Real.instNeg
+          (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯))))
+        (PhysCompress.Perturbation.energy z))
+      (And
+        (@LT.lt.{0} Real Real.instLT (PhysCompress.Perturbation.energy z)
+          (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯))))
+        (And
+          (@Eq.{1} Real
+            (PhysCompress.massivePairSq
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) z z)
+            (PhysCompress.massiveMinimum
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+          (@Eq.{1} Real
+            (PhysCompress.massiveMinimum
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+            (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))))))) :=
+⋯
+PhysCompress.ExtremaWitnesses.massive_noncorner_minimum : have z : PhysCompress.Perturbation :=
+  PhysCompress.Perturbation.mk
+    (@Neg.neg.{0} Real Real.instNeg
+      (Real.log
+        (@OfNat.ofNat.{0} Real (nat_lit 2)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero));
+And
+  (PhysCompress.ChartParticle.Admits
+    (PhysCompress.ExtremaWitnesses.axial
+      (Real.log
+        (@OfNat.ofNat.{0} Real (nat_lit 2)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    z)
+  (And
+    (PhysCompress.ChartParticle.Admits
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 4)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      z)
+    (And
+      (@LT.lt.{0} Real Real.instLT
+        (@Neg.neg.{0} Real Real.instNeg
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 4)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))
+        (PhysCompress.Perturbation.energy z))
+      (And
+        (@LT.lt.{0} Real Real.instLT (PhysCompress.Perturbation.energy z)
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 4)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))
+        (And
+          (@Eq.{1} Real
+            (PhysCompress.massivePairSq
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 2)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 4)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) z z)
+            (PhysCompress.massiveMinimum
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 2)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 4)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))
+          (@Eq.{1} Real
+            (PhysCompress.massiveMinimum
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 2)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (PhysCompress.ExtremaWitnesses.axial
+                (Real.log
+                  (@OfNat.ofNat.{0} Real (nat_lit 4)
+                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+                (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+            (@OfNat.ofNat.{0} Real (nat_lit 2)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))))))
+theorem PhysCompress.ExtremaWitnesses.massive_corners_strictly_above_minimum : ∀ (u v : Real)
+  (hu :
+    Or
+      (@Eq.{1} Real u
+        (@Neg.neg.{0} Real Real.instNeg
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))))
+      (@Eq.{1} Real u
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))))
+  (hv :
+    Or
+      (@Eq.{1} Real v
+        (@Neg.neg.{0} Real Real.instNeg
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))))
+      (@Eq.{1} Real v
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯))))),
+  @LT.lt.{0} Real Real.instLT
+    (PhysCompress.massiveMinimum
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+    (PhysCompress.massiveEnergy (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) u v) :=
+⋯
+PhysCompress.ExtremaWitnesses.massive_corners_strictly_above_minimum : ∀ (u v : Real)
+  (hu :
+    Or
+      (@Eq.{1} Real u
+        (@Neg.neg.{0} Real Real.instNeg
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 2)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))))
+      (@Eq.{1} Real u
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))))
+  (hv :
+    Or
+      (@Eq.{1} Real v
+        (@Neg.neg.{0} Real Real.instNeg
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 4)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))))
+      (@Eq.{1} Real v
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 4)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))),
+  @LT.lt.{0} Real Real.instLT
+    (PhysCompress.massiveMinimum
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 4)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+    (PhysCompress.massiveEnergy (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) u v)
+theorem PhysCompress.ExtremaWitnesses.massive_loose_strict_gap : And
+  (@Eq.{1} Real
+    (PhysCompress.massiveMaximum
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 65) (@instOfNatAtLeastTwo.{0} Real (nat_lit 65) Real.instNatCast ⋯))
+      (@OfNat.ofNat.{0} Real (nat_lit 8) (@instOfNatAtLeastTwo.{0} Real (nat_lit 8) Real.instNatCast ⋯))))
+  (@LT.lt.{0} Real Real.instLT
+    (PhysCompress.massiveMaximum
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (Real.exp
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (Real.log (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))))
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (PhysCompress.angularUpper
+            (PhysCompress.ExtremaWitnesses.axial
+              (Real.log
+                (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+              (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+            (PhysCompress.ExtremaWitnesses.axial
+              (Real.log
+                (@OfNat.ofNat.{0} Real (nat_lit 4) (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast ⋯)))
+              (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))) :=
+⋯
+PhysCompress.ExtremaWitnesses.massive_loose_strict_gap : And
+  (@Eq.{1} Real
+    (PhysCompress.massiveMaximum
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 4)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 65)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 65) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 64) (instOfNatNat (nat_lit 64)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 63) (instOfNatNat (nat_lit 63)))))))
+      (@OfNat.ofNat.{0} Real (nat_lit 8)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 8) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))))
+  (@LT.lt.{0} Real Real.instLT
+    (PhysCompress.massiveMaximum
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PhysCompress.ExtremaWitnesses.axial
+        (Real.log
+          (@OfNat.ofNat.{0} Real (nat_lit 4)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (Real.exp
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 2)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+          (Real.log
+            (@OfNat.ofNat.{0} Real (nat_lit 4)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))))
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (PhysCompress.angularUpper
+            (PhysCompress.ExtremaWitnesses.axial
+              (Real.log
+                (@OfNat.ofNat.{0} Real (nat_lit 2)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+              (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+            (PhysCompress.ExtremaWitnesses.axial
+              (Real.log
+                (@OfNat.ofNat.{0} Real (nat_lit 4)
+                  (@instOfNatAtLeastTwo.{0} Real (nat_lit 4) Real.instNatCast
+                    (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                      (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+              (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))))
+theorem PhysCompress.ExtremaWitnesses.scalar_boundary_witnesses : And
+  (@Exists.{1} Real fun (e : Real) =>
+    And
+      (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e)
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Eq.{1} Real
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (@Neg.neg.{0} Real Real.instNeg
+              (@OfNat.ofNat.{0} Real (nat_lit 3) (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast ⋯)))
+            e)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@OfNat.ofNat.{0} Real (nat_lit 9) (@instOfNatAtLeastTwo.{0} Real (nat_lit 9) Real.instNatCast ⋯))))
+  (And
+    (@Exists.{1} Real fun (e : Real) =>
+      And
+        (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e)
+          (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯)))
+        (@Eq.{1} Real
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@Neg.neg.{0} Real Real.instNeg (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+              e)
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+    (@Exists.{1} Real fun (e : Real) =>
+      And
+        (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e)
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+        (@Eq.{1} Real
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) e)
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))) :=
+⋯
+PhysCompress.ExtremaWitnesses.scalar_boundary_witnesses : And
+  (@Exists.{1} Real fun (e : Real) =>
+    And
+      (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e)
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Eq.{1} Real
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (@Neg.neg.{0} Real Real.instNeg
+              (@OfNat.ofNat.{0} Real (nat_lit 3)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast
+                  (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                    (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))))
+            e)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@OfNat.ofNat.{0} Real (nat_lit 9)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 9) Real.instNatCast
+            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 7) (instOfNatNat (nat_lit 7)))))))))
+  (And
+    (@Exists.{1} Real fun (e : Real) =>
+      And
+        (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e)
+          (@OfNat.ofNat.{0} Real (nat_lit 2)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))))
+        (@Eq.{1} Real
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@Neg.neg.{0} Real Real.instNeg (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+              e)
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+    (@Exists.{1} Real fun (e : Real) =>
+      And
+        (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup e)
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+        (@Eq.{1} Real
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) e)
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))))
+def PhysCompress.ExtremaWitnesses.probeEvent : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+  PhysCompress.ChartParticle :=
+@Matrix.vecCons.{0} PhysCompress.ChartParticle (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+  PhysCompress.ExtremaWitnesses.fullProbe
+  (@Matrix.vecCons.{0} PhysCompress.ChartParticle (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+    PhysCompress.ExtremaWitnesses.fullAnchor (@Matrix.vecEmpty.{0} PhysCompress.ChartParticle))
+theorem PhysCompress.ExtremaWitnesses.probe_event_robust : And
+  (@PhysCompress.EventRobust.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@Finset.univ.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+    PhysCompress.ExtremaWitnesses.probeEvent
+    (@OfNat.ofNat.{0} Real (nat_lit 19) (@instOfNatAtLeastTwo.{0} Real (nat_lit 19) Real.instNatCast ⋯)))
+  (Not
+    (@PhysCompress.EventRobust.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@Finset.univ.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+      PhysCompress.ExtremaWitnesses.probeEvent
+      (@OfNat.ofNat.{0} Real (nat_lit 18) (@instOfNatAtLeastTwo.{0} Real (nat_lit 18) Real.instNatCast ⋯)))) :=
+⋯
+PhysCompress.ExtremaWitnesses.probe_event_robust : And
+  (@PhysCompress.EventRobust.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@Finset.univ.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+    PhysCompress.ExtremaWitnesses.probeEvent
+    (@OfNat.ofNat.{0} Real (nat_lit 19)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 19) Real.instNatCast
+        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 18) (instOfNatNat (nat_lit 18)))
+          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 17) (instOfNatNat (nat_lit 17))))))))
+  (Not
+    (@PhysCompress.EventRobust.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@Finset.univ.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+      PhysCompress.ExtremaWitnesses.probeEvent
+      (@OfNat.ofNat.{0} Real (nat_lit 18)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 18) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 17) (instOfNatNat (nat_lit 17)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 16) (instOfNatNat (nat_lit 16)))))))))
+def PhysCompress.massiveEnergy : (K B C d u v : Real) → Real :=
+fun (K B C d u v : Real) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) K
+          (Real.exp (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) u v)))
+        d)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) B
+        (Real.exp (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) v u))))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+      (Real.exp (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) u v)))
+def PhysCompress.massivePairSq : (p t : PhysCompress.ChartParticle) →
+  (m n : Real) → (e f : PhysCompress.Perturbation) → Real :=
+fun (p t : PhysCompress.ChartParticle) (m n : Real) (e f : PhysCompress.Perturbation) =>
+  @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.massivePairSq._proof_1))
+    (PhysCompress.minkowski (PhysCompress.reconstruct p e m) (PhysCompress.reconstruct t f n))
+theorem PhysCompress.massive_pair_formula : ∀ (p t : PhysCompress.ChartParticle) (m n : Real)
+  (e f : PhysCompress.Perturbation)
+  (hp :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.ChartParticle.q p))
+  (ht :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.ChartParticle.q t)),
+  @Eq.{1} Real (PhysCompress.massivePairSq p t m n e f)
+    (PhysCompress.massiveEnergy
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+        (PhysCompress.ChartParticle.q t))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) m
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (PhysCompress.ChartParticle.q t))
+        (PhysCompress.ChartParticle.q p))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (PhysCompress.ChartParticle.q p))
+        (PhysCompress.ChartParticle.q t))
+      (PhysCompress.angularSq p t e f) (PhysCompress.Perturbation.energy e) (PhysCompress.Perturbation.energy f)) :=
+⋯
+PhysCompress.massive_pair_formula : ∀ (p t : PhysCompress.ChartParticle) (m n : Real) (e f : PhysCompress.Perturbation)
+  (hp :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.ChartParticle.q p))
+  (ht :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.ChartParticle.q t)),
+  @Eq.{1} Real (PhysCompress.massivePairSq p t m n e f)
+    (PhysCompress.massiveEnergy
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+        (PhysCompress.ChartParticle.q t))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) m
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (PhysCompress.ChartParticle.q t))
+        (PhysCompress.ChartParticle.q p))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (PhysCompress.ChartParticle.q p))
+        (PhysCompress.ChartParticle.q t))
+      (PhysCompress.angularSq p t e f) (PhysCompress.Perturbation.energy e) (PhysCompress.Perturbation.energy f))
+theorem PhysCompress.massive_angular_monotone : ∀ (K B C d d' u v : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hdd : @LE.le.{0} Real Real.instLE d d'),
+  @LE.le.{0} Real Real.instLE (PhysCompress.massiveEnergy K B C d u v) (PhysCompress.massiveEnergy K B C d' u v) :=
+⋯
+PhysCompress.massive_angular_monotone : ∀ (K B C d d' u v : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hdd : @LE.le.{0} Real Real.instLE d d'),
+  @LE.le.{0} Real Real.instLE (PhysCompress.massiveEnergy K B C d u v) (PhysCompress.massiveEnergy K B C d' u v)
+theorem PhysCompress.massive_energy_curve_left : ∀ (K B C d u v : Real),
+  @Eq.{1} Real (PhysCompress.massiveEnergy K B C d u v)
+    (PhysCompress.expCurve
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) K d) (Real.exp u))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) B
+          (Real.exp (@Neg.neg.{0} Real Real.instNeg u))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C (Real.exp u)) v) :=
+⋯
+PhysCompress.massive_energy_curve_left : ∀ (K B C d u v : Real),
+  @Eq.{1} Real (PhysCompress.massiveEnergy K B C d u v)
+    (PhysCompress.expCurve
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) K d) (Real.exp u))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) B
+          (Real.exp (@Neg.neg.{0} Real Real.instNeg u))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C (Real.exp u)) v)
+theorem PhysCompress.massive_energy_curve_bottom : ∀ (K B C d u v : Real),
+  @Eq.{1} Real (PhysCompress.massiveEnergy K B C d u v)
+    (PhysCompress.expCurve
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) K d) (Real.exp v))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+          (Real.exp (@Neg.neg.{0} Real Real.instNeg v))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) B (Real.exp v)) u) :=
+⋯
+PhysCompress.massive_energy_curve_bottom : ∀ (K B C d u v : Real),
+  @Eq.{1} Real (PhysCompress.massiveEnergy K B C d u v)
+    (PhysCompress.expCurve
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) K d) (Real.exp v))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+          (Real.exp (@Neg.neg.{0} Real Real.instNeg v))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) B (Real.exp v)) u)
+theorem PhysCompress.massive_corner_dominates : ∀ (K B C d r s u v : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hB : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) B)
+  (hC : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) C)
+  (hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) d)
+  (hu : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) r)
+  (hv : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) s),
+  @Exists.{1} Real fun (i : Real) =>
+    @Exists.{1} Real fun (j : Real) =>
+      And (Or (@Eq.{1} Real i (@Neg.neg.{0} Real Real.instNeg r)) (@Eq.{1} Real i r))
+        (And (Or (@Eq.{1} Real j (@Neg.neg.{0} Real Real.instNeg s)) (@Eq.{1} Real j s))
+          (@LE.le.{0} Real Real.instLE (PhysCompress.massiveEnergy K B C d u v)
+            (PhysCompress.massiveEnergy K B C d i j))) :=
+⋯
+PhysCompress.massive_corner_dominates : ∀ (K B C d r s u v : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hB : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) B)
+  (hC : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) C)
+  (hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) d)
+  (hu : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) r)
+  (hv : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) s),
+  @Exists.{1} Real fun (i : Real) =>
+    @Exists.{1} Real fun (j : Real) =>
+      And (Or (@Eq.{1} Real i (@Neg.neg.{0} Real Real.instNeg r)) (@Eq.{1} Real i r))
+        (And (Or (@Eq.{1} Real j (@Neg.neg.{0} Real Real.instNeg s)) (@Eq.{1} Real j s))
+          (@LE.le.{0} Real Real.instLE (PhysCompress.massiveEnergy K B C d u v)
+            (PhysCompress.massiveEnergy K B C d i j)))
+def PhysCompress.cornerMaximum : (K B C d r s : Real) → Real :=
+fun (K B C d r s : Real) =>
+  @Max.max.{0} Real Real.instMax
+    (@Max.max.{0} Real Real.instMax
+      (PhysCompress.massiveEnergy K B C d (@Neg.neg.{0} Real Real.instNeg r) (@Neg.neg.{0} Real Real.instNeg s))
+      (PhysCompress.massiveEnergy K B C d (@Neg.neg.{0} Real Real.instNeg r) s))
+    (@Max.max.{0} Real Real.instMax (PhysCompress.massiveEnergy K B C d r (@Neg.neg.{0} Real Real.instNeg s))
+      (PhysCompress.massiveEnergy K B C d r s))
+theorem PhysCompress.massive_corner_maximum : ∀ (K B C d r s : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hB : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) B)
+  (hC : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) C)
+  (hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) d),
+  And
+    (∀ (u v : Real),
+      @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) r →
+        @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) s →
+          @LE.le.{0} Real Real.instLE (PhysCompress.massiveEnergy K B C d u v) (PhysCompress.cornerMaximum K B C d r s))
+    (@Exists.{1} Real fun (i : Real) =>
+      @Exists.{1} Real fun (j : Real) =>
+        And (Or (@Eq.{1} Real i (@Neg.neg.{0} Real Real.instNeg r)) (@Eq.{1} Real i r))
+          (And (Or (@Eq.{1} Real j (@Neg.neg.{0} Real Real.instNeg s)) (@Eq.{1} Real j s))
+            (@Eq.{1} Real (PhysCompress.massiveEnergy K B C d i j) (PhysCompress.cornerMaximum K B C d r s)))) :=
+⋯
+PhysCompress.massive_corner_maximum : ∀ (K B C d r s : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hB : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) B)
+  (hC : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) C)
+  (hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) d),
+  And
+    (∀ (u v : Real),
+      @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) r →
+        @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) s →
+          @LE.le.{0} Real Real.instLE (PhysCompress.massiveEnergy K B C d u v) (PhysCompress.cornerMaximum K B C d r s))
+    (@Exists.{1} Real fun (i : Real) =>
+      @Exists.{1} Real fun (j : Real) =>
+        And (Or (@Eq.{1} Real i (@Neg.neg.{0} Real Real.instNeg r)) (@Eq.{1} Real i r))
+          (And (Or (@Eq.{1} Real j (@Neg.neg.{0} Real Real.instNeg s)) (@Eq.{1} Real j s))
+            (@Eq.{1} Real (PhysCompress.massiveEnergy K B C d i j) (PhysCompress.cornerMaximum K B C d r s))))
+theorem PhysCompress.massive_lower_boundary_dominates : ∀ (K B C d r s u v : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) d)
+  (hu : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) r)
+  (hv : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) s),
+  @Exists.{1} Real fun (i : Real) =>
+    @Exists.{1} Real fun (j : Real) =>
+      And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup i) r)
+        (And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup j) s)
+          (And
+            (Or (@Eq.{1} Real i (@Neg.neg.{0} Real Real.instNeg r)) (@Eq.{1} Real j (@Neg.neg.{0} Real Real.instNeg s)))
+            (@LE.le.{0} Real Real.instLE (PhysCompress.massiveEnergy K B C d i j)
+              (PhysCompress.massiveEnergy K B C d u v)))) :=
+⋯
+PhysCompress.massive_lower_boundary_dominates : ∀ (K B C d r s u v : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) d)
+  (hu : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) r)
+  (hv : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) s),
+  @Exists.{1} Real fun (i : Real) =>
+    @Exists.{1} Real fun (j : Real) =>
+      And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup i) r)
+        (And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup j) s)
+          (And
+            (Or (@Eq.{1} Real i (@Neg.neg.{0} Real Real.instNeg r)) (@Eq.{1} Real j (@Neg.neg.{0} Real Real.instNeg s)))
+            (@LE.le.{0} Real Real.instLE (PhysCompress.massiveEnergy K B C d i j)
+              (PhysCompress.massiveEnergy K B C d u v))))
+def PhysCompress.leftArgmin : (K B C d r s : Real) → Real :=
+fun (K B C d r s : Real) =>
+  PhysCompress.expArgmin
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) K d)
+        (Real.exp (@Neg.neg.{0} Real Real.instNeg r)))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) B (Real.exp r)))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C
+      (Real.exp (@Neg.neg.{0} Real Real.instNeg r)))
+    (@Neg.neg.{0} Real Real.instNeg s) s
+def PhysCompress.bottomArgmin : (K B C d r s : Real) → Real :=
+fun (K B C d r s : Real) =>
+  PhysCompress.expArgmin
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) K d)
+        (Real.exp (@Neg.neg.{0} Real Real.instNeg s)))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) C (Real.exp s)))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) B
+      (Real.exp (@Neg.neg.{0} Real Real.instNeg s)))
+    (@Neg.neg.{0} Real Real.instNeg r) r
+def PhysCompress.boundaryMinimum : (K B C d r s : Real) → Real :=
+fun (K B C d r s : Real) =>
+  @Min.min.{0} Real Real.instMin
+    (PhysCompress.massiveEnergy K B C d (@Neg.neg.{0} Real Real.instNeg r) (PhysCompress.leftArgmin K B C d r s))
+    (PhysCompress.massiveEnergy K B C d (PhysCompress.bottomArgmin K B C d r s) (@Neg.neg.{0} Real Real.instNeg s))
+theorem PhysCompress.massive_boundary_minimum : ∀ (K B C d r s : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hB : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) B)
+  (hC : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) C)
+  (hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) d)
+  (hr : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) r)
+  (hs : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) s),
+  And
+    (∀ (u v : Real),
+      @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) r →
+        @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) s →
+          @LE.le.{0} Real Real.instLE (PhysCompress.boundaryMinimum K B C d r s)
+            (PhysCompress.massiveEnergy K B C d u v))
+    (@Exists.{1} Real fun (i : Real) =>
+      @Exists.{1} Real fun (j : Real) =>
+        And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup i) r)
+          (And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup j) s)
+            (And
+              (Or (@Eq.{1} Real i (@Neg.neg.{0} Real Real.instNeg r))
+                (@Eq.{1} Real j (@Neg.neg.{0} Real Real.instNeg s)))
+              (@Eq.{1} Real (PhysCompress.massiveEnergy K B C d i j) (PhysCompress.boundaryMinimum K B C d r s))))) :=
+⋯
+PhysCompress.massive_boundary_minimum : ∀ (K B C d r s : Real)
+  (hK : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) K)
+  (hB : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) B)
+  (hC : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) C)
+  (hd : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) d)
+  (hr : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) r)
+  (hs : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) s),
+  And
+    (∀ (u v : Real),
+      @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) r →
+        @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) s →
+          @LE.le.{0} Real Real.instLE (PhysCompress.boundaryMinimum K B C d r s)
+            (PhysCompress.massiveEnergy K B C d u v))
+    (@Exists.{1} Real fun (i : Real) =>
+      @Exists.{1} Real fun (j : Real) =>
+        And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup i) r)
+          (And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup j) s)
+            (And
+              (Or (@Eq.{1} Real i (@Neg.neg.{0} Real Real.instNeg r))
+                (@Eq.{1} Real j (@Neg.neg.{0} Real Real.instNeg s)))
+              (@Eq.{1} Real (PhysCompress.massiveEnergy K B C d i j) (PhysCompress.boundaryMinimum K B C d r s)))))
+def PhysCompress.massiveMaximum : (p t : PhysCompress.ChartParticle) → (m n : Real) → Real :=
+fun (p t : PhysCompress.ChartParticle) (m n : Real) =>
+  PhysCompress.cornerMaximum
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+      (PhysCompress.ChartParticle.q t))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) m
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (PhysCompress.ChartParticle.q t))
+      (PhysCompress.ChartParticle.q p))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) n
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (PhysCompress.ChartParticle.q p))
+      (PhysCompress.ChartParticle.q t))
+    (PhysCompress.angularUpper p t) (PhysCompress.ChartParticle.r p) (PhysCompress.ChartParticle.r t)
+def PhysCompress.massiveMinimum : (p t : PhysCompress.ChartParticle) → (m n : Real) → Real :=
+fun (p t : PhysCompress.ChartParticle) (m n : Real) =>
+  PhysCompress.boundaryMinimum
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+      (PhysCompress.ChartParticle.q t))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) m
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (PhysCompress.ChartParticle.q t))
+      (PhysCompress.ChartParticle.q p))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) n
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (PhysCompress.ChartParticle.q p))
+      (PhysCompress.ChartParticle.q t))
+    (PhysCompress.angularLower p t) (PhysCompress.ChartParticle.r p) (PhysCompress.ChartParticle.r t)
+theorem PhysCompress.massive_physical_extrema : ∀ (p t : PhysCompress.ChartParticle) (m n : Real)
+  (hp : PhysCompress.ChartParticle.Valid p) (ht : PhysCompress.ChartParticle.Valid t),
+  And
+    (∀ (e f : PhysCompress.Perturbation),
+      PhysCompress.ChartParticle.Admits p e →
+        PhysCompress.ChartParticle.Admits t f →
+          And
+            (@LE.le.{0} Real Real.instLE (PhysCompress.massiveMinimum p t m n) (PhysCompress.massivePairSq p t m n e f))
+            (@LE.le.{0} Real Real.instLE (PhysCompress.massivePairSq p t m n e f)
+              (PhysCompress.massiveMaximum p t m n)))
+    (And
+      (@Exists.{1} PhysCompress.Perturbation fun (e : PhysCompress.Perturbation) =>
+        @Exists.{1} PhysCompress.Perturbation fun (f : PhysCompress.Perturbation) =>
+          And (PhysCompress.ChartParticle.Admits p e)
+            (And (PhysCompress.ChartParticle.Admits t f)
+              (And
+                (Or
+                  (@Eq.{1} Real (PhysCompress.Perturbation.energy e)
+                    (@Neg.neg.{0} Real Real.instNeg (PhysCompress.ChartParticle.r p)))
+                  (@Eq.{1} Real (PhysCompress.Perturbation.energy e) (PhysCompress.ChartParticle.r p)))
+                (And
+                  (Or
+                    (@Eq.{1} Real (PhysCompress.Perturbation.energy f)
+                      (@Neg.neg.{0} Real Real.instNeg (PhysCompress.ChartParticle.r t)))
+                    (@Eq.{1} Real (PhysCompress.Perturbation.energy f) (PhysCompress.ChartParticle.r t)))
+                  (@Eq.{1} Real (PhysCompress.massivePairSq p t m n e f) (PhysCompress.massiveMaximum p t m n))))))
+      (@Exists.{1} PhysCompress.Perturbation fun (e : PhysCompress.Perturbation) =>
+        @Exists.{1} PhysCompress.Perturbation fun (f : PhysCompress.Perturbation) =>
+          And (PhysCompress.ChartParticle.Admits p e)
+            (And (PhysCompress.ChartParticle.Admits t f)
+              (And
+                (Or
+                  (@Eq.{1} Real (PhysCompress.Perturbation.energy e)
+                    (@Neg.neg.{0} Real Real.instNeg (PhysCompress.ChartParticle.r p)))
+                  (@Eq.{1} Real (PhysCompress.Perturbation.energy f)
+                    (@Neg.neg.{0} Real Real.instNeg (PhysCompress.ChartParticle.r t))))
+                (@Eq.{1} Real (PhysCompress.massivePairSq p t m n e f) (PhysCompress.massiveMinimum p t m n)))))) :=
+⋯
+PhysCompress.massive_physical_extrema : ∀ (p t : PhysCompress.ChartParticle) (m n : Real)
+  (hp : PhysCompress.ChartParticle.Valid p) (ht : PhysCompress.ChartParticle.Valid t),
+  And
+    (∀ (e f : PhysCompress.Perturbation),
+      PhysCompress.ChartParticle.Admits p e →
+        PhysCompress.ChartParticle.Admits t f →
+          And
+            (@LE.le.{0} Real Real.instLE (PhysCompress.massiveMinimum p t m n) (PhysCompress.massivePairSq p t m n e f))
+            (@LE.le.{0} Real Real.instLE (PhysCompress.massivePairSq p t m n e f)
+              (PhysCompress.massiveMaximum p t m n)))
+    (And
+      (@Exists.{1} PhysCompress.Perturbation fun (e : PhysCompress.Perturbation) =>
+        @Exists.{1} PhysCompress.Perturbation fun (f : PhysCompress.Perturbation) =>
+          And (PhysCompress.ChartParticle.Admits p e)
+            (And (PhysCompress.ChartParticle.Admits t f)
+              (And
+                (Or
+                  (@Eq.{1} Real (PhysCompress.Perturbation.energy e)
+                    (@Neg.neg.{0} Real Real.instNeg (PhysCompress.ChartParticle.r p)))
+                  (@Eq.{1} Real (PhysCompress.Perturbation.energy e) (PhysCompress.ChartParticle.r p)))
+                (And
+                  (Or
+                    (@Eq.{1} Real (PhysCompress.Perturbation.energy f)
+                      (@Neg.neg.{0} Real Real.instNeg (PhysCompress.ChartParticle.r t)))
+                    (@Eq.{1} Real (PhysCompress.Perturbation.energy f) (PhysCompress.ChartParticle.r t)))
+                  (@Eq.{1} Real (PhysCompress.massivePairSq p t m n e f) (PhysCompress.massiveMaximum p t m n))))))
+      (@Exists.{1} PhysCompress.Perturbation fun (e : PhysCompress.Perturbation) =>
+        @Exists.{1} PhysCompress.Perturbation fun (f : PhysCompress.Perturbation) =>
+          And (PhysCompress.ChartParticle.Admits p e)
+            (And (PhysCompress.ChartParticle.Admits t f)
+              (And
+                (Or
+                  (@Eq.{1} Real (PhysCompress.Perturbation.energy e)
+                    (@Neg.neg.{0} Real Real.instNeg (PhysCompress.ChartParticle.r p)))
+                  (@Eq.{1} Real (PhysCompress.Perturbation.energy f)
+                    (@Neg.neg.{0} Real Real.instNeg (PhysCompress.ChartParticle.r t))))
+                (@Eq.{1} Real (PhysCompress.massivePairSq p t m n e f) (PhysCompress.massiveMinimum p t m n))))))
+def PhysCompress.nullPairSq : (p t : PhysCompress.ChartParticle) → (e f : PhysCompress.Perturbation) → Real :=
+fun (p t : PhysCompress.ChartParticle) (e f : PhysCompress.Perturbation) =>
+  @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.nullPairSq._proof_1))
+    (PhysCompress.minkowski (PhysCompress.reconstructNull p e) (PhysCompress.reconstructNull t f))
+def PhysCompress.nullMinimum : (p t : PhysCompress.ChartParticle) → Real :=
+fun (p t : PhysCompress.ChartParticle) =>
+  @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+        (PhysCompress.ChartParticle.q t))
+      (Real.exp
+        (@Neg.neg.{0} Real Real.instNeg
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.r p)
+            (PhysCompress.ChartParticle.r t)))))
+    (PhysCompress.angularLower p t)
+def PhysCompress.nullMaximum : (p t : PhysCompress.ChartParticle) → Real :=
+fun (p t : PhysCompress.ChartParticle) =>
+  @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+        (PhysCompress.ChartParticle.q t))
+      (Real.exp
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.r p)
+          (PhysCompress.ChartParticle.r t))))
+    (PhysCompress.angularUpper p t)
+def PhysCompress.nullReference : (p t : PhysCompress.ChartParticle) → Real :=
+fun (p t : PhysCompress.ChartParticle) => PhysCompress.nullPairSq p t PhysCompress.unchanged PhysCompress.unchanged
+theorem PhysCompress.null_pair_formula : ∀ (p t : PhysCompress.ChartParticle) (e f : PhysCompress.Perturbation),
+  @Eq.{1} Real (PhysCompress.nullPairSq p t e f)
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+          (PhysCompress.ChartParticle.q t))
+        (Real.exp
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.Perturbation.energy e)
+            (PhysCompress.Perturbation.energy f))))
+      (PhysCompress.angularSq p t e f)) :=
+⋯
+PhysCompress.null_pair_formula : ∀ (p t : PhysCompress.ChartParticle) (e f : PhysCompress.Perturbation),
+  @Eq.{1} Real (PhysCompress.nullPairSq p t e f)
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+          (PhysCompress.ChartParticle.q t))
+        (Real.exp
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.Perturbation.energy e)
+            (PhysCompress.Perturbation.energy f))))
+      (PhysCompress.angularSq p t e f))
+theorem PhysCompress.null_reference_formula : ∀ (p t : PhysCompress.ChartParticle),
+  @Eq.{1} Real (PhysCompress.nullReference p t)
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+        (PhysCompress.ChartParticle.q t))
+      (PhysCompress.referenceAngular p t)) :=
+⋯
+PhysCompress.null_reference_formula : ∀ (p t : PhysCompress.ChartParticle),
+  @Eq.{1} Real (PhysCompress.nullReference p t)
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+        (PhysCompress.ChartParticle.q t))
+      (PhysCompress.referenceAngular p t))
+theorem PhysCompress.null_bounds : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t) (e f : PhysCompress.Perturbation)
+  (he : PhysCompress.ChartParticle.Admits p e) (hf : PhysCompress.ChartParticle.Admits t f),
+  And (@LE.le.{0} Real Real.instLE (PhysCompress.nullMinimum p t) (PhysCompress.nullPairSq p t e f))
+    (@LE.le.{0} Real Real.instLE (PhysCompress.nullPairSq p t e f) (PhysCompress.nullMaximum p t)) :=
+⋯
+PhysCompress.null_bounds : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t) (e f : PhysCompress.Perturbation)
+  (he : PhysCompress.ChartParticle.Admits p e) (hf : PhysCompress.ChartParticle.Admits t f),
+  And (@LE.le.{0} Real Real.instLE (PhysCompress.nullMinimum p t) (PhysCompress.nullPairSq p t e f))
+    (@LE.le.{0} Real Real.instLE (PhysCompress.nullPairSq p t e f) (PhysCompress.nullMaximum p t))
+theorem PhysCompress.null_attainment : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t) (upper : Bool),
+  @Exists.{1} PhysCompress.Perturbation fun (e : PhysCompress.Perturbation) =>
+    @Exists.{1} PhysCompress.Perturbation fun (f : PhysCompress.Perturbation) =>
+      And (PhysCompress.ChartParticle.Admits p e)
+        (And (PhysCompress.ChartParticle.Admits t f)
+          (@Eq.{1} Real (PhysCompress.nullPairSq p t e f)
+            (@ite.{1} Real (@Eq.{1} Bool upper Bool.true) (instDecidableEqBool upper Bool.true)
+              (PhysCompress.nullMaximum p t) (PhysCompress.nullMinimum p t)))) :=
+⋯
+PhysCompress.null_attainment : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t) (upper : Bool),
+  @Exists.{1} PhysCompress.Perturbation fun (e : PhysCompress.Perturbation) =>
+    @Exists.{1} PhysCompress.Perturbation fun (f : PhysCompress.Perturbation) =>
+      And (PhysCompress.ChartParticle.Admits p e)
+        (And (PhysCompress.ChartParticle.Admits t f)
+          (@Eq.{1} Real (PhysCompress.nullPairSq p t e f)
+            (@ite.{1} Real (@Eq.{1} Bool upper Bool.true) (instDecidableEqBool upper Bool.true)
+              (PhysCompress.nullMaximum p t) (PhysCompress.nullMinimum p t))))
+theorem PhysCompress.exp_weighted_dominance : ∀ (R U L : Real)
+  (hR : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) R)
+  (hL : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) L)
+  (hUL : @LE.le.{0} Real Real.instLE L U),
+  @LE.le.{0} Real Real.instLE (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) U L)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (Real.exp R) U)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (Real.exp (@Neg.neg.{0} Real Real.instNeg R)) L)) :=
+⋯
+PhysCompress.exp_weighted_dominance : ∀ (R U L : Real)
+  (hR : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) R)
+  (hL : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) L)
+  (hUL : @LE.le.{0} Real Real.instLE L U),
+  @LE.le.{0} Real Real.instLE (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) U L)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (Real.exp R) U)
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (Real.exp (@Neg.neg.{0} Real Real.instNeg R)) L))
+theorem PhysCompress.null_error_dominance : ∀ (p t : PhysCompress.ChartParticle)
+  (hp : PhysCompress.ChartParticle.Valid p) (ht : PhysCompress.ChartParticle.Valid t),
+  @LE.le.{0} Real Real.instLE
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullReference p t)
+      (PhysCompress.nullMinimum p t))
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullMaximum p t)
+      (PhysCompress.nullReference p t)) :=
+⋯
+PhysCompress.null_error_dominance : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t),
+  @LE.le.{0} Real Real.instLE
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullReference p t)
+      (PhysCompress.nullMinimum p t))
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullMaximum p t)
+      (PhysCompress.nullReference p t))
+structure PhysCompress.ChartParticle : Type
+number of parameters: 0
+fields:
+  PhysCompress.ChartParticle.q : Real
+  PhysCompress.ChartParticle.x : Real
+  PhysCompress.ChartParticle.y : Real
+  PhysCompress.ChartParticle.r : Real
+  PhysCompress.ChartParticle.a : Real
+  PhysCompress.ChartParticle.b : Real
+constructor:
+  PhysCompress.ChartParticle.mk (q x y r a b : Real) : PhysCompress.ChartParticle
+structure PhysCompress.Perturbation : Type
+number of parameters: 0
+fields:
+  PhysCompress.Perturbation.energy : Real
+  PhysCompress.Perturbation.x : Real
+  PhysCompress.Perturbation.y : Real
+constructor:
+  PhysCompress.Perturbation.mk (energy x y : Real) : PhysCompress.Perturbation
+def PhysCompress.ChartParticle.Valid : (p : PhysCompress.ChartParticle) → Prop :=
+fun (p : PhysCompress.ChartParticle) =>
+  And
+    (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.ChartParticle.q p))
+    (And
+      (@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (PhysCompress.ChartParticle.r p))
+      (And
+        (@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (PhysCompress.ChartParticle.a p))
+        (@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (PhysCompress.ChartParticle.b p))))
+def PhysCompress.ChartParticle.Admits : (p : PhysCompress.ChartParticle) → (e : PhysCompress.Perturbation) → Prop :=
+fun (p : PhysCompress.ChartParticle) (e : PhysCompress.Perturbation) =>
+  And
+    (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (PhysCompress.Perturbation.energy e))
+      (PhysCompress.ChartParticle.r p))
+    (And
+      (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (PhysCompress.Perturbation.x e))
+        (PhysCompress.ChartParticle.a p))
+      (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (PhysCompress.Perturbation.y e))
+        (PhysCompress.ChartParticle.b p)))
+def PhysCompress.unchanged : PhysCompress.Perturbation :=
+PhysCompress.Perturbation.mk (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def PhysCompress.reconstruct : (p : PhysCompress.ChartParticle) →
+  (e : PhysCompress.Perturbation) → (m : Real) → PhysCompress.FourMomentum :=
+fun (p : PhysCompress.ChartParticle) (e : PhysCompress.Perturbation) (m : Real) =>
+  PhysCompress.momentum
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+      (Real.exp (PhysCompress.Perturbation.energy e)))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.x p)
+      (PhysCompress.Perturbation.x e))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.y p)
+      (PhysCompress.Perturbation.y e))
+    m
+def PhysCompress.reconstructNull : (p : PhysCompress.ChartParticle) →
+  (e : PhysCompress.Perturbation) → PhysCompress.FourMomentum :=
+fun (p : PhysCompress.ChartParticle) (e : PhysCompress.Perturbation) =>
+  PhysCompress.massless
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (PhysCompress.ChartParticle.q p)
+      (Real.exp (PhysCompress.Perturbation.energy e)))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.x p)
+      (PhysCompress.Perturbation.x e))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.y p)
+      (PhysCompress.Perturbation.y e))
+def PhysCompress.angularSq : (p t : PhysCompress.ChartParticle) → (e f : PhysCompress.Perturbation) → Real :=
+fun (p t : PhysCompress.ChartParticle) (e f : PhysCompress.Perturbation) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (@HPow.hPow.{0, 0, 0} Real Nat Real
+      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.x p)
+          (PhysCompress.Perturbation.x e))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.x t)
+          (PhysCompress.Perturbation.x f)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@HPow.hPow.{0, 0, 0} Real Nat Real
+      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.y p)
+          (PhysCompress.Perturbation.y e))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.y t)
+          (PhysCompress.Perturbation.y f)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+def PhysCompress.referenceAngular : (p t : PhysCompress.ChartParticle) → Real :=
+fun (p t : PhysCompress.ChartParticle) => PhysCompress.angularSq p t PhysCompress.unchanged PhysCompress.unchanged
+def PhysCompress.angularLower : (p t : PhysCompress.ChartParticle) → Real :=
+fun (p t : PhysCompress.ChartParticle) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (@HPow.hPow.{0, 0, 0} Real Nat Real
+      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+      (@Max.max.{0} Real Real.instMax (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (@abs.{0} Real Real.lattice Real.instAddGroup
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.ChartParticle.x p)
+              (PhysCompress.ChartParticle.x t)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.a p)
+            (PhysCompress.ChartParticle.a t))))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@HPow.hPow.{0, 0, 0} Real Nat Real
+      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+      (@Max.max.{0} Real Real.instMax (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (@abs.{0} Real Real.lattice Real.instAddGroup
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.ChartParticle.y p)
+              (PhysCompress.ChartParticle.y t)))
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.b p)
+            (PhysCompress.ChartParticle.b t))))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+def PhysCompress.angularUpper : (p t : PhysCompress.ChartParticle) → Real :=
+fun (p t : PhysCompress.ChartParticle) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (@HPow.hPow.{0, 0, 0} Real Nat Real
+      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@abs.{0} Real Real.lattice Real.instAddGroup
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.ChartParticle.x p)
+            (PhysCompress.ChartParticle.x t)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.a p)
+          (PhysCompress.ChartParticle.a t)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@HPow.hPow.{0, 0, 0} Real Nat Real
+      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@abs.{0} Real Real.lattice Real.instAddGroup
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.ChartParticle.y p)
+            (PhysCompress.ChartParticle.y t)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.b p)
+          (PhysCompress.ChartParticle.b t)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+theorem PhysCompress.unchanged_admissible : ∀ (p : PhysCompress.ChartParticle)
+  (hp : PhysCompress.ChartParticle.Valid p), PhysCompress.ChartParticle.Admits p PhysCompress.unchanged :=
+⋯
+PhysCompress.unchanged_admissible : ∀ (p : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p),
+  PhysCompress.ChartParticle.Admits p PhysCompress.unchanged
+theorem PhysCompress.reconstruct_null_unchanged : ∀ (p : PhysCompress.ChartParticle),
+  @Eq.{1} PhysCompress.FourMomentum (PhysCompress.reconstructNull p PhysCompress.unchanged)
+    (PhysCompress.massless (PhysCompress.ChartParticle.q p) (PhysCompress.ChartParticle.x p)
+      (PhysCompress.ChartParticle.y p)) :=
+⋯
+PhysCompress.reconstruct_null_unchanged : ∀ (p : PhysCompress.ChartParticle),
+  @Eq.{1} PhysCompress.FourMomentum (PhysCompress.reconstructNull p PhysCompress.unchanged)
+    (PhysCompress.massless (PhysCompress.ChartParticle.q p) (PhysCompress.ChartParticle.x p)
+      (PhysCompress.ChartParticle.y p))
+theorem PhysCompress.reconstruct_physical : ∀ (p : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (e : PhysCompress.Perturbation) (m : Real),
+  And (PhysCompress.FutureCausal (PhysCompress.reconstruct p e m))
+    (@Eq.{1} Real (PhysCompress.minkowski (PhysCompress.reconstruct p e m) (PhysCompress.reconstruct p e m))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) m
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) :=
+⋯
+PhysCompress.reconstruct_physical : ∀ (p : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (e : PhysCompress.Perturbation) (m : Real),
+  And (PhysCompress.FutureCausal (PhysCompress.reconstruct p e m))
+    (@Eq.{1} Real (PhysCompress.minkowski (PhysCompress.reconstruct p e m) (PhysCompress.reconstruct p e m))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) m
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+theorem PhysCompress.reference_angular_formula : ∀ (p t : PhysCompress.ChartParticle),
+  @Eq.{1} Real (PhysCompress.referenceAngular p t)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@abs.{0} Real Real.lattice Real.instAddGroup
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.ChartParticle.x p)
+            (PhysCompress.ChartParticle.x t)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@abs.{0} Real Real.lattice Real.instAddGroup
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.ChartParticle.y p)
+            (PhysCompress.ChartParticle.y t)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) :=
+⋯
+PhysCompress.reference_angular_formula : ∀ (p t : PhysCompress.ChartParticle),
+  @Eq.{1} Real (PhysCompress.referenceAngular p t)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@abs.{0} Real Real.lattice Real.instAddGroup
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.ChartParticle.x p)
+            (PhysCompress.ChartParticle.x t)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+      (@HPow.hPow.{0, 0, 0} Real Nat Real
+        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+        (@abs.{0} Real Real.lattice Real.instAddGroup
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.ChartParticle.y p)
+            (PhysCompress.ChartParticle.y t)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+theorem PhysCompress.angular_bounds : ∀ (p t : PhysCompress.ChartParticle) (e f : PhysCompress.Perturbation)
+  (he : PhysCompress.ChartParticle.Admits p e) (hf : PhysCompress.ChartParticle.Admits t f),
+  And (@LE.le.{0} Real Real.instLE (PhysCompress.angularLower p t) (PhysCompress.angularSq p t e f))
+    (@LE.le.{0} Real Real.instLE (PhysCompress.angularSq p t e f) (PhysCompress.angularUpper p t)) :=
+⋯
+PhysCompress.angular_bounds : ∀ (p t : PhysCompress.ChartParticle) (e f : PhysCompress.Perturbation)
+  (he : PhysCompress.ChartParticle.Admits p e) (hf : PhysCompress.ChartParticle.Admits t f),
+  And (@LE.le.{0} Real Real.instLE (PhysCompress.angularLower p t) (PhysCompress.angularSq p t e f))
+    (@LE.le.{0} Real Real.instLE (PhysCompress.angularSq p t e f) (PhysCompress.angularUpper p t))
+theorem PhysCompress.angular_attainment : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t) (u v : Real)
+  (hu : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) (PhysCompress.ChartParticle.r p))
+  (hv : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) (PhysCompress.ChartParticle.r t))
+  (upper : Bool),
+  @Exists.{1} PhysCompress.Perturbation fun (e : PhysCompress.Perturbation) =>
+    @Exists.{1} PhysCompress.Perturbation fun (f : PhysCompress.Perturbation) =>
+      And (PhysCompress.ChartParticle.Admits p e)
+        (And (PhysCompress.ChartParticle.Admits t f)
+          (And (@Eq.{1} Real (PhysCompress.Perturbation.energy e) u)
+            (And (@Eq.{1} Real (PhysCompress.Perturbation.energy f) v)
+              (@Eq.{1} Real (PhysCompress.angularSq p t e f)
+                (@ite.{1} Real (@Eq.{1} Bool upper Bool.true) (instDecidableEqBool upper Bool.true)
+                  (PhysCompress.angularUpper p t) (PhysCompress.angularLower p t)))))) :=
+⋯
+PhysCompress.angular_attainment : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t) (u v : Real)
+  (hu : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup u) (PhysCompress.ChartParticle.r p))
+  (hv : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup v) (PhysCompress.ChartParticle.r t))
+  (upper : Bool),
+  @Exists.{1} PhysCompress.Perturbation fun (e : PhysCompress.Perturbation) =>
+    @Exists.{1} PhysCompress.Perturbation fun (f : PhysCompress.Perturbation) =>
+      And (PhysCompress.ChartParticle.Admits p e)
+        (And (PhysCompress.ChartParticle.Admits t f)
+          (And (@Eq.{1} Real (PhysCompress.Perturbation.energy e) u)
+            (And (@Eq.{1} Real (PhysCompress.Perturbation.energy f) v)
+              (@Eq.{1} Real (PhysCompress.angularSq p t e f)
+                (@ite.{1} Real (@Eq.{1} Bool upper Bool.true) (instDecidableEqBool upper Bool.true)
+                  (PhysCompress.angularUpper p t) (PhysCompress.angularLower p t))))))
+theorem PhysCompress.angular_dominance : ∀ (p t : PhysCompress.ChartParticle),
+  @LE.le.{0} Real Real.instLE
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+      (PhysCompress.referenceAngular p t))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.angularUpper p t)
+      (PhysCompress.angularLower p t)) :=
+⋯
+PhysCompress.angular_dominance : ∀ (p t : PhysCompress.ChartParticle),
+  @LE.le.{0} Real Real.instLE
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@OfNat.ofNat.{0} Real (nat_lit 2)
+        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+      (PhysCompress.referenceAngular p t))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.angularUpper p t)
+      (PhysCompress.angularLower p t))
+theorem PhysCompress.angular_order : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t),
+  And
+    (@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.angularLower p t))
+    (@LE.le.{0} Real Real.instLE (PhysCompress.angularLower p t) (PhysCompress.angularUpper p t)) :=
+⋯
+PhysCompress.angular_order : ∀ (p t : PhysCompress.ChartParticle) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t),
+  And
+    (@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.angularLower p t))
+    (@LE.le.{0} Real Real.instLE (PhysCompress.angularLower p t) (PhysCompress.angularUpper p t))
+def PhysCompress.NullRobust : (p t : PhysCompress.ChartParticle) → (ε : Real) → Prop :=
+fun (p t : PhysCompress.ChartParticle) (ε : Real) =>
+  ∀ (e f : PhysCompress.Perturbation),
+    PhysCompress.ChartParticle.Admits p e →
+      PhysCompress.ChartParticle.Admits t f →
+        @LE.le.{0} Real Real.instLE
+          (@abs.{0} Real Real.lattice Real.instAddGroup
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullPairSq p t e f)
+              (PhysCompress.nullReference p t)))
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε (PhysCompress.nullReference p t))
+def PhysCompress.NullCriterion : (p t : PhysCompress.ChartParticle) → (ε : Real) → Prop :=
+fun (p t : PhysCompress.ChartParticle) (ε : Real) =>
+  @LE.le.{0} Real Real.instLE
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (Real.exp
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) (PhysCompress.ChartParticle.r p)
+          (PhysCompress.ChartParticle.r t)))
+      (PhysCompress.angularUpper p t))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) ε)
+      (PhysCompress.referenceAngular p t))
+theorem PhysCompress.null_robust_iff : ∀ (p t : PhysCompress.ChartParticle) (ε : Real)
+  (hp : PhysCompress.ChartParticle.Valid p) (ht : PhysCompress.ChartParticle.Valid t),
+  Iff (PhysCompress.NullRobust p t ε) (PhysCompress.NullCriterion p t ε) :=
+⋯
+PhysCompress.null_robust_iff : ∀ (p t : PhysCompress.ChartParticle) (ε : Real) (hp : PhysCompress.ChartParticle.Valid p)
+  (ht : PhysCompress.ChartParticle.Valid t), Iff (PhysCompress.NullRobust p t ε) (PhysCompress.NullCriterion p t ε)
+theorem PhysCompress.null_zero_reference_iff : ∀ (p t : PhysCompress.ChartParticle) (ε : Real)
+  (hp : PhysCompress.ChartParticle.Valid p) (ht : PhysCompress.ChartParticle.Valid t)
+  (hD :
+    @Eq.{1} Real (PhysCompress.referenceAngular p t)
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))),
+  Iff (PhysCompress.NullRobust p t ε)
+    (And
+      (@Eq.{1} Real (PhysCompress.ChartParticle.a p)
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (And
+        (@Eq.{1} Real (PhysCompress.ChartParticle.a t)
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+        (And
+          (@Eq.{1} Real (PhysCompress.ChartParticle.b p)
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+          (@Eq.{1} Real (PhysCompress.ChartParticle.b t)
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))))) :=
+⋯
+PhysCompress.null_zero_reference_iff : ∀ (p t : PhysCompress.ChartParticle) (ε : Real)
+  (hp : PhysCompress.ChartParticle.Valid p) (ht : PhysCompress.ChartParticle.Valid t)
+  (hD :
+    @Eq.{1} Real (PhysCompress.referenceAngular p t)
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))),
+  Iff (PhysCompress.NullRobust p t ε)
+    (And
+      (@Eq.{1} Real (PhysCompress.ChartParticle.a p)
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (And
+        (@Eq.{1} Real (PhysCompress.ChartParticle.a t)
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+        (And
+          (@Eq.{1} Real (PhysCompress.ChartParticle.b p)
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+          (@Eq.{1} Real (PhysCompress.ChartParticle.b t)
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))))
+def PhysCompress.GlobalAdmissible.{u_1} : {ι : Type u_1} →
+  (u : Finset.{u_1} ι) → (p : ι → PhysCompress.ChartParticle) → (e : ι → PhysCompress.Perturbation) → Prop :=
+fun {ι : Type u_1} (u : Finset.{u_1} ι) (p : ι → PhysCompress.ChartParticle) (e : ι → PhysCompress.Perturbation) =>
+  ∀ (i : ι),
+    @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+        (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u i →
+      PhysCompress.ChartParticle.Admits (p i) (e i)
+def PhysCompress.EventRobust.{u_1} : {ι : Type u_1} →
+  (u : Finset.{u_1} ι) → (p : ι → PhysCompress.ChartParticle) → (ε : Real) → Prop :=
+fun {ι : Type u_1} (u : Finset.{u_1} ι) (p : ι → PhysCompress.ChartParticle) (ε : Real) =>
+  ∀ (e : ι → PhysCompress.Perturbation),
+    @PhysCompress.GlobalAdmissible.{u_1} ι u p e →
+      ∀ (s : Finset.{u_1} ι),
+        @LE.le.{u_1} (Finset.{u_1} ι)
+            (@Preorder.toLE.{u_1} (Finset.{u_1} ι)
+              (@PartialOrder.toPreorder.{u_1} (Finset.{u_1} ι) (@Finset.instPartialOrder.{u_1} ι)))
+            s u →
+          @LE.le.{0} Real Real.instLE
+            (@abs.{0} Real Real.lattice Real.instAddGroup
+              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                (@PhysCompress.invariantMassSq.{u_1} ι s fun (i : ι) => PhysCompress.reconstructNull (p i) (e i))
+                (@PhysCompress.invariantMassSq.{u_1} ι s fun (i : ι) =>
+                  PhysCompress.reconstructNull (p i) PhysCompress.unchanged)))
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε
+              (@PhysCompress.invariantMassSq.{u_1} ι s fun (i : ι) =>
+                PhysCompress.reconstructNull (p i) PhysCompress.unchanged))
+theorem PhysCompress.extend_pair_perturbation.{u_1} : ∀ {ι : Type u_1} [DecidableEq.{u_1 + 1} ι] (u : Finset.{u_1} ι)
+  (p : ι → PhysCompress.ChartParticle)
+  (hp :
+    ∀ (i : ι),
+      @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+          (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u i →
+        PhysCompress.ChartParticle.Valid (p i))
+  (i j : ι) (hij : @Ne.{u_1 + 1} ι i j) (e f : PhysCompress.Perturbation)
+  (he : PhysCompress.ChartParticle.Admits (p i) e) (hf : PhysCompress.ChartParticle.Admits (p j) f),
+  @Exists.{u_1 + 1} (ι → PhysCompress.Perturbation) fun (g : ι → PhysCompress.Perturbation) =>
+    And (@PhysCompress.GlobalAdmissible.{u_1} ι u p g)
+      (And (@Eq.{1} PhysCompress.Perturbation (g i) e)
+        (And (@Eq.{1} PhysCompress.Perturbation (g j) f)
+          (∀ (k : ι),
+            @Ne.{u_1 + 1} ι k i →
+              @Ne.{u_1 + 1} ι k j → @Eq.{1} PhysCompress.Perturbation (g k) PhysCompress.unchanged))) :=
+⋯
+@PhysCompress.extend_pair_perturbation.{u_1} : ∀ {ι : Type u_1} [DecidableEq.{u_1 + 1} ι] (u : Finset.{u_1} ι)
+  (p : ι → PhysCompress.ChartParticle)
+  (hp :
+    ∀ (i : ι),
+      @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+          (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u i →
+        PhysCompress.ChartParticle.Valid (p i))
+  (i j : ι) (hij : @Ne.{u_1 + 1} ι i j) (e f : PhysCompress.Perturbation)
+  (he : PhysCompress.ChartParticle.Admits (p i) e) (hf : PhysCompress.ChartParticle.Admits (p j) f),
+  @Exists.{u_1 + 1} (ι → PhysCompress.Perturbation) fun (g : ι → PhysCompress.Perturbation) =>
+    And (@PhysCompress.GlobalAdmissible.{u_1} ι u p g)
+      (And (@Eq.{1} PhysCompress.Perturbation (g i) e)
+        (And (@Eq.{1} PhysCompress.Perturbation (g j) f)
+          (∀ (k : ι),
+            @Ne.{u_1 + 1} ι k i →
+              @Ne.{u_1 + 1} ι k j → @Eq.{1} PhysCompress.Perturbation (g k) PhysCompress.unchanged)))
+theorem PhysCompress.null_pair_bound_iff_gram : ∀ (p t : PhysCompress.ChartParticle) (e f : PhysCompress.Perturbation)
+  (ε : Real),
+  Iff
+    (@LE.le.{0} Real Real.instLE
+      (@abs.{0} Real Real.lattice Real.instAddGroup
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullPairSq p t e f)
+          (PhysCompress.nullReference p t)))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε (PhysCompress.nullReference p t)))
+    (@LE.le.{0} Real Real.instLE
+      (@abs.{0} Real Real.lattice Real.instAddGroup
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (PhysCompress.minkowski (PhysCompress.reconstructNull p e) (PhysCompress.reconstructNull t f))
+          (PhysCompress.minkowski (PhysCompress.reconstructNull p PhysCompress.unchanged)
+            (PhysCompress.reconstructNull t PhysCompress.unchanged))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε
+        (PhysCompress.minkowski (PhysCompress.reconstructNull p PhysCompress.unchanged)
+          (PhysCompress.reconstructNull t PhysCompress.unchanged)))) :=
+⋯
+PhysCompress.null_pair_bound_iff_gram : ∀ (p t : PhysCompress.ChartParticle) (e f : PhysCompress.Perturbation)
+  (ε : Real),
+  Iff
+    (@LE.le.{0} Real Real.instLE
+      (@abs.{0} Real Real.lattice Real.instAddGroup
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullPairSq p t e f)
+          (PhysCompress.nullReference p t)))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε (PhysCompress.nullReference p t)))
+    (@LE.le.{0} Real Real.instLE
+      (@abs.{0} Real Real.lattice Real.instAddGroup
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (PhysCompress.minkowski (PhysCompress.reconstructNull p e) (PhysCompress.reconstructNull t f))
+          (PhysCompress.minkowski (PhysCompress.reconstructNull p PhysCompress.unchanged)
+            (PhysCompress.reconstructNull t PhysCompress.unchanged))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε
+        (PhysCompress.minkowski (PhysCompress.reconstructNull p PhysCompress.unchanged)
+          (PhysCompress.reconstructNull t PhysCompress.unchanged))))
+theorem PhysCompress.event_robust_iff.{u_1} : ∀ {ι : Type u_1} [DecidableEq.{u_1 + 1} ι] (u : Finset.{u_1} ι)
+  (p : ι → PhysCompress.ChartParticle) (ε : Real)
+  (hp :
+    ∀ (i : ι),
+      @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+          (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u i →
+        PhysCompress.ChartParticle.Valid (p i)),
+  Iff (@PhysCompress.EventRobust.{u_1} ι u p ε)
+    (∀ (i : ι),
+      @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+          (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u i →
+        ∀ (j : ι),
+          @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+              (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u j →
+            @Ne.{u_1 + 1} ι i j → PhysCompress.NullCriterion (p i) (p j) ε) :=
+⋯
+@PhysCompress.event_robust_iff.{u_1} : ∀ {ι : Type u_1} [DecidableEq.{u_1 + 1} ι] (u : Finset.{u_1} ι)
+  (p : ι → PhysCompress.ChartParticle) (ε : Real)
+  (hp :
+    ∀ (i : ι),
+      @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+          (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u i →
+        PhysCompress.ChartParticle.Valid (p i)),
+  Iff (@PhysCompress.EventRobust.{u_1} ι u p ε)
+    (∀ (i : ι),
+      @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+          (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u i →
+        ∀ (j : ι),
+          @Membership.mem.{u_1, u_1} ι (Finset.{u_1} ι)
+              (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} ι) ι (@Finset.instSetLike.{u_1} ι)) u j →
+            @Ne.{u_1 + 1} ι i j → PhysCompress.NullCriterion (p i) (p j) ε)

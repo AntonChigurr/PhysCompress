@@ -1,5 +1,19 @@
 # M7.1 theorem registry
 
+## M7.2 exact extrema and universal robustness
+
+The central declarations are in the `PhysCompress` namespace. The [elaborated export](M7_2_THEOREM_STATEMENTS.txt) gives their exact statements and assumptions. The [dependency inventory](M7_2_PROOF_DEPENDENCIES.md) includes the supporting and witness theorems. The [semantic audit](M7_2_SEMANTIC_AUDIT.md) and [kernel reports](M7_2_BUILD.log) record independent admissibility, proof structure, and verification status.
+
+| Verified identifiers | Result |
+| --- | --- |
+| `square_interval_bounds`, `square_interval_min`, `square_interval_max`, `interval_difference` | Exact scalar endpoints and full difference interval with attainment. |
+| `angular_bounds`, `angular_attainment`, `angular_dominance`, `angular_order` | Exact angular endpoints at any admissible energy coordinates, with order and dominance. |
+| `null_bounds`, `null_attainment`, `null_error_dominance` | Both exact physical massless pair endpoints and upward-error dominance. |
+| `null_robust_iff`, `null_zero_reference_iff` | Exact relative robustness criterion and zero-reference characterization. |
+| `extend_pair_perturbation`, `event_robust_iff` | Local-to-global extension and universal massless subset certificate. |
+| `clipped_stationary_minimum`, `exp_argmin_spec` | Exact closed-interval energy minimum including zero coefficients. |
+| `massive_corner_maximum`, `massive_boundary_minimum`, `massive_physical_extrema` | Exact massive energy and physical extrema, including actual attainments. |
+
 M7.1-A semantically re-audited all 21 baseline declarations. [Semantic decisions](SEMANTIC_AUDIT.md), [elaborated Lean statements](THEOREM_STATEMENTS.txt), [proof dependencies and witness statuses](PROOF_DEPENDENCIES.md), and the [fresh build log](M7_1_A_BUILD.log) record the audit.
 
 ## M7.1-A addition

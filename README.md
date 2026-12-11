@@ -12,7 +12,9 @@ The non-vacuity suite includes accepted and rejected reconstructions, exact acco
 
 ## Scope and research roadmap
 
-The current phase is M7.1-A, the semantic and non-vacuity audit. The proofs work over exact real numbers. The project has no executable compressor, finite-precision implementation, performance measurements, or guarantees for observables beyond the formalized invariant mass. Later research may address constructive algorithms, numerical error bounds, and a C++20 implementation. A separate literature audit is required before making claims of scientific novelty. A verified theorem establishes the Lean proposition under its stated hypotheses.
+The current phase is M7.2. The project proves exact, attained extrema for independent log-energy and angular perturbations. In the massless case, one analytical inequality per distinct pair is equivalent to the guarantee for every subset of every admissible global reconstruction. The massive case has an exact four-corner maximum and a minimum obtained from two lower-boundary problems. Both massive endpoints are relevant when checking absolute error.
+
+The proofs work over exact real numbers. The project has no executable compressor, finite-precision implementation, performance measurements, or guarantees for observables beyond the formalized invariant mass. Later research may address constructive algorithms, numerical error bounds, and a C++20 implementation. A separate literature audit is required before making claims of scientific novelty. A verified theorem establishes the Lean proposition under its stated hypotheses.
 
 ## Build and inspect
 
@@ -23,12 +25,16 @@ lake exe cache get
 bash scripts/verify.sh /tmp/physcompress-build.log
 ```
 
-The repository pins Lean and Mathlib. The default target includes the witness module and the kernel axiom checks. The audit script can also export the fully elaborated statements and proof snapshots with `--export`.
+The repository pins Lean and Mathlib. The default target includes both witness modules and audits every theorem constant owned by the project, including private auxiliaries. Pass `--export` to `scripts/verify.sh` after the log path to regenerate the M7.2 elaborated statement export.
 
 - [Research log](docs/RESEARCH_LOG.md)
 - [Theorem registry](docs/THEOREM_REGISTRY.md)
 - [Semantic audit](docs/SEMANTIC_AUDIT.md)
 - [Non-vacuity report](docs/NON_VACUITY_REPORT.md)
 - [Complete elaborated statements](docs/THEOREM_STATEMENTS.txt)
+- [M7.2 semantic audit](docs/M7_2_SEMANTIC_AUDIT.md)
+- [M7.2 theorem statements](docs/M7_2_THEOREM_STATEMENTS.txt)
+- [M7.2 proof dependencies](docs/M7_2_PROOF_DEPENDENCIES.md)
+- [M7.2 fresh build and kernel audit](docs/M7_2_BUILD.log)
 
 The source is available under the [MIT License](LICENSE).
