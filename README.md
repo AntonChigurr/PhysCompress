@@ -12,7 +12,9 @@ The non-vacuity suite includes accepted and rejected reconstructions, exact acco
 
 ## Scope and research roadmap
 
-The current phase is M7.2. The project proves exact, attained extrema for independent log-energy and angular perturbations. In the massless case, one analytical inequality per distinct pair is equivalent to the guarantee for every subset of every admissible global reconstruction. The massive case has an exact four-corner maximum and a minimum obtained from two lower-boundary problems. Both massive endpoints are relevant when checking absolute error.
+The current phase is M7.3. For separated massless directions, optimizing strictly positive radii in logarithmic coordinates gives a convex feasible set exactly equivalent to the universal physical subset guarantee. Strict feasibility and optimizer existence hold for positive tolerance and finite coordinate caps. The model bit budget is equivalent to the log-radius objective, and upward integer rounding preserves physical feasibility.
+
+For massive particles, the mixed coordinates give convex constraints for the exact upper extremum and a separate sufficient convex constraint for the lower error. The combined massive model admits a concrete allocation excluded by the earlier termwise bound.
 
 The proofs work over exact real numbers. The project has no executable compressor, finite-precision implementation, performance measurements, or guarantees for observables beyond the formalized invariant mass. Later research may address constructive algorithms, numerical error bounds, and a C++20 implementation. A separate literature audit is required before making claims of scientific novelty. A verified theorem establishes the Lean proposition under its stated hypotheses.
 
@@ -25,7 +27,7 @@ lake exe cache get
 bash scripts/verify.sh /tmp/physcompress-build.log
 ```
 
-The repository pins Lean and Mathlib. The default target includes both witness modules and audits every theorem constant owned by the project, including private auxiliaries. Pass `--export` to `scripts/verify.sh` after the log path to regenerate the M7.2 elaborated statement export.
+The repository pins Lean and Mathlib. The default target includes all witness modules and audits every theorem constant owned by the project, including private auxiliaries. Pass `--export` to `scripts/verify.sh` after the log path to regenerate the M7.3 elaborated statement export.
 
 - [Research log](docs/RESEARCH_LOG.md)
 - [Theorem registry](docs/THEOREM_REGISTRY.md)
@@ -36,5 +38,9 @@ The repository pins Lean and Mathlib. The default target includes both witness m
 - [M7.2 theorem statements](docs/M7_2_THEOREM_STATEMENTS.txt)
 - [M7.2 proof dependencies](docs/M7_2_PROOF_DEPENDENCIES.md)
 - [M7.2 fresh build and kernel audit](docs/M7_2_BUILD.log)
+- [M7.3 semantic audit](docs/M7_3_SEMANTIC_AUDIT.md)
+- [M7.3 theorem statements](docs/M7_3_THEOREM_STATEMENTS.txt)
+- [M7.3 proof dependencies](docs/M7_3_PROOF_DEPENDENCIES.md)
+- [M7.3 fresh build and kernel audit](docs/M7_3_BUILD.log)
 
 The source is available under the [MIT License](LICENSE).

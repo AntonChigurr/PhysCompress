@@ -1,4 +1,18 @@
-# M7.1 theorem registry
+# PhysCompress theorem registry
+
+## M7.3 exact convex reformulation
+
+The declarations below are in `PhysCompress` unless otherwise specified. The [elaborated export](M7_3_THEOREM_STATEMENTS.txt) gives the exact assumptions and conclusions. The [semantic audit](M7_3_SEMANTIC_AUDIT.md), [dependency inventory](M7_3_PROOF_DEPENDENCIES.md), and [build and kernel log](M7_3_BUILD.log) record verification.
+
+| Verified identifiers | Statement summary and domain |
+| --- | --- |
+| `logRadiusEquiv`, `finite_log_sum_exp_convex` | Coordinatewise exponential is a bijection onto strictly positive radii. A finite affine exponential sum with nonnegative weights and at least one positive weight has a convex logarithm. |
+| `pairQ_pos`, `angular_exp_sum`, `pairF_convex`, `pairF_criterion`, `pairF_robust` | Exact positive angular expansion and convex pair constraint. Positive separation and threshold justify the log equivalence. Positive nominal energies justify the physical equivalence. |
+| `log_feasible_convex`, `log_feasible_physical` | Convex cap-and-pair feasible set. For finite separated events with positive nominal energies and positive log thresholds, membership is equivalent to the caps and universal physical robustness. |
+| `log_strict_feasible`, `log_superlevel_compact`, `log_global_maximizer` | Strict feasibility at positive tolerance and finite caps, and attainment of the sum optimum on a compact restricted superlevel. |
+| `modelBudget_formula`, `continuous_optimum_iff`, `rounding_preserves`, `rounding_vs_integer_optimum` | Fixed positive scales, caps at most their logarithms, and exact continuous model-cost equivalence. Rounding preserves the physical guarantee and is within strictly (3n) model bits of integer optimality when (n>0). |
+| `mixed_corner_log_convex`, `mixed_upper_physical_iff`, `mixed_lower_guarantee`, `mixed_improved_convex`, `mixed_objective_concave` | Mixed positive energy radii and logarithmic angular radii. Exact convex upper criterion for positive nominal energies and reference threshold, with a convex sufficient lower criterion and concave objective. |
+| `mixed_old_implies_improved`, `ConvexityWitnesses.massive_strict_inclusion` | Old-model inclusion and a strict example at tolerance (1/20). |
 
 ## M7.2 exact extrema and universal robustness
 

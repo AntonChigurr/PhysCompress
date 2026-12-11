@@ -1,0 +1,47 @@
+# M7.3 semantic audit
+
+## Domain and independent definitions
+
+`NominalParticle` contains only the immutable chart coordinates `q,x,y`. A logarithmic allocation is a real function on `ι × Fin 3`. For a finite particle type `ι`, this gives a finite-dimensional real vector space with three coordinates per particle. The coordinates numbered zero, one, and two correspond to the energy-log, first angular, and second angular radii. `logRadiusEquiv` gives the bijection from all real vectors onto strictly positive radius vectors by applying exp coordinatewise, with log as its inverse. Zero radii are outside this chart. The preceding physical theory still treats zero radii.
+
+`allocate` uses the original `ChartParticle` constructor and leaves nominal coordinates unchanged. The baseline admissibility and reconstruction definitions therefore govern the physical interpretation. Positive nominal `q` guarantees validity of each allocated chart. `Separated` requires positive squared angular separation for distinct particle indices, and Lean proves this is equivalent to inequality of the ordered pairs of angular coordinates. The intended application assumes a finite real cap on every log coordinate and `0 < ε < 1`. The exact pair and event equivalences only need `1 + ε > 0`; strict feasibility and optimizer existence use `ε > 0`. The existence proofs concern the analytical feasible set and do not need the nominal energies. Their physical interpretation requires positive nominal energies.
+
+## Finite log-sum-exp and exact massless constraints
+
+`PreservesBlend` is the affine identity for all real weights summing to one. It includes no convexity premise. To prove finite weighted log-sum-exp convexity, the proof first establishes a positive sum at every vector using a positive coefficient and nonnegative remaining terms. It then normalizes each endpoint by its own sum, applies convexity of exp termwise, and sums the normalized terms. Every normalization divides by a strictly positive whole sum. No division by an individual coefficient is used.
+
+`pairQ` is the exact angular upper value from M7.2. It is strictly positive even when some nominal coordinate differences vanish. Its finite expansion uses two angular axes and all ordered products of the three factors on each axis. The coefficients are nonnegative. A unit coefficient guarantees a nonzero sum. `pairF` adds the two exponential energy radii, adds the log of this angular value, and subtracts the log of the positive reference threshold. Its convexity follows from the finite log-sum-exp result and convexity of the exponentials of coordinate projections.
+
+The log inequality is equivalent to the original `NullCriterion` by strict monotonicity of log on positive values. Applying `null_robust_iff` proves equivalence to universal robustness for actual perturbed four-momenta. For the complete finite event, pointwise pair equivalence and the baseline `event_robust_iff` give the same physical quantifiers: every admissible global reconstruction, then every subset of that reconstruction. The proof inherits the baseline local-to-global extension and makes no simultaneous attainment assumption. The cap intersection is convex and closed. Coincident distinct particles have zero reference and require zero independent angular radii, so pure relative robustness is impossible for them inside the positive-radius chart.
+
+## Strict feasibility and optimizer existence
+
+For the constant log vector with coordinate `t`, the radius `exp t` tends to zero as `t` tends to minus infinity. Continuity gives a limit of exactly the squared angular separation for the original analytical upper expression. A positive tolerance and positive separation give strict slack at the limit. A finite intersection combines all eventually strict pair and cap inequalities. This yields an actual vector satisfying every constraint strictly.
+
+For any feasible reference vector `z₀`, restrict to feasible vectors whose objective is at least `S(z₀)`. The reference vector belongs to this set. The sum over the other coordinates is bounded by the sum of their caps, so coordinate `k` is bounded below by `S(z₀) − ∑_{j≠k} cap_j`. This is a closed subset of a compact product interval. Continuity of the finite sum gives a maximum there, and feasible vectors outside that superlevel have lower objective. The proof applies no compactness assumption to the unrestricted feasible set.
+
+## Model bits and discrete rounding
+
+With positive scales, each model cost is `(log scale − z)/log 2`. Therefore minimizing total continuous model bits is equivalent to maximizing the coordinate sum. The optional bit caps enforce `cap_k ≤ log(scale_k)`; together with feasibility this makes every continuous bit count nonnegative. Taking the integer ceiling and storing it as a natural number preserves the ceiling value. The reconstructed log radius `log(scale) − rounded_bits * log 2` is no greater than the original coordinate. Radius monotonicity applies directly to the existing `NullCriterion`: decreasing radii decreases the exponential energy factor and the nonnegative angular upper value. Coordinate caps and actual event robustness are preserved.
+
+Each ceiling is less than one bit above its continuous value. A strict total gap requires a nonempty particle type. The number of coordinates is `3 * card ι`. A feasible rounded vector supplies a witness for the integer feasible set. The proof chooses a least attainable natural total cost and compares it with the rounded total and the continuous optimum. The objective models allocation cost for positive radii at fixed scales. It makes no claim about serialized file size, metadata, entropy coding, or all possible compressors.
+
+## Massive formulation
+
+The mixed variables use the energy radius directly, with a strictly positive domain, and log variables for the angular radii. The nominal doubled scalar product is `C₀ = KD+B+C`; Lean proves this equals the actual baseline invariant at zero perturbation. Positive nominal energies give `K > 0` and nonnegative mass coefficients. The logarithmic upper constraints need `C₀ > 0` and `1 + ε > 0`.
+
+Each upper corner is a positive finite exponential sum. Its angular terms use the exact angular polynomial expansion with an added affine corner-energy term. The other two terms are the mass ratios with affine energy exponents. The four inequalities are equivalent to the M7.2 exact upper-extremum bound, and maximum attainment gives both directions of equivalence with the actual universal upper guarantee.
+
+The sufficient lower loss is the sum of the angular linear loss and the radius term with coefficient `KD + |B-C|`. The proof bounds angular loss using the nearest feasible angular displacement. It controls the energy term by `exp(-R) ≥ 1-R` and `exp(-R) ≤ 1`. The two mass terms use `exp(x) ≥ 1+x` and the bound on the energy difference. This lower-loss function is convex, so its sublevel and the intersection with the four upper constraints and positive-radius domain are convex. The objective is concave by concavity of log on positive reals and linearity of the remaining terms. The massive two-sided guarantee is sufficient. Only its upper half is proved exact.
+
+The old model dominates every corner by bounding each exponential by `exp(R)`. Expanding the angular upper polynomial shows that the old model also has at least the declared angular loss available in its slack. The remaining slack dominates the energy loss because `exp(R) ≥ 1 + R` and `|B-C| ≤ B+C`. The rational-log witness proves strict set inclusion on a concrete pair. This does not assert strict improvement of optimization values on all events.
+
+## Witnesses and integrity
+
+The three-particle event has angular directions `(0,0)`, `(1,0)`, and `(0,1)`. All radii `1/1000` satisfy actual event robustness at tolerance `1/20`; all radii one fail it. Radii `1/2000` give a second feasible vector, and the midpoint in logarithmic coordinates is feasible. A concrete pair checks equality of the logarithmic and existing criterion. A coincident pair fails at every tolerance for positive angular radii. With scale `3/2000`, each of the nine continuous bits lies strictly between zero and one and rounds to one. The positive-radius allocation is optimal under its witness caps, and the rounded allocation still satisfies the actual event guarantee. The massive strict-inclusion witness uses `log(11/10)` as the direct energy radii and `1/100` as the angular radii.
+
+The preserved M7.2 definitions and theorem bodies are checked against the accepted Git commit. The audit loads every project proof module with private access and enumerates the theorem constants from the Lean environment. The textual declaration matcher is secondary and supplies the named statement export. The proofs use Lean kernel-checked tactics and the pinned Mathlib theorems. No circularity was found. KKT, uniqueness, and strong duality are outside M7.3.
+
+The [elaborated statements](M7_3_THEOREM_STATEMENTS.txt), [proof dependencies](M7_3_PROOF_DEPENDENCIES.md), and [fresh build log](M7_3_BUILD.log) record the results.
+
+The fresh WSL build used Lean 4.36.0-rc2 and Lake 5.0.0-src+b35cb10 with the unchanged pinned Mathlib revision. All 6,352 jobs completed with zero warnings. The audit covered all 117 preserved named theorems and 81 new named theorems, with 335 individual kernel reports including generated declarations. It found only the allowed Lean dependencies and no outstanding M7.3 obligations.

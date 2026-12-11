@@ -11,6 +11,15 @@ import all PhysCompress.ExponentialExtrema
 import all PhysCompress.MassiveExtrema
 public import PhysCompress.ExtremaWitnesses
 import all PhysCompress.ExtremaWitnesses
+import all PhysCompress.LogSumExp
+import all PhysCompress.ConvexAllocation
+import all PhysCompress.EventOptimization
+import all PhysCompress.Existence
+import all PhysCompress.BitBudget
+import all PhysCompress.MassiveConvexity
+import all PhysCompress.MassiveGuarantee
+public import PhysCompress.ConvexityWitnesses
+import all PhysCompress.ConvexityWitnesses
 meta import Lean
 
 open Lean Elab Command in
