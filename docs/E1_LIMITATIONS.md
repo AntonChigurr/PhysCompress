@@ -1,0 +1,10 @@
+# E1.0 limitations
+
+- This is a CPU Python prototype for canonical massless triples. It does not infer massless data from arbitrary four-vectors. The current binary format uses positional identities and carries no other particle fields.
+- The mathematical optimum concerns a continuous positive-radius box model. The implementation uses binary64 SLSQP, optional multiplier estimates, conservative caps, width rounding, and independently verified candidate reconstructions. Numerical optimality gaps are diagnostics. Final physical and coordinate acceptance uses exact rational arithmetic.
+- The angular domains and width limit can favor some distributions and force lossless records for others. Fallback retains original bytes even if stronger quantization could preserve a particular event. No quantizer is tried for duplicate directions. The codec handles exact zero pair mass in its verifier.
+- The exact all-pairs verifier and dense optimizer Jacobian are intentionally bounded to small experiments. This provides no large-scale throughput or memory claim. RSS values are process high-water marks and include library imports.
+- Packed width metadata, file framing, and fallback affect actual file cost. Zstandard works on the full stream, so inner-section accounting and outer frame sizes are reported separately. Zstandard has no section-independent byte counts.
+- The convex and greedy methods size an entire robust perturbation box. The fixed-width and float32 baselines rely on verification of their realized reconstruction, which can pass even when a hypothetical full box would fail. All reported files meet the same exact checks on the actual decoded data.
+- The development corpus is small and synthetic. The fixed-width grids, greedy rule, and one Zstandard level are specific comparators. A development ratio neither establishes scientific novelty nor predicts experimental datasets or held-out performance.
+- Decoder CRC-32 is an integrity check for accidental corruption. Format version 1 provides no authentication, random access index, or recovery after a damaged frame.

@@ -1,0 +1,12 @@
+{
+  "split": "development",
+  "seed": 1701,
+  "events": 42,
+  "particles": 882,
+  "repeats": 3,
+  "warmups": 1,
+  "python": "3.14.10",
+  "operating_system": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "peak_rss_bytes": 106692608
+}

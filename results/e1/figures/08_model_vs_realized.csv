@@ -1,0 +1,16 @@
+method,percent,events,particles,saved_bits_per_particle
+continuous model,1.0,24,504,147.73713313545306
+rounded widths,1.0,24,504,146.4265873015873
+record incl. widths + padding,1.0,24,504,126.33333333333333
+continuous model,0.1,24,504,137.9694099929422
+rounded widths,0.1,24,504,136.34325396825398
+record incl. widths + padding,0.1,24,504,116.25396825396825
+continuous model,0.01,23,502,128.04679696930657
+rounded widths,0.01,23,502,126.5398406374502
+record incl. widths + padding,0.01,23,502,106.5179282868526
+continuous model,5.0,24,504,153.62351871101293
+rounded widths,5.0,24,504,152.41071428571428
+record incl. widths + padding,5.0,24,504,132.36507936507937
+continuous model,0.5,24,504,144.8377124501559
+rounded widths,0.5,24,504,143.48611111111111
+record incl. widths + padding,0.5,24,504,123.41269841269842

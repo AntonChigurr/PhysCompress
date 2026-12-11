@@ -12,13 +12,15 @@ The non-vacuity suite includes accepted and rejected reconstructions, exact acco
 
 ## Scope and research roadmap
 
-The current phase is M7.4. For separated massless directions, the exact convex physical allocation problem has a unique optimizer under positive tolerance and finite caps. The formalization proves the pair derivatives, KKT necessity and sufficiency, and strong duality with attainment. Arbitrary nonnegative pair multipliers give an exact real-arithmetic optimality-gap bound that also certifies the rounded model bit allocation.
+The current phase is E1.0, a CPU Python prototype for canonical massless events. It writes versioned packed binary files, decodes without the original events, and checks every pair and the coordinate caps with exact rational arithmetic. It compares the real serialized sizes against raw, Zstandard, verified float32, uniform, and greedy baselines on synthetic development data. [Measured results](docs/E1_RESULTS.md) · [Reproduction commands](docs/E1_REPRODUCIBILITY.md)
+
+The Lean foundations prove that for separated massless directions, the exact convex physical allocation problem has a unique optimizer under positive tolerance and finite caps. They establish pair derivatives, KKT necessity and sufficiency, and strong duality with attainment. Arbitrary nonnegative pair multipliers give an exact real-arithmetic optimality-gap bound that also certifies the rounded model bit allocation.
 
 At most three active constraints per particle are needed in a sparse optimality certificate. The supported constraints preserve the optimal value and unique optimizer. The project also proves safe cap-based screening and worst-case irredundancy of any selected pair.
 
 For massive particles, the mixed coordinates give convex constraints for the exact upper extremum and a separate sufficient convex constraint for the lower error. The combined massive model admits a concrete allocation excluded by the earlier termwise bound.
 
-The proofs work over exact real numbers. The project has no executable compressor, finite-precision implementation, performance measurements, or guarantees for observables beyond the formalized invariant mass. Later research may address constructive algorithms, numerical error bounds, and a C++20 implementation. A separate literature audit is required before making claims of scientific novelty. A verified theorem establishes the Lean proposition under its stated hypotheses.
+The proofs work over exact real numbers. The prototype uses a floating-point optimizer and independent exact acceptance tests. Its measurements apply to the configured synthetic cases and the supported invariant-mass and coordinate guarantees. A separate literature audit is required before making claims of scientific novelty. [Architecture and format](docs/E1_ARCHITECTURE.md) · [Experiment protocol](docs/E1_EXPERIMENT_PROTOCOL.md) · [Limitations](docs/E1_LIMITATIONS.md)
 
 ## Build and inspect
 

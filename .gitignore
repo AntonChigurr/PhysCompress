@@ -1,4 +1,8 @@
 /.lake/
+/.venv/
+/.pytest_cache/
+/results/e1/work/
+/results/e1/validation/work/
 /.cache/
 /build/
 /data/
