@@ -1,11 +1,11 @@
-"""Verify the environment-backed proof audit and export the M7.3 declarations."""
+"""Verify the environment-backed proof audit and export the M7.4 declarations."""
 from argparse import ArgumentParser
 from pathlib import Path
 import re
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "1338a517343a0d6eabd7efd2d450d6ebb36728f9"
+BASE = "3e43d65b70d10e38e088366adf0989ef35f06061"
 EXPECTED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 AUDIT = "PhysCompress/Audit.lean"
 ROOT_MODULE = "PhysCompress.lean"
@@ -57,7 +57,7 @@ def main():
     require(private_imports == modules, "Audit must import every proof module with private access")
     baseline = {name for source in original.values() for kind, name in source_declarations(source)
                 if kind in {"theorem", "lemma"}}
-    require(len(baseline) == 117, "Unexpected M7.2 baseline theorem count")
+    require(len(baseline) == 198, "Unexpected M7.3 baseline theorem count")
     for path, text in original.items():
         if path != AUDIT:
             require(sources.get(path) == text, f"Baseline proof file changed: {path}")
@@ -82,7 +82,7 @@ def main():
     new_claims = {name for name, kind in declarations.items() if kind in {"theorem", "lemma"}}
     require(new_claims <= audited, f"Missing theorem reports: {sorted(new_claims - audited)}")
     if args.export:
-        export = ROOT / ".lake" / "M73Statements.lean"
+        export = ROOT / ".lake" / "M74Statements.lean"
         commands = ["import PhysCompress", "set_option pp.all true", "set_option pp.proofs false"]
         for name, kind in declarations.items():
             commands.append(f"#print {name}")
@@ -90,7 +90,7 @@ def main():
                 commands.append(f"set_option pp.proofs true in\n#check @{name}")
         export.write_text("\n".join(commands) + "\n", encoding="utf-8", newline="\n")
         result = command("lake", "env", "lean", str(export))
-        (ROOT / "docs/M7_3_THEOREM_STATEMENTS.txt").write_text(result, encoding="utf-8", newline="\n")
+        (ROOT / "docs/M7_4_THEOREM_STATEMENTS.txt").write_text(result, encoding="utf-8", newline="\n")
     print(f"{len(baseline)} baseline theorem statements, {len(new_claims)} new theorem statements, "
           f"{len(entries)} kernel reports including generated declarations.")
 

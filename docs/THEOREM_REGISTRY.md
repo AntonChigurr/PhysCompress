@@ -1,5 +1,19 @@
 # PhysCompress theorem registry
 
+## M7.4 global optimality and sparse certificates
+
+The [elaborated export](M7_4_THEOREM_STATEMENTS.txt), [semantic audit](M7_4_SEMANTIC_AUDIT.md), [dependency inventory](M7_4_PROOF_DEPENDENCIES.md), and [build log](M7_4_BUILD.log) give exact statements and results. Identifiers below are in `PhysCompress`.
+
+| Verified identifiers | Result |
+| --- | --- |
+| `finite_log_sum_exp_strict_convex`, `pairF_directional_strict` | Affine exponent differences among positive terms give strict convexity. A physical pair is strict when a local coordinate changes. |
+| `exists_unique_log_maximizer`, `exists_unique_physical_maximizer`, `exists_unique_model_bit_allocation` | A unique optimizer exists under positive tolerance and separation, with physical equivalence for positive nominal energies and unique model bits for positive scales. |
+| `pair_directional_derivative`, `pair_gradient_local`, `pair_gradient_unrelated`, `pair_supporting` | The analytical gradient gives the derivative on every affine line and the supporting inequality. |
+| `kkt_necessary`, `kkt_sufficient`, `strong_duality` | Slater multiplier existence, global optimality from KKT, and an attained extended-real dual minimum equal to the primal value. |
+| `certified_objective_gap`, `certified_model_gap`, `certified_rounding_gap` | The coordinate box and arbitrary nonnegative pair multipliers certify objective and model-bit gaps, including the rounded integer cost. |
+| `conic_caratheodory_finite`, `sparse_kkt_certificate` | At most `3 * card ι` positive weights across active pair and cap rows. The same unique optimizer and value solve the supported problem. |
+| `geometric_screen`, `geometric_distance_threshold`, `screened_feasible_eq`, `worst_case_pair_irredundancy` | Sound cap screening and equivalent sufficient distance threshold, together with adversarial allocations for any selected pair. |
+
 ## M7.3 exact convex reformulation
 
 The declarations below are in `PhysCompress` unless otherwise specified. The [elaborated export](M7_3_THEOREM_STATEMENTS.txt) gives the exact assumptions and conclusions. The [semantic audit](M7_3_SEMANTIC_AUDIT.md), [dependency inventory](M7_3_PROOF_DEPENDENCIES.md), and [build and kernel log](M7_3_BUILD.log) record verification.

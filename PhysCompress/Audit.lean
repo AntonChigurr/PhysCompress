@@ -20,6 +20,20 @@ import all PhysCompress.MassiveConvexity
 import all PhysCompress.MassiveGuarantee
 public import PhysCompress.ConvexityWitnesses
 import all PhysCompress.ConvexityWitnesses
+import all PhysCompress.StrictConvexity
+import all PhysCompress.OptimizationConstraints
+import all PhysCompress.UniqueOptimum
+import all PhysCompress.Gradients
+import all PhysCompress.MultiplierSeparation
+import all PhysCompress.KKT
+import all PhysCompress.Duality
+import all PhysCompress.OptimalityGap
+import all PhysCompress.ConicCaratheodory
+import all PhysCompress.SparseCertificate
+import all PhysCompress.ConstraintScreening
+import all PhysCompress.Irredundancy
+public import PhysCompress.OptimalityWitnesses
+import all PhysCompress.OptimalityWitnesses
 meta import Lean
 
 open Lean Elab Command in

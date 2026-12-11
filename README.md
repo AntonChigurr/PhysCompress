@@ -12,7 +12,9 @@ The non-vacuity suite includes accepted and rejected reconstructions, exact acco
 
 ## Scope and research roadmap
 
-The current phase is M7.3. For separated massless directions, optimizing strictly positive radii in logarithmic coordinates gives a convex feasible set exactly equivalent to the universal physical subset guarantee. Strict feasibility and optimizer existence hold for positive tolerance and finite coordinate caps. The model bit budget is equivalent to the log-radius objective, and upward integer rounding preserves physical feasibility.
+The current phase is M7.4. For separated massless directions, the exact convex physical allocation problem has a unique optimizer under positive tolerance and finite caps. The formalization proves the pair derivatives, KKT necessity and sufficiency, and strong duality with attainment. Arbitrary nonnegative pair multipliers give an exact real-arithmetic optimality-gap bound that also certifies the rounded model bit allocation.
+
+At most three active constraints per particle are needed in a sparse optimality certificate. The supported constraints preserve the optimal value and unique optimizer. The project also proves safe cap-based screening and worst-case irredundancy of any selected pair.
 
 For massive particles, the mixed coordinates give convex constraints for the exact upper extremum and a separate sufficient convex constraint for the lower error. The combined massive model admits a concrete allocation excluded by the earlier termwise bound.
 
@@ -27,7 +29,7 @@ lake exe cache get
 bash scripts/verify.sh /tmp/physcompress-build.log
 ```
 
-The repository pins Lean and Mathlib. The default target includes all witness modules and audits every theorem constant owned by the project, including private auxiliaries. Pass `--export` to `scripts/verify.sh` after the log path to regenerate the M7.3 elaborated statement export.
+The repository pins Lean and Mathlib. The default target includes all witness modules and audits every theorem constant owned by the project, including private auxiliaries. Pass `--export` to `scripts/verify.sh` after the log path to regenerate the M7.4 elaborated statement export.
 
 - [Research log](docs/RESEARCH_LOG.md)
 - [Theorem registry](docs/THEOREM_REGISTRY.md)
@@ -42,5 +44,9 @@ The repository pins Lean and Mathlib. The default target includes all witness mo
 - [M7.3 theorem statements](docs/M7_3_THEOREM_STATEMENTS.txt)
 - [M7.3 proof dependencies](docs/M7_3_PROOF_DEPENDENCIES.md)
 - [M7.3 fresh build and kernel audit](docs/M7_3_BUILD.log)
+- [M7.4 semantic audit](docs/M7_4_SEMANTIC_AUDIT.md)
+- [M7.4 theorem statements](docs/M7_4_THEOREM_STATEMENTS.txt)
+- [M7.4 proof dependencies](docs/M7_4_PROOF_DEPENDENCIES.md)
+- [M7.4 fresh build and kernel audit](docs/M7_4_BUILD.log)
 
 The source is available under the [MIT License](LICENSE).
