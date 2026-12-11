@@ -1,0 +1,12 @@
+name = "PhysCompress"
+version = "0.1.0"
+defaultTargets = ["PhysCompress"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "9d581dfff2e41de989072ea63abf3daf69311520"
+
+[[lean_lib]]
+name = "PhysCompress"

@@ -1,0 +1,352 @@
+# M7.1 theorem registry
+
+The statements below reproduce the Lean declarations. Each identifier is qualified by `PhysCompress`. In the certificate module, `ι` and `κ` are implicit universe-polymorphic index types. The binders and premises give the assumptions. Proof dependencies describe the direct proof ingredients. Kernel axiom lists are transitive and come from the build audit.
+
+## `PhysCompress.minkowski_signature`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem minkowski_signature (p : FourMomentum) :
+    minkowski p p = p.e ^ 2 - p.px ^ 2 - p.py ^ 2 - p.pz ^ 2
+```
+
+**Proof dependencies** Definition of `minkowski` and ring normalization.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.lightCone_coordinates`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem lightCone_coordinates (q x y m : ℝ) :
+    (momentum q x y m).e + (momentum q x y m).pz = q ∧
+    (momentum q x y m).e - (momentum q x y m).pz =
+      q * (x ^ 2 + y ^ 2) + m ^ 2 / q ∧
+    (momentum q x y m).px = q * x ∧ (momentum q x y m).py = q * y
+```
+
+**Proof dependencies** Definition of `momentum` and ring normalization.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.mass_shell`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem mass_shell (q x y m : ℝ) (hq : q ≠ 0) :
+    minkowski (momentum q x y m) (momentum q x y m) = m ^ 2
+```
+
+**Proof dependencies** Definitions of `minkowski` and `momentum`, denominator clearing and ring normalization.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.massless_shell`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem massless_shell (q x y : ℝ) : minkowski (massless q x y) (massless q x y) = 0
+```
+
+**Proof dependencies** `mass_shell` and direct simplification at `q = 0`.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.exact_mass_preservation`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem exact_mass_preservation (q x y q' x' y' m : ℝ) (hq : q ≠ 0) (hq' : q' ≠ 0) :
+    minkowski (momentum q' x' y' m) (momentum q' x' y' m) =
+      minkowski (momentum q x y m) (momentum q x y m)
+```
+
+**Proof dependencies** `mass_shell` for both sets of chart coordinates.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.momentum_futureCausal`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem momentum_futureCausal (q x y m : ℝ) (hq : 0 < q) :
+    FutureCausal (momentum q x y m)
+```
+
+**Proof dependencies** `mass_shell` and nonnegativity of squares, products and quotients.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.lightCone_inverse`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem lightCone_inverse (p : FourMomentum) (m : ℝ)
+    (hq : p.e + p.pz ≠ 0) (hs : minkowski p p = m ^ 2) :
+    momentum (p.e + p.pz) (p.px / (p.e + p.pz)) (p.py / (p.e + p.pz)) m = p
+```
+
+**Proof dependencies** `minkowski_signature`, `div_eq_iff`, denominator clearing and coordinate equality.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.future_shell_parametrization`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem future_shell_parametrization (p : FourMomentum) (m : ℝ)
+    (he : 0 ≤ p.e) (hs : minkowski p p = m ^ 2) :
+    (0 < p.e + p.pz ∧
+      p = momentum (p.e + p.pz) (p.px / (p.e + p.pz)) (p.py / (p.e + p.pz)) m) ∨
+    (m = 0 ∧ p = boundaryRay p.e)
+```
+
+**Proof dependencies** `minkowski_signature`, `lightCone_inverse` and nonnegativity of squares.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.boundaryRay_future_massless`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem boundaryRay_future_massless (e : ℝ) (he : 0 ≤ e) :
+    FutureCausal (boundaryRay e) ∧ minkowski (boundaryRay e) (boundaryRay e) = 0
+```
+
+**Proof dependencies** Definitions of `boundaryRay`, `FutureCausal` and `minkowski`, with ring normalization.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.minkowski_nonneg`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem minkowski_nonneg (p r : FourMomentum) (hp : FutureCausal p) (hr : FutureCausal r) :
+    0 ≤ minkowski p r
+```
+
+**Proof dependencies** `minkowski_signature`, the three squared spatial minors for Cauchy–Schwarz, and `mul_le_mul`.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.massive_pair_identity`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem massive_pair_identity (qi qj xi xj yi yj mi mj : ℝ)
+    (hi : qi ≠ 0) (hj : qj ≠ 0) :
+    2 * minkowski (momentum qi xi yi mi) (momentum qj xj yj mj) =
+      qi * qj * ((xi - xj) ^ 2 + (yi - yj) ^ 2) +
+        (qj / qi) * mi ^ 2 + (qi / qj) * mj ^ 2
+```
+
+**Proof dependencies** Definitions of `minkowski` and `momentum`, denominator clearing and ring normalization.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.massless_pair_identity`
+
+**Status** Verified by Lake.
+
+**Source** [`Geometry.lean`](../PhysCompress/Geometry.lean).
+
+```lean
+theorem massless_pair_identity (qi qj xi xj yi yj : ℝ) :
+    2 * minkowski (massless qi xi yi) (massless qj xj yj) =
+      qi * qj * ((xi - xj) ^ 2 + (yi - yj) ^ 2)
+```
+
+**Proof dependencies** Definitions of `massless`, `momentum` and `minkowski`, with ring normalization.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.invariantMassSq_gram`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem invariantMassSq_gram (s : Finset ι) (p : ι → FourMomentum) :
+    invariantMassSq s p = ∑ ij ∈ s ×ˢ s, gram p ij
+```
+
+**Proof dependencies** `Finset.sum_product`, `Finset.sum_sub_distrib`, `Finset.mul_sum` and commutativity of multiplication.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.gram_nonneg`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem gram_nonneg (u : Finset ι) (p : ι → FourMomentum)
+    (hp : ∀ i ∈ u, FutureCausal (p i)) (ij : ι × ι) (hij : ij ∈ u ×ˢ u) :
+    0 ≤ gram p ij
+```
+
+**Proof dependencies** `minkowski_nonneg` and `Finset.mem_product`.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.invariantMassSq_expansion`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem invariantMassSq_expansion [DecidableEq ι] (s : Finset ι) (p : ι → FourMomentum) :
+    invariantMassSq s p =
+      (∑ i ∈ s, minkowski (p i) (p i)) + ∑ ij ∈ crossPairs s, gram p ij
+```
+
+**Proof dependencies** `invariantMassSq_gram`, `Finset.sum_filter`, `Finset.sum_product`, `Finset.sum_eq_single` and `Finset.sum_filter_add_sum_filter_not`.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.invariantMassSq_pair`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem invariantMassSq_pair [DecidableEq ι] (p : ι → FourMomentum)
+    (i j : ι) (hij : i ≠ j) :
+    invariantMassSq {i, j} p =
+      minkowski (p i) (p i) + minkowski (p j) (p j) + 2 * minkowski (p i) (p j)
+```
+
+**Proof dependencies** `invariantMassSq_gram`, `Finset.sum_product`, `Finset.sum_insert` and ring normalization.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.finite_sum_mixed`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem finite_sum_mixed (t : Finset κ) (g g' a : κ → ℝ) (ε : ℝ)
+    (h : ∀ k ∈ t, |g' k - g k| ≤ ε * g k + a k) :
+    |(∑ k ∈ t, g' k) - ∑ k ∈ t, g k| ≤ ε * (∑ k ∈ t, g k) + ∑ k ∈ t, a k
+```
+
+**Proof dependencies** `Finset.abs_sum_le_sum_abs`, `Finset.sum_le_sum` and finite-sum distributivity.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.relative_error_all_subsets`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem relative_error_all_subsets (u : Finset ι) (p p' : ι → FourMomentum) (ε : ℝ)
+    (h : ∀ i ∈ u, ∀ j ∈ u,
+      |minkowski (p' i) (p' j) - minkowski (p i) (p j)| ≤ ε * minkowski (p i) (p j)) :
+    ∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p
+```
+
+**Proof dependencies** `invariantMassSq_gram`, `finite_sum_mixed` and `Finset.mem_product`.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.massless_pair_constraints_necessary`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem massless_pair_constraints_necessary [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε : ℝ)
+    (hp : ∀ i ∈ u, minkowski (p i) (p i) = 0)
+    (hp' : ∀ i ∈ u, minkowski (p' i) (p' i) = 0)
+    (h : ∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p) :
+    ∀ i ∈ u, ∀ j ∈ u, i ≠ j →
+      |minkowski (p' i) (p' j) - minkowski (p i) (p j)| ≤ ε * minkowski (p i) (p j)
+```
+
+**Proof dependencies** `invariantMassSq_pair` and `abs_mul`, with cancellation of the common factor two.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.mixed_error_certificate`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem mixed_error_certificate [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε B : ℝ) (a : ι × ι → ℝ)
+    (hε : 0 ≤ ε)
+    (hp : ∀ i ∈ u, FutureCausal (p i))
+    (hshell : ∀ i ∈ u, minkowski (p' i) (p' i) = minkowski (p i) (p i))
+    (ha : ∀ ij ∈ crossPairs u, 0 ≤ a ij)
+    (hbudget : (∑ ij ∈ crossPairs u, a ij) ≤ B)
+    (hcross : ∀ ij ∈ crossPairs u, |gram p' ij - gram p ij| ≤ ε * gram p ij + a ij) :
+    ∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p + B
+```
+
+**Proof dependencies** `invariantMassSq_expansion`, `finite_sum_mixed`, `Finset.sum_congr`, `Finset.sum_nonneg` and `Finset.sum_le_sum_of_subset_of_nonneg`.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## `PhysCompress.massive_cross_constraints_sufficient`
+
+**Status** Verified by Lake.
+
+**Source** [`Certificates.lean`](../PhysCompress/Certificates.lean).
+
+```lean
+theorem massive_cross_constraints_sufficient [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε : ℝ) (hε : 0 ≤ ε)
+    (hp : ∀ i ∈ u, FutureCausal (p i))
+    (hshell : ∀ i ∈ u, minkowski (p' i) (p' i) = minkowski (p i) (p i))
+    (hcross : ∀ ij ∈ crossPairs u, |gram p' ij - gram p ij| ≤ ε * gram p ij) :
+    ∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p
+```
+
+**Proof dependencies** `mixed_error_certificate` with zero allowances and global budget.
+
+**Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.

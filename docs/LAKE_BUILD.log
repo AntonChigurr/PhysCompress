@@ -1,0 +1,25 @@
+✔ [6308/6316] Built PhysCompress.Geometry (8.4s)
+✔ [6310/6316] Built PhysCompress.Certificates (1.0s)
+ℹ [6312/6316] Replayed PhysCompress.Audit
+info: PhysCompress/Audit.lean:5:0: 'PhysCompress.minkowski_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:6:0: 'PhysCompress.lightCone_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:7:0: 'PhysCompress.mass_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:8:0: 'PhysCompress.massless_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:9:0: 'PhysCompress.exact_mass_preservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:10:0: 'PhysCompress.momentum_futureCausal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:11:0: 'PhysCompress.lightCone_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:12:0: 'PhysCompress.future_shell_parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:13:0: 'PhysCompress.boundaryRay_future_massless' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:14:0: 'PhysCompress.minkowski_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:15:0: 'PhysCompress.massive_pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:16:0: 'PhysCompress.massless_pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:17:0: 'PhysCompress.invariantMassSq_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:18:0: 'PhysCompress.gram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:19:0: 'PhysCompress.invariantMassSq_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:20:0: 'PhysCompress.invariantMassSq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:21:0: 'PhysCompress.finite_sum_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:22:0: 'PhysCompress.relative_error_all_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:23:0: 'PhysCompress.massless_pair_constraints_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:24:0: 'PhysCompress.mixed_error_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:25:0: 'PhysCompress.massive_cross_constraints_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6316 jobs).
