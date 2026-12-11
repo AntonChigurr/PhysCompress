@@ -1,6 +1,6 @@
 module
 
-public import PhysCompress.Certificates
+public import PhysCompress.NonVacuity
 
 #print axioms PhysCompress.minkowski_signature
 #print axioms PhysCompress.lightCone_coordinates
@@ -21,5 +21,43 @@ public import PhysCompress.Certificates
 #print axioms PhysCompress.finite_sum_mixed
 #print axioms PhysCompress.relative_error_all_subsets
 #print axioms PhysCompress.massless_pair_constraints_necessary
+#print axioms PhysCompress.massless_pair_constraints_iff
 #print axioms PhysCompress.mixed_error_certificate
 #print axioms PhysCompress.massive_cross_constraints_sufficient
+
+#print axioms PhysCompress.NonVacuity.event_physical
+#print axioms PhysCompress.NonVacuity.original_distinct
+#print axioms PhysCompress.NonVacuity.original_cross_positive
+#print axioms PhysCompress.NonVacuity.accepted_event_differs
+#print axioms PhysCompress.NonVacuity.accepted_pairwise
+#print axioms PhysCompress.NonVacuity.accepted_all_subsets
+#print axioms PhysCompress.NonVacuity.rejected_pairwise
+#print axioms PhysCompress.NonVacuity.rejected_subset
+#print axioms PhysCompress.NonVacuity.collinear_physical
+#print axioms PhysCompress.NonVacuity.collinear_zero_cross
+#print axioms PhysCompress.NonVacuity.collinear_changed
+#print axioms PhysCompress.NonVacuity.collinear_zero_tolerance
+#print axioms PhysCompress.NonVacuity.massive_coordinates
+#print axioms PhysCompress.NonVacuity.massive_shells
+#print axioms PhysCompress.NonVacuity.massive_identity_values
+#print axioms PhysCompress.NonVacuity.naive_individual_shells
+#print axioms PhysCompress.NonVacuity.naive_pair_values
+#print axioms PhysCompress.NonVacuity.naive_every_pair
+#print axioms PhysCompress.NonVacuity.naive_cross_exceeds
+#print axioms PhysCompress.NonVacuity.naive_triple_values
+#print axioms PhysCompress.NonVacuity.naive_triple_rejected
+#print axioms PhysCompress.NonVacuity.ordered_allowances
+#print axioms PhysCompress.NonVacuity.ordered_budget
+#print axioms PhysCompress.NonVacuity.mixed_accepts
+#print axioms PhysCompress.NonVacuity.mixed_triple_error
+#print axioms PhysCompress.NonVacuity.mixed_zero_budget_fails
+#print axioms PhysCompress.NonVacuity.missing_shell_fails
+#print axioms PhysCompress.NonVacuity.signed_budget_counterexample
+#print axioms PhysCompress.NonVacuity.negative_diagonal_fails
+#print axioms PhysCompress.NonVacuity.negative_tolerance_fails
+#print axioms PhysCompress.NonVacuity.massive_chart_physical
+#print axioms PhysCompress.NonVacuity.empty_subset
+#print axioms PhysCompress.NonVacuity.singleton_massless
+#print axioms PhysCompress.NonVacuity.chart_boundaries
+#print axioms PhysCompress.NonVacuity.chart_inverse_example
+#print axioms PhysCompress.NonVacuity.zero_chart_nonzero_mass_fails

@@ -98,6 +98,22 @@ theorem massless_pair_constraints_necessary [DecidableEq ι] (u : Finset ι)
   rw [← mul_sub, abs_mul, abs_of_nonneg (by norm_num : (0 : ℝ) ≤ 2)] at hpair
   linarith
 
+theorem massless_pair_constraints_iff [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε : ℝ)
+    (hp : ∀ i ∈ u, minkowski (p i) (p i) = 0)
+    (hp' : ∀ i ∈ u, minkowski (p' i) (p' i) = 0) :
+    (∀ i ∈ u, ∀ j ∈ u, i ≠ j →
+      |minkowski (p' i) (p' j) - minkowski (p i) (p j)| ≤ ε * minkowski (p i) (p j)) ↔
+    (∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p) := by
+  refine ⟨?_, massless_pair_constraints_necessary u p p' ε hp hp'⟩
+  intro h
+  apply relative_error_all_subsets u p p' ε
+  intro i hi j hj
+  by_cases hij : i = j
+  · subst j
+    simp [hp i hi, hp' i hi]
+  · exact h i hi j hj hij
+
 theorem mixed_error_certificate [DecidableEq ι] (u : Finset ι)
     (p p' : ι → FourMomentum) (ε B : ℝ) (a : ι × ι → ℝ)
     (hε : 0 ≤ ε)

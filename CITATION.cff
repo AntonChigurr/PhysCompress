@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use the PhysCompress formalization, cite this repository and record the commit used."
+title: PhysCompress
+type: software
+authors:
+  - name: AntonChigurr
+repository-code: https://github.com/AntonChigurr/PhysCompress
+license: MIT

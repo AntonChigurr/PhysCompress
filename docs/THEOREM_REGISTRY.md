@@ -1,5 +1,25 @@
 # M7.1 theorem registry
 
+M7.1-A semantically re-audited all 21 baseline declarations. [Semantic decisions](SEMANTIC_AUDIT.md), [elaborated Lean statements](THEOREM_STATEMENTS.txt), [proof dependencies and witness statuses](PROOF_DEPENDENCIES.md), and the [fresh build log](M7_1_A_BUILD.log) record the audit.
+
+## M7.1-A addition
+
+`PhysCompress.massless_pair_constraints_iff` is verified. It states that, given zero individual Gram diagonals for both events, the distinct-pair relative Gram criterion is equivalent to the relative squared-invariant-mass guarantee over every finite subset of the event. The statement below is the new certificate declaration.
+
+```lean
+theorem massless_pair_constraints_iff [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε : ℝ)
+    (hp : ∀ i ∈ u, minkowski (p i) (p i) = 0)
+    (hp' : ∀ i ∈ u, minkowski (p' i) (p' i) = 0) :
+    (∀ i ∈ u, ∀ j ∈ u, i ≠ j →
+      |minkowski (p' i) (p' j) - minkowski (p i) (p j)| ≤ ε * minkowski (p i) (p j)) ↔
+    (∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p)
+```
+
+The proof uses `relative_error_all_subsets` and `massless_pair_constraints_necessary`. Kernel dependencies are `propext`, `Classical.choice` and `Quot.sound`. The 36 new witness theorems are part of the default build and individually listed in the linked witness status table.
+
+## Baseline declarations
+
 The statements below reproduce the Lean declarations. Each identifier is qualified by `PhysCompress`. In the certificate module, `ι` and `κ` are implicit universe-polymorphic index types. The binders and premises give the assumptions. Proof dependencies describe the direct proof ingredients. Kernel axiom lists are transitive and come from the build audit.
 
 ## `PhysCompress.minkowski_signature`

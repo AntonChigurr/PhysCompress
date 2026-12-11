@@ -1,0 +1,678 @@
+===== PhysCompress.lean =====
+module
+
+public import PhysCompress.Audit
+
+===== PhysCompress/Audit.lean =====
+module
+
+public import PhysCompress.NonVacuity
+
+#print axioms PhysCompress.minkowski_signature
+#print axioms PhysCompress.lightCone_coordinates
+#print axioms PhysCompress.mass_shell
+#print axioms PhysCompress.massless_shell
+#print axioms PhysCompress.exact_mass_preservation
+#print axioms PhysCompress.momentum_futureCausal
+#print axioms PhysCompress.lightCone_inverse
+#print axioms PhysCompress.future_shell_parametrization
+#print axioms PhysCompress.boundaryRay_future_massless
+#print axioms PhysCompress.minkowski_nonneg
+#print axioms PhysCompress.massive_pair_identity
+#print axioms PhysCompress.massless_pair_identity
+#print axioms PhysCompress.invariantMassSq_gram
+#print axioms PhysCompress.gram_nonneg
+#print axioms PhysCompress.invariantMassSq_expansion
+#print axioms PhysCompress.invariantMassSq_pair
+#print axioms PhysCompress.finite_sum_mixed
+#print axioms PhysCompress.relative_error_all_subsets
+#print axioms PhysCompress.massless_pair_constraints_necessary
+#print axioms PhysCompress.massless_pair_constraints_iff
+#print axioms PhysCompress.mixed_error_certificate
+#print axioms PhysCompress.massive_cross_constraints_sufficient
+
+#print axioms PhysCompress.NonVacuity.event_physical
+#print axioms PhysCompress.NonVacuity.original_distinct
+#print axioms PhysCompress.NonVacuity.original_cross_positive
+#print axioms PhysCompress.NonVacuity.accepted_event_differs
+#print axioms PhysCompress.NonVacuity.accepted_pairwise
+#print axioms PhysCompress.NonVacuity.accepted_all_subsets
+#print axioms PhysCompress.NonVacuity.rejected_pairwise
+#print axioms PhysCompress.NonVacuity.rejected_subset
+#print axioms PhysCompress.NonVacuity.collinear_physical
+#print axioms PhysCompress.NonVacuity.collinear_zero_cross
+#print axioms PhysCompress.NonVacuity.collinear_changed
+#print axioms PhysCompress.NonVacuity.collinear_zero_tolerance
+#print axioms PhysCompress.NonVacuity.massive_coordinates
+#print axioms PhysCompress.NonVacuity.massive_shells
+#print axioms PhysCompress.NonVacuity.massive_identity_values
+#print axioms PhysCompress.NonVacuity.naive_individual_shells
+#print axioms PhysCompress.NonVacuity.naive_pair_values
+#print axioms PhysCompress.NonVacuity.naive_every_pair
+#print axioms PhysCompress.NonVacuity.naive_cross_exceeds
+#print axioms PhysCompress.NonVacuity.naive_triple_values
+#print axioms PhysCompress.NonVacuity.naive_triple_rejected
+#print axioms PhysCompress.NonVacuity.ordered_allowances
+#print axioms PhysCompress.NonVacuity.ordered_budget
+#print axioms PhysCompress.NonVacuity.mixed_accepts
+#print axioms PhysCompress.NonVacuity.mixed_triple_error
+#print axioms PhysCompress.NonVacuity.mixed_zero_budget_fails
+#print axioms PhysCompress.NonVacuity.missing_shell_fails
+#print axioms PhysCompress.NonVacuity.signed_budget_counterexample
+#print axioms PhysCompress.NonVacuity.negative_diagonal_fails
+#print axioms PhysCompress.NonVacuity.negative_tolerance_fails
+#print axioms PhysCompress.NonVacuity.massive_chart_physical
+#print axioms PhysCompress.NonVacuity.empty_subset
+#print axioms PhysCompress.NonVacuity.singleton_massless
+#print axioms PhysCompress.NonVacuity.chart_boundaries
+#print axioms PhysCompress.NonVacuity.chart_inverse_example
+#print axioms PhysCompress.NonVacuity.zero_chart_nonzero_mass_fails
+
+===== PhysCompress/Certificates.lean =====
+module
+
+public import PhysCompress.Geometry
+
+@[expose] public section
+
+open scoped BigOperators
+
+namespace PhysCompress
+
+noncomputable section
+
+variable {ι κ : Type*}
+
+def totalMomentum (s : Finset ι) (p : ι → FourMomentum) : FourMomentum :=
+  ⟨∑ i ∈ s, (p i).e, ∑ i ∈ s, (p i).px, ∑ i ∈ s, (p i).py, ∑ i ∈ s, (p i).pz⟩
+
+def invariantMassSq (s : Finset ι) (p : ι → FourMomentum) : ℝ :=
+  minkowski (totalMomentum s p) (totalMomentum s p)
+
+def gram (p : ι → FourMomentum) (ij : ι × ι) : ℝ :=
+  minkowski (p ij.1) (p ij.2)
+
+/-- Both orientations of each distinct pair occur, each with coefficient one. -/
+def crossPairs [DecidableEq ι] (s : Finset ι) : Finset (ι × ι) :=
+  (s ×ˢ s).filter (fun ij => ij.1 ≠ ij.2)
+
+theorem invariantMassSq_gram (s : Finset ι) (p : ι → FourMomentum) :
+    invariantMassSq s p = ∑ ij ∈ s ×ˢ s, gram p ij := by
+  rw [Finset.sum_product]
+  simp only [invariantMassSq, totalMomentum, gram, minkowski, Finset.sum_sub_distrib,
+    Finset.mul_sum, mul_comm]
+
+theorem gram_nonneg (u : Finset ι) (p : ι → FourMomentum)
+    (hp : ∀ i ∈ u, FutureCausal (p i)) (ij : ι × ι) (hij : ij ∈ u ×ˢ u) :
+    0 ≤ gram p ij := by
+  obtain ⟨hi, hj⟩ := Finset.mem_product.mp hij
+  exact minkowski_nonneg _ _ (hp _ hi) (hp _ hj)
+
+theorem invariantMassSq_expansion [DecidableEq ι] (s : Finset ι) (p : ι → FourMomentum) :
+    invariantMassSq s p =
+      (∑ i ∈ s, minkowski (p i) (p i)) + ∑ ij ∈ crossPairs s, gram p ij := by
+  rw [invariantMassSq_gram]
+  have hdiag : (∑ ij ∈ (s ×ˢ s).filter (fun ij => ij.1 = ij.2), gram p ij) =
+      ∑ i ∈ s, minkowski (p i) (p i) := by
+    rw [Finset.sum_filter, Finset.sum_product]
+    apply Finset.sum_congr rfl
+    intro i hi
+    rw [Finset.sum_eq_single i]
+    · simp [gram]
+    · intro j _ hji
+      simp [Ne.symm hji]
+    · exact fun hn => (hn hi).elim
+  rw [← hdiag]
+  exact (Finset.sum_filter_add_sum_filter_not _ (fun ij : ι × ι => ij.1 = ij.2) _).symm
+
+theorem invariantMassSq_pair [DecidableEq ι] (p : ι → FourMomentum)
+    (i j : ι) (hij : i ≠ j) :
+    invariantMassSq {i, j} p =
+      minkowski (p i) (p i) + minkowski (p j) (p j) + 2 * minkowski (p i) (p j) := by
+  rw [invariantMassSq_gram, Finset.sum_product]
+  simp [Finset.sum_insert, hij, gram, minkowski]
+  ring
+
+theorem finite_sum_mixed (t : Finset κ) (g g' a : κ → ℝ) (ε : ℝ)
+    (h : ∀ k ∈ t, |g' k - g k| ≤ ε * g k + a k) :
+    |(∑ k ∈ t, g' k) - ∑ k ∈ t, g k| ≤ ε * (∑ k ∈ t, g k) + ∑ k ∈ t, a k := by
+  rw [← Finset.sum_sub_distrib, Finset.mul_sum, ← Finset.sum_add_distrib]
+  exact (Finset.abs_sum_le_sum_abs _ _).trans (Finset.sum_le_sum h)
+
+/-- Entrywise relative bounds sum over every subset, with no division by its mass. -/
+theorem relative_error_all_subsets (u : Finset ι) (p p' : ι → FourMomentum) (ε : ℝ)
+    (h : ∀ i ∈ u, ∀ j ∈ u,
+      |minkowski (p' i) (p' j) - minkowski (p i) (p j)| ≤ ε * minkowski (p i) (p j)) :
+    ∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p := by
+  intro s hs
+  simp only [invariantMassSq_gram]
+  simpa using finite_sum_mixed (s ×ˢ s) (gram p) (gram p') (fun _ => 0) ε
+    (fun ij hij => by
+      obtain ⟨hi, hj⟩ := Finset.mem_product.mp hij
+      simpa [gram] using h ij.1 (hs hi) ij.2 (hs hj))
+
+theorem massless_pair_constraints_necessary [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε : ℝ)
+    (hp : ∀ i ∈ u, minkowski (p i) (p i) = 0)
+    (hp' : ∀ i ∈ u, minkowski (p' i) (p' i) = 0)
+    (h : ∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p) :
+    ∀ i ∈ u, ∀ j ∈ u, i ≠ j →
+      |minkowski (p' i) (p' j) - minkowski (p i) (p j)| ≤ ε * minkowski (p i) (p j) := by
+  intro i hi j hj hij
+  have hpair := h {i, j} (by
+    intro k hk
+    rcases Finset.mem_insert.mp hk with rfl | hk
+    · exact hi
+    · rwa [Finset.mem_singleton.mp hk])
+  rw [invariantMassSq_pair p' i j hij, invariantMassSq_pair p i j hij] at hpair
+  simp only [hp i hi, hp j hj, hp' i hi, hp' j hj, add_zero, zero_add] at hpair
+  rw [← mul_sub, abs_mul, abs_of_nonneg (by norm_num : (0 : ℝ) ≤ 2)] at hpair
+  linarith
+
+theorem massless_pair_constraints_iff [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε : ℝ)
+    (hp : ∀ i ∈ u, minkowski (p i) (p i) = 0)
+    (hp' : ∀ i ∈ u, minkowski (p' i) (p' i) = 0) :
+    (∀ i ∈ u, ∀ j ∈ u, i ≠ j →
+      |minkowski (p' i) (p' j) - minkowski (p i) (p j)| ≤ ε * minkowski (p i) (p j)) ↔
+    (∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p) := by
+  refine ⟨?_, massless_pair_constraints_necessary u p p' ε hp hp'⟩
+  intro h
+  apply relative_error_all_subsets u p p' ε
+  intro i hi j hj
+  by_cases hij : i = j
+  · subst j
+    simp [hp i hi, hp' i hi]
+  · exact h i hi j hj hij
+
+theorem mixed_error_certificate [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε B : ℝ) (a : ι × ι → ℝ)
+    (hε : 0 ≤ ε)
+    (hp : ∀ i ∈ u, FutureCausal (p i))
+    (hshell : ∀ i ∈ u, minkowski (p' i) (p' i) = minkowski (p i) (p i))
+    (ha : ∀ ij ∈ crossPairs u, 0 ≤ a ij)
+    (hbudget : (∑ ij ∈ crossPairs u, a ij) ≤ B)
+    (hcross : ∀ ij ∈ crossPairs u, |gram p' ij - gram p ij| ≤ ε * gram p ij + a ij) :
+    ∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p + B := by
+  intro s hs
+  have hsubset : crossPairs s ⊆ crossPairs u := by
+    intro ij hij
+    obtain ⟨hm, hne⟩ := Finset.mem_filter.mp hij
+    obtain ⟨hi, hj⟩ := Finset.mem_product.mp hm
+    exact Finset.mem_filter.mpr ⟨Finset.mem_product.mpr ⟨hs hi, hs hj⟩, hne⟩
+  have hdiag : (∑ i ∈ s, minkowski (p' i) (p' i)) = ∑ i ∈ s, minkowski (p i) (p i) :=
+    Finset.sum_congr rfl (fun i hi => hshell i (hs hi))
+  have hdiag0 : 0 ≤ ∑ i ∈ s, minkowski (p i) (p i) :=
+    Finset.sum_nonneg (fun i hi => (hp i (hs hi)).2)
+  have hlocal := finite_sum_mixed (crossPairs s) (gram p) (gram p') a ε
+    (fun ij hij => hcross ij (hsubset hij))
+  have habs := (Finset.sum_le_sum_of_subset_of_nonneg hsubset
+    (fun ij hij _ => ha ij hij)).trans hbudget
+  rw [invariantMassSq_expansion s p', invariantMassSq_expansion s p, hdiag, add_sub_add_left_eq_sub]
+  rw [mul_add]
+  linarith [mul_nonneg hε hdiag0]
+
+theorem massive_cross_constraints_sufficient [DecidableEq ι] (u : Finset ι)
+    (p p' : ι → FourMomentum) (ε : ℝ) (hε : 0 ≤ ε)
+    (hp : ∀ i ∈ u, FutureCausal (p i))
+    (hshell : ∀ i ∈ u, minkowski (p' i) (p' i) = minkowski (p i) (p i))
+    (hcross : ∀ ij ∈ crossPairs u, |gram p' ij - gram p ij| ≤ ε * gram p ij) :
+    ∀ s ⊆ u, |invariantMassSq s p' - invariantMassSq s p| ≤ ε * invariantMassSq s p := by
+  simpa using mixed_error_certificate u p p' ε 0 (fun _ => 0) hε hp hshell
+    (fun _ _ => le_rfl) (by simp) (fun ij hij => by simpa using hcross ij hij)
+
+end
+
+end PhysCompress
+
+===== PhysCompress/Geometry.lean =====
+module
+
+public import Mathlib.Tactic
+
+@[expose] public section
+
+namespace PhysCompress
+
+noncomputable section
+
+structure FourMomentum where
+  e : ℝ
+  px : ℝ
+  py : ℝ
+  pz : ℝ
+
+def minkowski (p r : FourMomentum) : ℝ :=
+  p.e * r.e - p.px * r.px - p.py * r.py - p.pz * r.pz
+
+def FutureCausal (p : FourMomentum) : Prop :=
+  0 ≤ p.e ∧ 0 ≤ minkowski p p
+
+/-- Light-cone chart with `q = E + pz`, transverse slopes `x, y` and mass parameter `m`. -/
+def momentum (q x y m : ℝ) : FourMomentum :=
+  let k := q * (x ^ 2 + y ^ 2) + m ^ 2 / q
+  ⟨(q + k) / 2, q * x, q * y, (q - k) / 2⟩
+
+def massless (q x y : ℝ) : FourMomentum := momentum q x y 0
+
+def boundaryRay (e : ℝ) : FourMomentum := ⟨e, 0, 0, -e⟩
+
+theorem minkowski_signature (p : FourMomentum) :
+    minkowski p p = p.e ^ 2 - p.px ^ 2 - p.py ^ 2 - p.pz ^ 2 := by
+  unfold minkowski
+  ring
+
+theorem lightCone_coordinates (q x y m : ℝ) :
+    (momentum q x y m).e + (momentum q x y m).pz = q ∧
+    (momentum q x y m).e - (momentum q x y m).pz =
+      q * (x ^ 2 + y ^ 2) + m ^ 2 / q ∧
+    (momentum q x y m).px = q * x ∧ (momentum q x y m).py = q * y := by
+  unfold momentum
+  refine ⟨?_, ?_, rfl, rfl⟩ <;> ring
+
+theorem mass_shell (q x y m : ℝ) (hq : q ≠ 0) :
+    minkowski (momentum q x y m) (momentum q x y m) = m ^ 2 := by
+  unfold minkowski momentum
+  dsimp
+  field_simp
+  ring
+
+theorem massless_shell (q x y : ℝ) : minkowski (massless q x y) (massless q x y) = 0 := by
+  by_cases hq : q = 0
+  · subst q
+    norm_num [minkowski, massless, momentum]
+  · simpa [massless] using mass_shell q x y 0 hq
+
+theorem exact_mass_preservation (q x y q' x' y' m : ℝ) (hq : q ≠ 0) (hq' : q' ≠ 0) :
+    minkowski (momentum q' x' y' m) (momentum q' x' y' m) =
+      minkowski (momentum q x y m) (momentum q x y m) := by
+  rw [mass_shell _ _ _ _ hq', mass_shell _ _ _ _ hq]
+
+theorem momentum_futureCausal (q x y m : ℝ) (hq : 0 < q) :
+    FutureCausal (momentum q x y m) := by
+  refine ⟨?_, mass_shell q x y m hq.ne' ▸ sq_nonneg m⟩
+  exact div_nonneg (add_nonneg hq.le
+    (add_nonneg (mul_nonneg hq.le (add_nonneg (sq_nonneg x) (sq_nonneg y)))
+      (div_nonneg (sq_nonneg m) hq.le))) (by norm_num)
+
+theorem lightCone_inverse (p : FourMomentum) (m : ℝ)
+    (hq : p.e + p.pz ≠ 0) (hs : minkowski p p = m ^ 2) :
+    momentum (p.e + p.pz) (p.px / (p.e + p.pz)) (p.py / (p.e + p.pz)) m = p := by
+  have hk : (p.e + p.pz) *
+      ((p.px / (p.e + p.pz)) ^ 2 + (p.py / (p.e + p.pz)) ^ 2) +
+      m ^ 2 / (p.e + p.pz) = p.e - p.pz := by
+    have hh := (div_eq_iff hq).2 (show p.px ^ 2 + p.py ^ 2 + m ^ 2 =
+        (p.e - p.pz) * (p.e + p.pz) by rw [minkowski_signature] at hs; linarith [show
+          (p.e - p.pz) * (p.e + p.pz) = p.e ^ 2 - p.pz ^ 2 by ring])
+    rw [← hh]
+    field_simp
+  cases p with
+  | mk e px py pz =>
+    dsimp at hq hk ⊢
+    unfold momentum
+    dsimp
+    rw [hk]
+    congr 1
+    · ring
+    · rw [mul_comm, div_mul_cancel₀ _ hq]
+    · rw [mul_comm, div_mul_cancel₀ _ hq]
+    · ring
+
+theorem future_shell_parametrization (p : FourMomentum) (m : ℝ)
+    (he : 0 ≤ p.e) (hs : minkowski p p = m ^ 2) :
+    (0 < p.e + p.pz ∧
+      p = momentum (p.e + p.pz) (p.px / (p.e + p.pz)) (p.py / (p.e + p.pz)) m) ∨
+    (m = 0 ∧ p = boundaryRay p.e) := by
+  have h := minkowski_signature p
+  have hz : 0 ≤ p.e + p.pz := by
+    by_contra! hn
+    have hp := mul_pos (sub_pos.mpr (show p.pz < p.e by linarith))
+      (neg_pos.mpr hn)
+    nlinarith only [h, hs, hp, sq_nonneg p.px, sq_nonneg p.py, sq_nonneg m]
+  rcases hz.eq_or_lt with hz | hz
+  · right
+    have hh : p.px ^ 2 + p.py ^ 2 + m ^ 2 = 0 := by
+      have hpz : p.pz = -p.e := by linarith
+      rw [hpz] at h
+      nlinarith only [h, hs]
+    have hm : m = 0 := by nlinarith only [hh, sq_nonneg p.px, sq_nonneg p.py]
+    have hx : p.px = 0 := by nlinarith only [hh, sq_nonneg m, sq_nonneg p.py]
+    have hy : p.py = 0 := by nlinarith only [hh, sq_nonneg m, sq_nonneg p.px]
+    refine ⟨hm, ?_⟩
+    cases p
+    unfold boundaryRay
+    congr 1
+    linarith
+  · exact Or.inl ⟨hz, (lightCone_inverse p m hz.ne' hs).symm⟩
+
+theorem boundaryRay_future_massless (e : ℝ) (he : 0 ≤ e) :
+    FutureCausal (boundaryRay e) ∧ minkowski (boundaryRay e) (boundaryRay e) = 0 := by
+  have h : minkowski (boundaryRay e) (boundaryRay e) = 0 := by
+    unfold minkowski boundaryRay
+    ring
+  exact ⟨⟨he, h.ge⟩, h⟩
+
+theorem minkowski_nonneg (p r : FourMomentum) (hp : FutureCausal p) (hr : FutureCausal r) :
+    0 ≤ minkowski p r := by
+  let a := p.px ^ 2 + p.py ^ 2 + p.pz ^ 2
+  let b := r.px ^ 2 + r.py ^ 2 + r.pz ^ 2
+  let d := p.px * r.px + p.py * r.py + p.pz * r.pz
+  have ha : a ≤ p.e ^ 2 := by
+    have h := hp.2
+    rw [minkowski_signature] at h
+    dsimp [a]
+    linarith
+  have hb : b ≤ r.e ^ 2 := by
+    have h := hr.2
+    rw [minkowski_signature] at h
+    dsimp [b]
+    linarith
+  have hb0 : 0 ≤ b := by dsimp [b]; positivity
+  have hd : d ^ 2 ≤ a * b := by
+    dsimp [d, a, b]
+    nlinarith only [sq_nonneg (p.px * r.py - p.py * r.px),
+      sq_nonneg (p.px * r.pz - p.pz * r.px), sq_nonneg (p.py * r.pz - p.pz * r.py)]
+  have hab : a * b ≤ p.e ^ 2 * r.e ^ 2 :=
+    mul_le_mul ha hb hb0 (sq_nonneg p.e)
+  have he : 0 ≤ p.e * r.e := mul_nonneg hp.1 hr.1
+  by_contra! hn
+  have hlt : p.e * r.e < d := by unfold minkowski at hn; dsimp [d]; linarith
+  have hh := mul_pos (sub_pos.mpr hlt) (add_pos_of_pos_of_nonneg (he.trans_lt hlt) he)
+  nlinarith only [hh, hd, hab]
+
+theorem massive_pair_identity (qi qj xi xj yi yj mi mj : ℝ)
+    (hi : qi ≠ 0) (hj : qj ≠ 0) :
+    2 * minkowski (momentum qi xi yi mi) (momentum qj xj yj mj) =
+      qi * qj * ((xi - xj) ^ 2 + (yi - yj) ^ 2) +
+        (qj / qi) * mi ^ 2 + (qi / qj) * mj ^ 2 := by
+  unfold minkowski momentum
+  dsimp
+  field_simp
+  ring
+
+theorem massless_pair_identity (qi qj xi xj yi yj : ℝ) :
+    2 * minkowski (massless qi xi yi) (massless qj xj yj) =
+      qi * qj * ((xi - xj) ^ 2 + (yi - yj) ^ 2) := by
+  unfold minkowski massless momentum
+  dsimp
+  simp only [zero_pow (by decide : (2 : ℕ) ≠ 0), zero_div, add_zero]
+  ring
+
+end
+
+end PhysCompress
+
+===== PhysCompress/NonVacuity.lean =====
+module
+
+public import PhysCompress.Certificates
+
+@[expose] public section
+
+open scoped BigOperators
+
+namespace PhysCompress.NonVacuity
+
+noncomputable section
+
+def event (scale : ℝ) : Fin 3 → FourMomentum :=
+  ![⟨scale, scale, 0, 0⟩, ⟨1, -1, 0, 0⟩, ⟨1, 0, 1, 0⟩]
+
+theorem event_physical (scale : ℝ) (h : 0 < scale) (i : Fin 3) :
+    0 < (event scale i).e ∧ FutureCausal (event scale i) ∧
+      minkowski (event scale i) (event scale i) = 0 := by
+  fin_cases i <;> norm_num [event, FutureCausal, minkowski, h, h.le]
+
+theorem original_distinct (i j : Fin 3) (hij : i ≠ j) : event 1 i ≠ event 1 j := by
+  fin_cases i <;> fin_cases j <;>
+    norm_num [event, FourMomentum.mk.injEq] at *
+
+theorem original_cross_positive (i j : Fin 3) (hij : i ≠ j) :
+    0 < 2 * minkowski (event 1 i) (event 1 j) := by
+  fin_cases i <;> fin_cases j <;> norm_num [event, minkowski] at *
+
+theorem accepted_event_differs : event (21 / 20) ≠ event 1 := by
+  intro h
+  have he := congrArg (fun p : Fin 3 → FourMomentum => (p 0).e) h
+  norm_num [event] at he
+
+theorem accepted_pairwise (i j : Fin 3) (hij : i ≠ j) :
+    |minkowski (event (21 / 20) i) (event (21 / 20) j) -
+      minkowski (event 1 i) (event 1 j)| ≤ (1 / 10) * minkowski (event 1 i) (event 1 j) := by
+  fin_cases i <;> fin_cases j <;> norm_num [event, minkowski] at *
+
+theorem accepted_all_subsets (s : Finset (Fin 3)) :
+    |invariantMassSq s (event (21 / 20)) - invariantMassSq s (event 1)| ≤
+      (1 / 10) * invariantMassSq s (event 1) := by
+  exact (massless_pair_constraints_iff Finset.univ (event 1) (event (21 / 20)) (1 / 10)
+    (fun i _ => (event_physical 1 (by norm_num) i).2.2)
+    (fun i _ => (event_physical (21 / 20) (by norm_num) i).2.2)).mp
+    (fun i _ j _ => accepted_pairwise i j) s (Finset.subset_univ s)
+
+theorem rejected_pairwise :
+    ¬ |minkowski (event 2 0) (event 2 1) - minkowski (event 1 0) (event 1 1)| ≤
+      (1 / 10) * minkowski (event 1 0) (event 1 1) := by
+  norm_num [event, minkowski]
+
+theorem rejected_subset :
+    ¬ |invariantMassSq {0, 1} (event 2) - invariantMassSq {0, 1} (event 1)| ≤
+      (1 / 10) * invariantMassSq {0, 1} (event 1) := by
+  rw [invariantMassSq_pair _ _ _ (by decide), invariantMassSq_pair _ _ _ (by decide)]
+  norm_num [event, minkowski]
+
+def collinear (scale : ℝ) : Fin 2 → FourMomentum :=
+  ![boundaryRay scale, boundaryRay 2]
+
+theorem collinear_physical (scale : ℝ) (h : 0 < scale) (i : Fin 2) :
+    0 < (collinear scale i).e ∧ FutureCausal (collinear scale i) ∧
+      minkowski (collinear scale i) (collinear scale i) = 0 := by
+  fin_cases i <;> norm_num [collinear, boundaryRay, FutureCausal, minkowski, h, h.le]
+
+theorem collinear_zero_cross (scale : ℝ) (i j : Fin 2) :
+    minkowski (collinear scale i) (collinear scale j) = 0 := by
+  fin_cases i <;> fin_cases j <;> simp [collinear, boundaryRay, minkowski]
+
+theorem collinear_changed :
+    collinear 3 ≠ collinear 1 ∧
+    (collinear 1 0).e < (collinear 1 1).e ∧
+    (collinear 3 1).e < (collinear 3 0).e := by
+  refine ⟨?_, ?_, ?_⟩
+  · intro h
+    have he := congrArg (fun p : Fin 2 → FourMomentum => (p 0).e) h
+    norm_num [collinear, boundaryRay] at he
+  · norm_num [collinear, boundaryRay]
+  · norm_num [collinear, boundaryRay]
+
+theorem collinear_zero_tolerance (s : Finset (Fin 2)) :
+    invariantMassSq s (collinear 3) = invariantMassSq s (collinear 1) := by
+  have h := relative_error_all_subsets Finset.univ (collinear 1) (collinear 3) 0
+    (fun i _ j _ => by simp [collinear_zero_cross]) s (Finset.subset_univ s)
+  exact sub_eq_zero.mp (by simpa using h)
+
+theorem massive_coordinates :
+    momentum 2 (1 / 2) 0 1 = ⟨3 / 2, 1, 0, 1 / 2⟩ ∧
+    momentum 2 0 (1 / 2) 1 = ⟨3 / 2, 0, 1, 1 / 2⟩ ∧
+    momentum 1 0 0 2 = ⟨5 / 2, 0, 0, -3 / 2⟩ := by
+  norm_num [momentum]
+
+theorem massive_shells :
+    minkowski (momentum 2 (1 / 2) 0 1) (momentum 2 (1 / 2) 0 1) = 1 ∧
+    minkowski (momentum 2 0 (1 / 2) 1) (momentum 2 0 (1 / 2) 1) = 1 ∧
+    minkowski (momentum 1 0 0 2) (momentum 1 0 0 2) = 4 := by
+  refine ⟨?_, ?_, ?_⟩ <;> rw [mass_shell _ _ _ _ (by norm_num)] <;> norm_num
+
+theorem massive_identity_values :
+    2 * minkowski (momentum 2 (1 / 2) 0 1) (momentum 1 0 0 2) = 9 ∧
+    2 * minkowski (momentum 2 0 (1 / 2) 1) (momentum 1 0 0 2) = 9 := by
+  constructor <;> rw [massive_pair_identity _ _ _ _ _ _ _ _ (by norm_num) (by norm_num)] <;>
+    norm_num
+
+def restEvent (_ : Fin 3) : FourMomentum := ⟨1, 0, 0, 0⟩
+
+def axisEvent : Fin 3 → FourMomentum :=
+  ![⟨5 / 4, 3 / 4, 0, 0⟩, ⟨5 / 4, 0, 3 / 4, 0⟩, ⟨5 / 4, 0, 0, 3 / 4⟩]
+
+theorem naive_individual_shells (i : Fin 3) :
+    FutureCausal (restEvent i) ∧ FutureCausal (axisEvent i) ∧
+    minkowski (restEvent i) (restEvent i) = 1 ∧ minkowski (axisEvent i) (axisEvent i) = 1 := by
+  fin_cases i <;> norm_num [restEvent, axisEvent, FutureCausal, minkowski]
+
+theorem naive_pair_values (i j : Fin 3) (hij : i ≠ j) :
+    invariantMassSq {i, j} restEvent = 4 ∧ invariantMassSq {i, j} axisEvent = 41 / 8 := by
+  rw [invariantMassSq_pair _ _ _ hij, invariantMassSq_pair _ _ _ hij]
+  fin_cases i <;> fin_cases j <;> norm_num [restEvent, axisEvent, minkowski] at *
+
+theorem naive_every_pair (i j : Fin 3) (hij : i ≠ j) :
+    |invariantMassSq {i, j} axisEvent - invariantMassSq {i, j} restEvent| =
+      (9 / 32) * invariantMassSq {i, j} restEvent := by
+  obtain ⟨h, h'⟩ := naive_pair_values i j hij
+  rw [h, h']
+  norm_num
+
+theorem naive_cross_exceeds :
+    ¬ |gram axisEvent (0, 1) - gram restEvent (0, 1)| ≤ (9 / 32) * gram restEvent (0, 1) := by
+  norm_num [gram, restEvent, axisEvent, minkowski]
+
+theorem naive_triple_values :
+    invariantMassSq Finset.univ restEvent = 9 ∧
+      invariantMassSq Finset.univ axisEvent = 99 / 8 := by
+  norm_num [invariantMassSq, totalMomentum, Fin.sum_univ_succ, restEvent, axisEvent, minkowski]
+
+theorem naive_triple_rejected :
+    |invariantMassSq Finset.univ axisEvent - invariantMassSq Finset.univ restEvent| =
+      (3 / 8) * invariantMassSq Finset.univ restEvent ∧
+    ¬ |invariantMassSq Finset.univ axisEvent - invariantMassSq Finset.univ restEvent| ≤
+      (9 / 32) * invariantMassSq Finset.univ restEvent := by
+  rw [naive_triple_values.1, naive_triple_values.2]
+  norm_num
+
+/-- Positive residual above the relative allowance for one ordered Gram entry. -/
+def allowance (ij : Fin 3 × Fin 3) : ℝ :=
+  max 0 (|gram (event 2) ij - gram (event 1) ij| - (1 / 10) * gram (event 1) ij)
+
+theorem ordered_allowances :
+    allowance (0, 1) = 9 / 5 ∧ allowance (1, 0) = 9 / 5 ∧
+    allowance (0, 2) = 9 / 10 ∧ allowance (2, 0) = 9 / 10 ∧
+    allowance (1, 2) = 0 ∧ allowance (2, 1) = 0 := by
+  norm_num [allowance, gram, event, minkowski]
+
+theorem ordered_budget :
+    (∑ ij ∈ crossPairs (Finset.univ : Finset (Fin 3)), allowance ij) = 27 / 5 := by
+  rw [crossPairs, Finset.sum_filter, Finset.sum_product]
+  norm_num [Fin.sum_univ_succ, allowance, gram, event, minkowski]
+
+theorem mixed_accepts (s : Finset (Fin 3)) :
+    |invariantMassSq s (event 2) - invariantMassSq s (event 1)| ≤
+      (1 / 10) * invariantMassSq s (event 1) + 27 / 5 := by
+  exact mixed_error_certificate Finset.univ (event 1) (event 2) (1 / 10) (27 / 5) allowance
+    (by norm_num)
+    (fun i _ => (event_physical 1 (by norm_num) i).2.1)
+    (fun i _ => (event_physical 2 (by norm_num) i).2.2.trans
+      (event_physical 1 (by norm_num) i).2.2.symm)
+    (fun _ _ => le_max_left _ _) (by rw [ordered_budget])
+    (fun ij _ => by
+      have h := le_max_right (0 : ℝ)
+        (|gram (event 2) ij - gram (event 1) ij| - (1 / 10) * gram (event 1) ij)
+      unfold allowance
+      linarith) s (Finset.subset_univ s)
+
+theorem mixed_triple_error :
+    |invariantMassSq Finset.univ (event 2) - invariantMassSq Finset.univ (event 1)| = 6 := by
+  norm_num [invariantMassSq, totalMomentum, Fin.sum_univ_succ, event, minkowski]
+
+theorem mixed_zero_budget_fails :
+    ¬ |invariantMassSq Finset.univ (event 2) - invariantMassSq Finset.univ (event 1)| ≤
+        (1 / 10) * invariantMassSq Finset.univ (event 1) + 0 := by
+  rw [mixed_triple_error]
+  norm_num [invariantMassSq, totalMomentum, Fin.sum_univ_succ, event, minkowski]
+
+theorem missing_shell_fails :
+    crossPairs ({0} : Finset (Fin 3)) = ∅ ∧
+    ¬ |invariantMassSq {0} restEvent - invariantMassSq {0} (event 1)| ≤
+        (1 / 10) * invariantMassSq {0} (event 1) := by
+  constructor
+  · simp [crossPairs]
+  · norm_num [invariantMassSq, totalMomentum, restEvent, event, minkowski]
+
+/-- The third momentum is parallel to the first and contributes a large unchanged
+Gram entry with the second. -/
+def signedBudgetEvent (scale : ℝ) : Fin 3 → FourMomentum :=
+  ![⟨scale, scale, 0, 0⟩, ⟨1, -1, 0, 0⟩, ⟨10, 10, 0, 0⟩]
+
+def signedAllowance (ij : Fin 3 × Fin 3) : ℝ :=
+  if ij = (0, 1) ∨ ij = (1, 0) then 9 / 5
+  else if ij = (1, 2) ∨ ij = (2, 1) then -9 / 5 else 0
+
+theorem signed_budget_counterexample :
+    (∀ i : Fin 3, FutureCausal (signedBudgetEvent 1 i) ∧
+      minkowski (signedBudgetEvent 2 i) (signedBudgetEvent 2 i) =
+        minkowski (signedBudgetEvent 1 i) (signedBudgetEvent 1 i)) ∧
+    (∀ ij ∈ crossPairs (Finset.univ : Finset (Fin 3)),
+      |gram (signedBudgetEvent 2) ij - gram (signedBudgetEvent 1) ij| ≤
+        (1 / 10) * gram (signedBudgetEvent 1) ij + signedAllowance ij) ∧
+    (∑ ij ∈ crossPairs (Finset.univ : Finset (Fin 3)), signedAllowance ij) = 0 ∧
+    ¬ |invariantMassSq {0, 1} (signedBudgetEvent 2) -
+          invariantMassSq {0, 1} (signedBudgetEvent 1)| ≤
+        (1 / 10) * invariantMassSq {0, 1} (signedBudgetEvent 1) + 0 := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro i
+    fin_cases i <;> norm_num [signedBudgetEvent, FutureCausal, minkowski]
+  · rintro ⟨i, j⟩ _
+    fin_cases i <;> fin_cases j <;>
+      norm_num [gram, signedBudgetEvent, minkowski, signedAllowance, Prod.ext_iff]
+  · rw [crossPairs, Finset.sum_filter, Finset.sum_product]
+    norm_num [Fin.sum_univ_succ, signedAllowance, Prod.ext_iff]
+  · rw [invariantMassSq_pair _ _ _ (by decide), invariantMassSq_pair _ _ _ (by decide)]
+    norm_num [signedBudgetEvent, minkowski]
+
+theorem negative_diagonal_fails :
+    ¬ |invariantMassSq {0} (fun _ : Fin 3 => ⟨0, 1, 0, 0⟩) -
+        invariantMassSq {0} (fun _ : Fin 3 => ⟨0, 1, 0, 0⟩)| ≤
+      (1 / 10) * invariantMassSq {0} (fun _ : Fin 3 => ⟨0, 1, 0, 0⟩) := by
+  norm_num [invariantMassSq, totalMomentum, minkowski]
+
+theorem negative_tolerance_fails :
+    ¬ |invariantMassSq {0} restEvent - invariantMassSq {0} restEvent| ≤
+      (-1 / 10) * invariantMassSq {0} restEvent := by
+  norm_num [invariantMassSq, totalMomentum, restEvent, minkowski]
+
+theorem massive_chart_physical :
+    FutureCausal (momentum 2 (1 / 2) 0 1) ∧
+    FutureCausal (momentum 2 0 (1 / 2) 1) ∧ FutureCausal (momentum 1 0 0 2) := by
+  exact ⟨momentum_futureCausal _ _ _ _ (by norm_num),
+    momentum_futureCausal _ _ _ _ (by norm_num), momentum_futureCausal _ _ _ _ (by norm_num)⟩
+
+theorem empty_subset (p : Fin 3 → FourMomentum) : invariantMassSq ∅ p = 0 := by
+  simp [invariantMassSq, totalMomentum, minkowski]
+
+theorem singleton_massless (i : Fin 3) :
+    invariantMassSq {i} (event 1) = 0 ∧ invariantMassSq {i} (event (21 / 20)) = 0 := by
+  simpa [invariantMassSq, totalMomentum] using
+    And.intro (event_physical 1 (by norm_num) i).2.2
+      (event_physical (21 / 20) (by norm_num) i).2.2
+
+theorem chart_boundaries :
+    (boundaryRay 2).e + (boundaryRay 2).pz = 0 ∧
+    FutureCausal (boundaryRay 2) ∧ minkowski (boundaryRay 2) (boundaryRay 2) = 0 ∧
+    boundaryRay 2 ≠ massless 0 1 1 ∧
+    momentum 2 0 (1 / 2) 1 = ⟨3 / 2, 0, 1, 1 / 2⟩ := by
+  refine ⟨by norm_num [boundaryRay], (boundaryRay_future_massless 2 (by norm_num)).1,
+    (boundaryRay_future_massless 2 (by norm_num)).2, ?_, massive_coordinates.2.1⟩
+  intro h
+  have he := congrArg FourMomentum.e h
+  norm_num [boundaryRay, massless, momentum] at he
+
+theorem chart_inverse_example :
+    momentum 2 (1 / 2) 0 1 = ⟨3 / 2, 1, 0, 1 / 2⟩ := by
+  let p : FourMomentum := ⟨3 / 2, 1, 0, 1 / 2⟩
+  have h := lightCone_inverse p 1 (by norm_num [p]) (by norm_num [p, minkowski])
+  norm_num [p] at h
+  exact h
+
+theorem zero_chart_nonzero_mass_fails :
+    minkowski (momentum 0 1 1 1) (momentum 0 1 1 1) ≠ 1 := by
+  norm_num [momentum, minkowski]
+
+end
+
+end PhysCompress.NonVacuity
