@@ -25,3 +25,8 @@ jobs:
       - run: python benchmarks/e1/audit_run.py --smoke --out results/e1a/work/ci
       - run: python benchmarks/e1/e2_run.py --smoke --out results/e2/work/ci
       - run: python benchmarks/e1/e21_run.py --smoke --out results/e2_1/work/ci
+      - name: Check the canonical v4 command line
+        run: |
+          printf '%s\n' '{"unit":"GeV","events":[[],[[1,0,0,0],[2,0,0,1],[1,1,0,1]]]}' > "$RUNNER_TEMP/v4.json"
+          python -m physcompress.massive compress "$RUNNER_TEMP/v4.json" "$RUNNER_TEMP/v4.pc" --zstd
+          python -m physcompress.massive verify "$RUNNER_TEMP/v4.json" "$RUNNER_TEMP/v4.pc"

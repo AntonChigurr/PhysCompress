@@ -1,0 +1,11 @@
+series,x,y
+mass metadata,0.01,123
+mass payload,0.01,336
+mass metadata,0.1,123
+mass payload,0.1,336
+mass metadata,0.5,123
+mass payload,0.5,336
+mass metadata,1.0,123
+mass payload,1.0,336
+mass metadata,5.0,123
+mass payload,5.0,336

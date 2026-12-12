@@ -1,0 +1,17 @@
+series,x,y
+scalar-hybrid,1,200.0
+scalar-hybrid,2,228.0
+scalar-hybrid,4,144.0
+scalar-hybrid,8,145.0
+scalar-hybrid,16,65.625
+scalar-hybrid,32,72.375
+scalar-hybrid,64,52.875
+scalar-hybrid,128,118.875
+hybrid,1,200.0
+hybrid,2,228.0
+hybrid,4,144.0
+hybrid,8,145.0
+hybrid,16,65.625
+hybrid,32,56.75
+hybrid,64,52.875
+hybrid,128,60.9375

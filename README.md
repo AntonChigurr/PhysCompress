@@ -10,9 +10,15 @@ The Lean 4 formalization covers Minkowski geometry, the massless and massive lig
 
 The non-vacuity suite includes accepted and rejected reconstructions, exact accounting of ordered-pair allowances, and a massive counterexample in which every two-particle subset meets a relative tolerance that the three-particle subset violates.
 
+## Canonical massive and mixed codec
+
+E2.3.2 implements the PHYC v4 Python codec for ordered GeV particles (q, x, y, μ). It preserves squared masses losslessly and verifies the decoded coordinates and cross invariants with exact fractions. The development smoke experiment covered 14 events and 343 particles. At 1% the default wrapped file used 2,581 bytes and the scalar hybrid used 3,297. The bare difference came from two near-collinear events.
+
+[CLI and reproduction](docs/E2_3_2_REPRODUCIBILITY.md) · [Architecture](docs/E2_3_2_ARCHITECTURE.md) · [Format](docs/E2_3_2_FORMAT.md) · [Verification](docs/E2_3_2_VERIFICATION.md) · [Results](docs/E2_3_2_RESULTS.md) · [Limitations](docs/E2_3_2_LIMITATIONS.md) · [External readiness](docs/E2_3_2_ATLAS_READINESS.md)
+
 ## Scope and research roadmap
 
-E2.3.1 extends the formal tree model to massive and mixed events. The 391 named Lean results include attainable massive cross extrema, a stronger subset bound, fixed-tree convex sufficient constraints and rational semantics. The proposed massive format remains a design. [Theory](docs/E2_3_1_THEORY.md) · [Semantic audit](docs/E2_3_1_SEMANTIC_AUDIT.md) · [Codec specification](docs/MASSIVE_CODEC_SPECIFICATION.md) · [External semantics](docs/EXTERNAL_DATA_SEMANTICS.md)
+E2.3.1 extends the formal tree model to massive and mixed events. The 391 named Lean results include attainable massive cross extrema, a stronger subset bound, fixed-tree convex sufficient constraints and rational semantics. This phase specified the v4 format. [Theory](docs/E2_3_1_THEORY.md) · [Semantic audit](docs/E2_3_1_SEMANTIC_AUDIT.md) · [Codec specification](docs/MASSIVE_CODEC_SPECIFICATION.md) · [External semantics](docs/EXTERNAL_DATA_SEMANTICS.md)
 
 E2.2 passed all six prespecified independent synthetic comparisons for the massless codec. [Results](docs/E2_2_RESULTS.md) · [Limitations](docs/E2_2_LIMITATIONS.md)
 
