@@ -12,7 +12,9 @@ The non-vacuity suite includes accepted and rejected reconstructions, exact acco
 
 ## Scope and research roadmap
 
-The current phase is E1.0, a CPU Python prototype for canonical massless events. It writes versioned packed binary files, decodes without the original events, and checks every pair and the coordinate caps with exact rational arithmetic. It compares the real serialized sizes against raw, Zstandard, verified float32, uniform, and greedy baselines on synthetic development data. [Measured results](docs/E1_RESULTS.md) · [Reproduction commands](docs/E1_REPRODUCIBILITY.md)
+E1.0-A audits discrete allocation and serialization in the CPU Python prototype. Joint rounding recovers payload bits, and version 2 lowers metadata for all methods that use it. The strongest equally equipped baseline matched or beat PhysCompress at every development tolerance. [Audit results](docs/E1_A_RESULTS.md) · [Reproduction commands](docs/E1_A_REPRODUCIBILITY.md)
+
+E1.0 established the binary codec, standalone decoder, and independent exact verifier. [Original measured results](docs/E1_RESULTS.md) · [Original reproduction commands](docs/E1_REPRODUCIBILITY.md)
 
 The Lean foundations prove that for separated massless directions, the exact convex physical allocation problem has a unique optimizer under positive tolerance and finite caps. They establish pair derivatives, KKT necessity and sufficiency, and strong duality with attainment. Arbitrary nonnegative pair multipliers give an exact real-arithmetic optimality-gap bound that also certifies the rounded model bit allocation.
 

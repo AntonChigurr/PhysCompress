@@ -1,0 +1,9 @@
+# E1.0-A limitations
+
+- The width constraints apply to the bounded continuous box problem. The exact optimum of this relaxation lower-bounds the corresponding integer robust-box problem. The original uncapped-width optimum differs. The SLSQP objective and supporting-Lagrangian lower estimates in the data are numerical diagnostics.
+- Floor and ceiling define at most eight candidate states per particle. HiGHS optimality describes the finite compatibility model supplied to the solver. State compatibility away from the threshold is numerical. The near-threshold and cap checks use rational exponential enclosures, rejecting undecided comparisons conservatively. The actual decoded file still requires the unchanged full independent exact verification.
+- The five-second HiGHS budget applies per event. Measured MILP time includes state construction and overhead. Independent ceiling is available as a fallback candidate. An incumbent may be used after checking integer restrictions and then verifying the actual decoded event.
+- The exact enumeration covers only widths 12–16 on three two-particle fixtures. It uses an independent rational series enclosure for every classified allocation.
+- Width-limit failure describes an infeasible numerical robust-box test, not a proof that all actual quantized reconstructions fail. Shared-profile candidates can still pass exact verification. The original duplicate-direction and out-of-domain fallback policy remains in place.
+- Record choice minimizes the number of unwrapped bytes among tested valid representations. A whole-file Zstandard frame can rank equal or unequal inner sizes differently. Wrapping changes the complete stream, and its net byte delta has no per-record attribution.
+- The development corpus is synthetic. The audit does not establish scientific superiority, large-event performance, or held-out behavior.

@@ -1,0 +1,4 @@
+case,width_min,width_max,evaluated,feasible_allocations,estimated_relaxation_bits,numerical_relaxation_lower_bound,ceiling_bits,greedy_bits,joint_bits,exact_reference_bits,joint_states,joint_conflicts,joint_status,ceiling_widths,joint_widths
+axis,12,16,15625,14050,73.81868577635736,73.81868577635733,74,74,74.0,74,4,3,HiGHS 0: Optimization terminated successfully. (HiGHS Status 7: Optimal),"[13, 12, 12, 13, 12, 12]","[13, 12, 12, 13, 12, 12]"
+diagonal,12,16,15625,13064,75.10841590627052,75.10841590518234,76,76,76.0,76,4,3,HiGHS 0: Optimization terminated successfully. (HiGHS Status 7: Optimal),"[14, 12, 12, 14, 12, 12]","[14, 12, 12, 14, 12, 12]"
+closer,12,16,15625,7198,80.03430576627564,80.03430572233756,82,81,81.0,81,16,57,HiGHS 0: Optimization terminated successfully. (HiGHS Status 7: Optimal),"[14, 14, 13, 14, 14, 13]","[14, 14, 12, 14, 14, 13]"

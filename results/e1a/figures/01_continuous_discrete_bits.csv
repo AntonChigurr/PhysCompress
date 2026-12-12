@@ -1,0 +1,16 @@
+method,percent,events,bits
+bounded continuous,0.01,24,32219.99939540466
+independent ceiling,0.01,24,32981.0
+local MILP,0.01,24,32418.0
+bounded continuous,0.1,24,27231.41734197454
+independent ceiling,0.1,24,28051.0
+local MILP,0.1,24,27416.0
+bounded continuous,0.5,24,23769.79290366192
+independent ceiling,0.5,24,24451.0
+local MILP,0.5,24,23953.0
+bounded continuous,1.0,24,22308.484878136558
+independent ceiling,1.0,24,22969.0
+local MILP,1.0,24,22490.0
+bounded continuous,5.0,24,19341.746553363813
+independent ceiling,5.0,24,19953.0
+local MILP,5.0,24,19655.0

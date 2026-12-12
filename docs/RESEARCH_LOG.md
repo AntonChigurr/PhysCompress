@@ -7,6 +7,7 @@
 | M7.2 | `1338a517343a0d6eabd7efd2d450d6ebb36728f9` | Proved scalar and angular extrema, exact massless and massive physical pair extrema, and the universal massless event certificate. Added witnesses and environment-backed axiom coverage. |
 | M7.3 | `3e43d65b70d10e38e088366adf0989ef35f06061` | Verified the exact massless convex formulation, strict feasibility and optimizer existence, model bit rounding, and the improved massive convex sufficient model. |
 | M7.4 | `9dfbe30fd513efaa469ca4896edeafdf33b0b421` | Verified uniqueness, exact derivatives, KKT and duality, continuous and rounded gap certificates, sparse active supports, screening, and worst-case irredundancy. |
-| E1.0 | Dedicated executable-prototype commit | Built and measured the CPU Python codec, independent exact verifier, packed baselines, and synthetic development experiment. [Measured results](E1_RESULTS.md) |
+| E1.0 | `1e44caae9fcda465db765b3e093bc27c4886292e` | Built and measured the CPU Python codec, independent exact verifier, packed baselines, and synthetic development experiment. [Measured results](E1_RESULTS.md) |
+| E1.0-A | Dedicated discrete and serialization audit commit | Reproduced E1.0, implemented bounded and joint rounding, and compared shared v2 formats. Joint rounding reduced payload bits. The 10% complete-file target remained unmet. [Audit results](E1_A_RESULTS.md) |
 
-Each completed research phase receives a dedicated commit and is pushed to the independent PhysCompress repository. E1.0 closes at development measurements and a validation smoke check. The held-out split remains unopened.
+Each completed research phase receives a dedicated commit and is pushed to the independent PhysCompress repository. E1.0-A closes at the bounded development diagnostic. The held-out split remains unopened.
