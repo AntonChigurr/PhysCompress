@@ -1,0 +1,51 @@
+{
+  "blas": 1,
+  "budget": 7200,
+  "denominators": [
+    100,
+    10000,
+    1000,
+    200,
+    20
+  ],
+  "methods": [
+    "v4_scalar",
+    "v4_geometric",
+    "px5_scalar",
+    "px5_fast"
+  ],
+  "options": {
+    "layout": 2,
+    "portfolio": false,
+    "pred": 0,
+    "shared": false,
+    "size": 64,
+    "strategy": "discrete"
+  },
+  "plan": {
+    "high_multiplicity": [
+      88253,
+      24,
+      1792
+    ],
+    "mixed": [
+      88252,
+      288,
+      2160
+    ],
+    "near_sensitivity": [
+      88254,
+      16,
+      512
+    ],
+    "ordinary": [
+      88251,
+      320,
+      2400
+    ]
+  },
+  "reps": 4,
+  "steps": 32,
+  "workers": 1,
+  "zstd": 3
+}
