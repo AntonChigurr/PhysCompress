@@ -23,3 +23,4 @@ jobs:
       - run: python -m pytest python/tests -q
       - run: python benchmarks/e1/run.py --smoke --out results/e1/work/ci
       - run: python benchmarks/e1/audit_run.py --smoke --out results/e1a/work/ci
+      - run: python benchmarks/e1/e2_run.py --smoke --out results/e2/work/ci

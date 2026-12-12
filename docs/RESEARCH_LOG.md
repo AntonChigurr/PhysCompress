@@ -9,5 +9,6 @@
 | M7.4 | `9dfbe30fd513efaa469ca4896edeafdf33b0b421` | Verified uniqueness, exact derivatives, KKT and duality, continuous and rounded gap certificates, sparse active supports, screening, and worst-case irredundancy. |
 | E1.0 | `1e44caae9fcda465db765b3e093bc27c4886292e` | Built and measured the CPU Python codec, independent exact verifier, packed baselines, and synthetic development experiment. [Measured results](E1_RESULTS.md) |
 | E1.0-A | Dedicated discrete and serialization audit commit | Reproduced E1.0, implemented bounded and joint rounding, and compared shared v2 formats. Joint rounding reduced payload bits. The 10% complete-file target remained unmet. [Audit results](E1_A_RESULTS.md) |
+| E2.0 | Dedicated correlated geometry commit | Derived exact path extrema and convex constraints, implemented v3 residual and scalar coding, and exact-verified the five-tolerance development comparison. The best scalar file reached 5,722 bytes at 1%. Tree coding recovered all prior fallback cases. [Results](E2_RESULTS.md) |
 
-Each completed research phase receives a dedicated commit and is pushed to the independent PhysCompress repository. E1.0-A closes at the bounded development diagnostic. The held-out split remains unopened.
+Each completed research phase receives a dedicated commit and is pushed to the independent PhysCompress repository. E2.0 closes at the bounded development comparison. The held-out split remains unopened.

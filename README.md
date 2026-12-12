@@ -12,6 +12,8 @@ The non-vacuity suite includes accepted and rejected reconstructions, exact acco
 
 ## Scope and research roadmap
 
+E2.0 evaluates exact dyadic angular residual trees, shared directions, local scales, and partial lossless escapes in a packed v3 Python format. On the original development corpus at 1%, the best file was 5,722 bytes with scalar scales and escapes. The best tree file was 6,136 bytes and recovered every original whole-event fallback. [Development results](docs/E2_RESULTS.md) · [Correlated theory](docs/E2_CORRELATED_THEORY.md) · [Reproduction](docs/E2_REPRODUCIBILITY.md)
+
 E1.0-A audits discrete allocation and serialization in the CPU Python prototype. Joint rounding recovers payload bits, and version 2 lowers metadata for all methods that use it. The strongest equally equipped baseline matched or beat PhysCompress at every development tolerance. [Audit results](docs/E1_A_RESULTS.md) · [Reproduction commands](docs/E1_A_REPRODUCIBILITY.md)
 
 E1.0 established the binary codec, standalone decoder, and independent exact verifier. [Original measured results](docs/E1_RESULTS.md) · [Original reproduction commands](docs/E1_REPRODUCIBILITY.md)

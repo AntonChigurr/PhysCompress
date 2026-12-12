@@ -1,0 +1,211 @@
+tolerance,event,kind,fallback,reason,almost_collinear,exact_collinear,out_of_domain,exact_box_infeasible,solver_failure,decoder_precision_failure
+1/10000,0,separated,False,,False,False,False,False,False,False
+1/10000,1,clustered,True,SLSQP 0: Optimization terminated successfully; full residual rejected,False,False,False,False,True,False
+1/10000,2,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/10000,3,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/10000,4,wide_energy,False,,False,False,False,False,False,False
+1/10000,5,unequal_sensitivity,False,,False,False,False,False,False,False
+1/10000,6,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/10000,7,separated,False,,False,False,False,False,False,False
+1/10000,8,clustered,False,,False,False,False,False,False,False
+1/10000,9,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/10000,10,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/10000,11,wide_energy,False,,False,False,False,False,False,False
+1/10000,12,unequal_sensitivity,False,,False,False,False,False,False,False
+1/10000,13,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/10000,14,separated,False,,False,False,False,False,False,False
+1/10000,15,clustered,False,,False,False,False,False,False,False
+1/10000,16,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/10000,17,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/10000,18,wide_energy,False,,False,False,False,False,False,False
+1/10000,19,unequal_sensitivity,False,,False,False,False,False,False,False
+1/10000,20,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/10000,21,separated,False,,False,False,False,False,False,False
+1/10000,22,clustered,False,,False,False,False,False,False,False
+1/10000,23,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/10000,24,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/10000,25,wide_energy,False,,False,False,False,False,False,False
+1/10000,26,unequal_sensitivity,False,,False,False,False,False,False,False
+1/10000,27,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/10000,28,separated,False,,False,False,False,False,False,False
+1/10000,29,clustered,False,,False,False,False,False,False,False
+1/10000,30,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/10000,31,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/10000,32,wide_energy,False,,False,False,False,False,False,False
+1/10000,33,unequal_sensitivity,False,,False,False,False,False,False,False
+1/10000,34,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/10000,35,separated,False,,False,False,False,False,False,False
+1/10000,36,clustered,False,,False,False,False,False,False,False
+1/10000,37,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/10000,38,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/10000,39,wide_energy,False,,False,False,False,False,False,False
+1/10000,40,unequal_sensitivity,False,,False,False,False,False,False,False
+1/10000,41,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/1000,0,separated,False,,False,False,False,False,False,False
+1/1000,1,clustered,False,,False,False,False,False,False,False
+1/1000,2,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/1000,3,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/1000,4,wide_energy,False,,False,False,False,False,False,False
+1/1000,5,unequal_sensitivity,False,,False,False,False,False,False,False
+1/1000,6,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/1000,7,separated,False,,False,False,False,False,False,False
+1/1000,8,clustered,False,,False,False,False,False,False,False
+1/1000,9,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/1000,10,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/1000,11,wide_energy,False,,False,False,False,False,False,False
+1/1000,12,unequal_sensitivity,False,,False,False,False,False,False,False
+1/1000,13,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/1000,14,separated,False,,False,False,False,False,False,False
+1/1000,15,clustered,False,,False,False,False,False,False,False
+1/1000,16,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/1000,17,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/1000,18,wide_energy,False,,False,False,False,False,False,False
+1/1000,19,unequal_sensitivity,False,,False,False,False,False,False,False
+1/1000,20,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/1000,21,separated,False,,False,False,False,False,False,False
+1/1000,22,clustered,False,,False,False,False,False,False,False
+1/1000,23,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/1000,24,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/1000,25,wide_energy,False,,False,False,False,False,False,False
+1/1000,26,unequal_sensitivity,False,,False,False,False,False,False,False
+1/1000,27,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/1000,28,separated,False,,False,False,False,False,False,False
+1/1000,29,clustered,False,,False,False,False,False,False,False
+1/1000,30,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/1000,31,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/1000,32,wide_energy,False,,False,False,False,False,False,False
+1/1000,33,unequal_sensitivity,False,,False,False,False,False,False,False
+1/1000,34,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/1000,35,separated,False,,False,False,False,False,False,False
+1/1000,36,clustered,False,,False,False,False,False,False,False
+1/1000,37,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/1000,38,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/1000,39,wide_energy,False,,False,False,False,False,False,False
+1/1000,40,unequal_sensitivity,False,,False,False,False,False,False,False
+1/1000,41,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/200,0,separated,False,,False,False,False,False,False,False
+1/200,1,clustered,False,,False,False,False,False,False,False
+1/200,2,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/200,3,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/200,4,wide_energy,False,,False,False,False,False,False,False
+1/200,5,unequal_sensitivity,False,,False,False,False,False,False,False
+1/200,6,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/200,7,separated,False,,False,False,False,False,False,False
+1/200,8,clustered,False,,False,False,False,False,False,False
+1/200,9,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/200,10,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/200,11,wide_energy,False,,False,False,False,False,False,False
+1/200,12,unequal_sensitivity,False,,False,False,False,False,False,False
+1/200,13,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/200,14,separated,False,,False,False,False,False,False,False
+1/200,15,clustered,False,,False,False,False,False,False,False
+1/200,16,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/200,17,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/200,18,wide_energy,False,,False,False,False,False,False,False
+1/200,19,unequal_sensitivity,False,,False,False,False,False,False,False
+1/200,20,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/200,21,separated,False,,False,False,False,False,False,False
+1/200,22,clustered,False,,False,False,False,False,False,False
+1/200,23,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/200,24,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/200,25,wide_energy,False,,False,False,False,False,False,False
+1/200,26,unequal_sensitivity,False,,False,False,False,False,False,False
+1/200,27,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/200,28,separated,False,,False,False,False,False,False,False
+1/200,29,clustered,False,,False,False,False,False,False,False
+1/200,30,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/200,31,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/200,32,wide_energy,False,,False,False,False,False,False,False
+1/200,33,unequal_sensitivity,False,,False,False,False,False,False,False
+1/200,34,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/200,35,separated,False,,False,False,False,False,False,False
+1/200,36,clustered,False,,False,False,False,False,False,False
+1/200,37,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/200,38,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/200,39,wide_energy,False,,False,False,False,False,False,False
+1/200,40,unequal_sensitivity,False,,False,False,False,False,False,False
+1/200,41,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/100,0,separated,False,,False,False,False,False,False,False
+1/100,1,clustered,False,,False,False,False,False,False,False
+1/100,2,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/100,3,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/100,4,wide_energy,False,,False,False,False,False,False,False
+1/100,5,unequal_sensitivity,False,,False,False,False,False,False,False
+1/100,6,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/100,7,separated,False,,False,False,False,False,False,False
+1/100,8,clustered,False,,False,False,False,False,False,False
+1/100,9,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/100,10,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/100,11,wide_energy,False,,False,False,False,False,False,False
+1/100,12,unequal_sensitivity,False,,False,False,False,False,False,False
+1/100,13,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/100,14,separated,False,,False,False,False,False,False,False
+1/100,15,clustered,False,,False,False,False,False,False,False
+1/100,16,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/100,17,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/100,18,wide_energy,False,,False,False,False,False,False,False
+1/100,19,unequal_sensitivity,False,,False,False,False,False,False,False
+1/100,20,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/100,21,separated,False,,False,False,False,False,False,False
+1/100,22,clustered,False,,False,False,False,False,False,False
+1/100,23,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/100,24,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/100,25,wide_energy,False,,False,False,False,False,False,False
+1/100,26,unequal_sensitivity,False,,False,False,False,False,False,False
+1/100,27,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/100,28,separated,False,,False,False,False,False,False,False
+1/100,29,clustered,False,,False,False,False,False,False,False
+1/100,30,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/100,31,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/100,32,wide_energy,False,,False,False,False,False,False,False
+1/100,33,unequal_sensitivity,False,,False,False,False,False,False,False
+1/100,34,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/100,35,separated,False,,False,False,False,False,False,False
+1/100,36,clustered,False,,False,False,False,False,False,False
+1/100,37,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/100,38,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/100,39,wide_energy,False,,False,False,False,False,False,False
+1/100,40,unequal_sensitivity,False,,False,False,False,False,False,False
+1/100,41,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/20,0,separated,False,,False,False,False,False,False,False
+1/20,1,clustered,False,,False,False,False,False,False,False
+1/20,2,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/20,3,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/20,4,wide_energy,False,,False,False,False,False,False,False
+1/20,5,unequal_sensitivity,False,,False,False,False,False,False,False
+1/20,6,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/20,7,separated,False,,False,False,False,False,False,False
+1/20,8,clustered,False,,False,False,False,False,False,False
+1/20,9,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/20,10,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/20,11,wide_energy,False,,False,False,False,False,False,False
+1/20,12,unequal_sensitivity,False,,False,False,False,False,False,False
+1/20,13,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/20,14,separated,False,,False,False,False,False,False,False
+1/20,15,clustered,False,,False,False,False,False,False,False
+1/20,16,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/20,17,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/20,18,wide_energy,False,,False,False,False,False,False,False
+1/20,19,unequal_sensitivity,False,,False,False,False,False,False,False
+1/20,20,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/20,21,separated,False,,False,False,False,False,False,False
+1/20,22,clustered,False,,False,False,False,False,False,False
+1/20,23,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/20,24,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/20,25,wide_energy,False,,False,False,False,False,False,False
+1/20,26,unequal_sensitivity,False,,False,False,False,False,False,False
+1/20,27,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/20,28,separated,False,,False,False,False,False,False,False
+1/20,29,clustered,False,,False,False,False,False,False,False
+1/20,30,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/20,31,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/20,32,wide_energy,False,,False,False,False,False,False,False
+1/20,33,unequal_sensitivity,False,,False,False,False,False,False,False
+1/20,34,out_of_domain,True,out of domain,False,False,True,False,False,False
+1/20,35,separated,False,,False,False,False,False,False,False
+1/20,36,clustered,False,,False,False,False,False,False,False
+1/20,37,almost_collinear,True,no robust box at the width limit,True,False,False,True,False,False
+1/20,38,exact_collinear,True,duplicate direction,False,True,False,False,False,False
+1/20,39,wide_energy,False,,False,False,False,False,False,False
+1/20,40,unequal_sensitivity,False,,False,False,False,False,False,False
+1/20,41,out_of_domain,True,out of domain,False,False,True,False,False,False
