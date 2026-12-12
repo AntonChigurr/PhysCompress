@@ -1,0 +1,22 @@
+{
+  "doi": "10.7483/OPENDATA.ATLAS.4ZES.DJHA",
+  "failures": [],
+  "local": "80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+  "record": 80001,
+  "seconds": 56.22857250000379,
+  "sha256": "62ff0bb26a2190924c8f26dd8b9b0081d12ae399dc535bbc241354bb71ff85e9",
+  "source": {
+    "availability": "online",
+    "bucket": "ee83e312-13da-4ae1-ada3-8973708437a1",
+    "checksum": "adler32:32f46a72",
+    "file_id": "d661cf42-bd11-416c-b6a4-c4633037a9e4",
+    "filename": "data16_13TeV:DAOD_PHYSLITE.37019878._000001.pool.root.1",
+    "key": "data16_13TeV_Run_00296939_file_index.json_0",
+    "size": 55200147,
+    "tags": {},
+    "uri": "root://eospublic.cern.ch//eos/opendata/atlas/rucio/data16_13TeV/DAOD_PHYSLITE.37019878._000001.pool.root.1",
+    "version_id": "2c403daa-8548-4c2d-af75-f70f733fed12"
+  },
+  "title": "ATLAS DAOD_PHYSLITE format Run 2 2016 proton-proton collision data",
+  "url": "https://opendata.cern.ch/record/80001/files/data16_13TeV_Run_00296939_file_index.json_0"
+}

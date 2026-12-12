@@ -1,0 +1,19 @@
+{
+  "doi": "10.7483/OPENDATA.ATLAS.GQ1W.I9VI",
+  "failures": [],
+  "local": "15003_data_A.2lep.root.root",
+  "record": 15003,
+  "seconds": 106.13122289999592,
+  "sha256": "d7ebf88f8b8610bf72ad05c244584cc8ceb53a8aef0abe5a59258fa8e4b72e6a",
+  "source": {
+    "availability": "online",
+    "bucket": "5b85804f-fece-4a78-b423-c13417c5230d",
+    "checksum": "adler32:e20f6177",
+    "key": "data_A.2lep.root",
+    "size": 130088359,
+    "uri": "root://eospublic.cern.ch//eos/opendata/atlas/OutreachDatasets/2020-08-19/2lep/Data/data_A.2lep.root",
+    "version_id": "44bbf408-49e9-4e97-ab3d-37590595881d"
+  },
+  "title": "ATLAS 13 TeV samples collection with at least two leptons (electron or muon), for 2020 Open Data release",
+  "url": "https://opendata.cern.ch/record/15003/files/data_A.2lep.root"
+}

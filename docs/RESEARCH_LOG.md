@@ -18,4 +18,4 @@
 | E2.3.4 | PX5 development | Added sensitivity and cluster proofs, 399 named results total. Ordinary development savings reached 19.66% against frozen scalar with zero incremental geometric savings. [Measurements](E2_3_4_RESULTS.md) |
 | E2.3.5 | Frozen at 24be4490eb99a20ac1141f656f07b9f70bb38671 | All three 1% size targets failed. All three runtime and both strict ordinary non-regression endpoints passed. [Independent results](E2_3_5_RESULTS.md) |
 
-External-data applicability remains untested. See [pilot readiness](PX5_ATLAS_READINESS.md).
+[E2.4.1](E2_4_1_RESULTS.md) retained 1,000 ATLAS events and 6,709 selected objects. At 1% PX5 fast used 3.48% fewer bytes than v4 scalar and 4.51% more than native shuffle. 392 events required source fallback.

@@ -1,5 +1,7 @@
 # PhysCompress
 
+[ATLAS collision pilot](docs/E2_4_1_RESULTS.md) | [Reproduction](docs/E2_4_1_REPRODUCIBILITY.md) | [Figures](results/e2_4_1/figures/)
+
 PhysCompress studies mathematical certificates for preserving observables under compression of relativistic particle data. The current observable is the squared invariant mass of a finite subset of particles.
 
 Given two events indexed by the same finite set, the goal is to bound the change in the Minkowski square of the total four-momentum for every subset. The conditions use the original and reconstructed Gram entries, exact preservation of individual mass shells, and, when needed, a finite absolute-error budget shared across all subsets.

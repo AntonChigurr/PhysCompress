@@ -1,0 +1,19 @@
+{
+  "doi": "10.7483/OPENDATA.ATLAS.B5BJ.3SGS",
+  "failures": [],
+  "local": "15006_data_A.GamGam.root.root",
+  "record": 15006,
+  "seconds": 73.03191869999864,
+  "sha256": "eee8e9074a76bee9fa54619cb4024b9cf228b04c6c0d2e6c65dc0d068e611004",
+  "source": {
+    "availability": "online",
+    "bucket": "98b133f2-664c-4aba-a09d-1616edaf954d",
+    "checksum": "adler32:29634ba7",
+    "key": "data_A.GamGam.root",
+    "size": 81250713,
+    "uri": "root://eospublic.cern.ch//eos/opendata/atlas/OutreachDatasets/2020-08-19/GamGam/Data/data_A.GamGam.root",
+    "version_id": "c9d9bf56-91bb-437c-ba1d-782d49a4a249"
+  },
+  "title": "ATLAS 13 TeV samples collection Gamma-Gamma, for 2020 Open Data release",
+  "url": "https://opendata.cern.ch/record/15006/files/data_A.GamGam.root"
+}

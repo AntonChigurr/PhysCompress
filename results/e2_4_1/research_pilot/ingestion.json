@@ -1,0 +1,21 @@
+{
+  "causes": {
+    "missing_total_energy_and_mass": 80,
+    "negative_m": 459
+  },
+  "conversion_audit_s": 0.04872559999785153,
+  "counts": [
+    54,
+    80,
+    937,
+    5638
+  ],
+  "eligible": 608,
+  "eligible_objects": 3434,
+  "events": 1000,
+  "fallback": 52080,
+  "met": 73000,
+  "native": 107024,
+  "read_s": 0.5067772000038531,
+  "smoke_s": 0.19431900000199676
+}

@@ -1,0 +1,10 @@
+scope,denom,same_body,changed
+combined,100,True,5
+combined,10000,True,5
+combined,1000,True,5
+combined,200,True,5
+combined,20,True,5
+Electrons,100,True,5
+Muons,100,True,5
+Photons,100,True,5
+Jets,100,True,5
