@@ -1,0 +1,7 @@
+label,seconds
+ordinary / fraction,1.9635307999997167
+ordinary / cached,0.38921140000093146
+stress / fraction,3.3992184000017005
+stress / cached,0.5715835999981209
+factorial / fraction,1.5220327999995789
+factorial / cached,0.26624590000210446

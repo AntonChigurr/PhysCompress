@@ -1,5 +1,13 @@
 # PhysCompress theorem registry
 
+## E2.3.4 sensitivity and affine coding
+
+The 391 accepted results plus eight additions give 399 named theorems. All new names are in PhysCompress. See the [proof mapping](E2_3_4_SEMANTIC_AUDIT.md).
+
+| Module | Count | Theorems |
+|---|---:|---|
+| [AffineSensitivity](../PhysCompress/AffineSensitivity.lean) | 8 | `log_left_sensitivity`, `log_right_sensitivity`, `slope_sensitivity`, `affine_difference`, `within_cluster_error`, `across_cluster_error`, `independent_difference_image`, `portfolio_bound` |
+
 ## E2.3.1 massive and mixed correlated events
 
 The 331 baseline theorems and 60 additions give 391 named results. Names below are relative to `PhysCompress` for the chart, `PhysCompress.RationalModel` for rationals, `PhysCompress.MassiveExamples` for witnesses and `PhysCompress.MassiveTree` otherwise.

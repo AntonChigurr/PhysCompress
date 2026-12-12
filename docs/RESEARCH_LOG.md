@@ -15,5 +15,6 @@
 | E2.3.1 | Massive and mixed formal theory | Preserved 331 named Lean theorems and added 60. Verified attainable extrema, subset guarantees, convex sufficient constraints, rational semantics and non-vacuity witnesses. [Audit](E2_3_1_SEMANTIC_AUDIT.md) |
 | E2.3.2 | Canonical PHYC v4 Python codec | Implemented lossless mass serialization, exact independent verification, matched scalar and correlated tree methods. All 110 development smoke files passed. [Measured results](E2_3_2_RESULTS.md) |
 | E2.3.3 | Frozen at ffe1f3453b2603fb92d1a4d824f390dfff73fc20 | Independent synthetic validation passed engineering checks. Both primary endpoints failed. Only the two stricter stress endpoints passed. [Results](E2_3_3_RESULTS.md) |
+| E2.3.4 | PX5 development | Added sensitivity and cluster proofs, 399 named results total. Ordinary development savings reached 19.66% against frozen scalar with zero incremental geometric savings. [Measurements](E2_3_4_RESULTS.md) |
 
-External-data applicability remains untested. A separate ATLAS pilot is required.
+E2.3.5 independent validation remains proposed. External-data applicability remains untested.

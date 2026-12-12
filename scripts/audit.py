@@ -106,12 +106,23 @@ def main():
     for path, content in previous.items():
         if path != AUDIT:
             require(sources.get(path) == content, f"E2.2 proof file changed: {path}")
-    added = {name: kind for path, source in sources.items() if path not in previous
+    accepted = "d6aecdf65b0d43ed8f29daccf27e94c57915bc54"
+    frozen = {path: git("show", f"{accepted}:{path}") for path in
+              git("ls-tree", "-r", "--name-only", accepted).splitlines() if path.endswith(".lean")}
+    for path, content in frozen.items():
+        if path != AUDIT:
+            require(sources.get(path) == content, f"E2.3.3 proof file changed: {path}")
+    added = {name: kind for path, source in frozen.items() if path not in previous
              for kind, name in source_declarations(source)}
     claims231 = {n for n, k in added.items() if k in {"theorem", "lemma"}}
     direct = {line.split("PHYS-DIRECT ", 1)[1].split()[0]: line.split("PHYS-DIRECT ", 1)[1]
               for line in output.splitlines() if line.startswith("info:") and "PHYS-DIRECT " in line}
     require(claims231 <= audited & direct.keys(), "Missing E2.3.1 theorem or direct dependencies")
+    latest = {name for path, source in sources.items() if path not in frozen
+              for kind, name in source_declarations(source) if kind in {"theorem", "lemma"}}
+    require(len(prior | claims231) == 391 and latest <= audited & direct.keys(),
+            "Missing baseline or E2.3.4 declarations")
+    print(f"{len(latest)} E2.3.4 named theorems, {len(prior | claims231 | latest)} total.")
     print(f"{len(prior)} baseline and {len(claims231)} new E2.3.1 named theorems.")
     if args.export_e231:
         script = ROOT / ".lake" / "E231Statements.lean"

@@ -16,6 +16,12 @@ E2.3.2 implements the PHYC v4 Python codec for ordered GeV particles (q, x, y, �
 
 [CLI and reproduction](docs/E2_3_2_REPRODUCIBILITY.md) · [Architecture](docs/E2_3_2_ARCHITECTURE.md) · [Format](docs/E2_3_2_FORMAT.md) · [Verification](docs/E2_3_2_VERIFICATION.md) · [Results](docs/E2_3_2_RESULTS.md) · [Limitations](docs/E2_3_2_LIMITATIONS.md) · [External readiness](docs/E2_3_2_ATLAS_READINESS.md)
 
+## Experimental coding research
+
+E2.3.4 adds an experimental PX5 codec and eight Lean proofs, bringing the total to 399 named results. On ordinary development events at 1%, the refined policy saved 19.66% versus frozen scalar and ran 9.25× faster than frozen geometric. The improved scalar control produced identical bytes. Independent validation is pending.
+
+[Development results](docs/E2_3_4_RESULTS.md) · [Reproduction](docs/E2_3_4_REPRODUCIBILITY.md) · [Semantic audit](docs/E2_3_4_SEMANTIC_AUDIT.md) · [Proposed independent protocol](docs/E2_3_5_PROPOSED_PROTOCOL.md)
+
 ## Independent massive validation
 
 E2.3.3 passed engineering checks and two of six scientific endpoints. At 1% the default hybrid saved 6.78% on stress inputs and added two wrapped bytes on the generalization corpus. Both missed the 10% target. Excluding almost-collinear stress events left 0.71% savings. Real-data applicability remains open.

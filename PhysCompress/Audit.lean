@@ -50,6 +50,8 @@ import all PhysCompress.MassiveTreeConvexity
 import all PhysCompress.MassiveSharedDirections
 import all PhysCompress.MassiveRationalSemantics
 import all PhysCompress.MassiveTreeWitnesses
+import all PhysCompress.AffineSensitivity
+public import PhysCompress.AffineSensitivity
 public import PhysCompress.MassiveTreeWitnesses
 meta import Lean
 
@@ -87,6 +89,7 @@ run_cmd do
       owner == `PhysCompress.MassiveTreeConvexity ||
       owner == `PhysCompress.MassiveSharedDirections ||
       owner == `PhysCompress.MassiveRationalSemantics ||
+      owner == `PhysCompress.AffineSensitivity ||
       owner == `PhysCompress.MassiveTreeWitnesses then
       if let some info := env.find? name then
         let refs := info.getUsedConstantsAsSet.toArray.filter fun n => (env.find? n).any (·.isTheorem)
