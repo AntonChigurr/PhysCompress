@@ -16,6 +16,12 @@ E2.3.2 implements the PHYC v4 Python codec for ordered GeV particles (q, x, y, �
 
 [CLI and reproduction](docs/E2_3_2_REPRODUCIBILITY.md) · [Architecture](docs/E2_3_2_ARCHITECTURE.md) · [Format](docs/E2_3_2_FORMAT.md) · [Verification](docs/E2_3_2_VERIFICATION.md) · [Results](docs/E2_3_2_RESULTS.md) · [Limitations](docs/E2_3_2_LIMITATIONS.md) · [External readiness](docs/E2_3_2_ATLAS_READINESS.md)
 
+## Independent massive validation
+
+E2.3.3 passed engineering checks and two of six scientific endpoints. At 1% the default hybrid saved 6.78% on stress inputs and added two wrapped bytes on the generalization corpus. Both missed the 10% target. Excluding almost-collinear stress events left 0.71% savings. Real-data applicability remains open.
+
+[Protocol](docs/E2_3_3_VALIDATION_PROTOCOL.md) · [Results](docs/E2_3_3_RESULTS.md) · [Compliance](docs/E2_3_3_PROTOCOL_COMPLIANCE.md) · [Performance](docs/PERFORMANCE_PROFILE.md) · [Reproduction](docs/E2_3_3_REPRODUCIBILITY.md) · [Limitations](docs/E2_3_3_LIMITATIONS.md)
+
 ## Scope and research roadmap
 
 E2.3.1 extends the formal tree model to massive and mixed events. The 391 named Lean results include attainable massive cross extrema, a stronger subset bound, fixed-tree convex sufficient constraints and rational semantics. This phase specified the v4 format. [Theory](docs/E2_3_1_THEORY.md) · [Semantic audit](docs/E2_3_1_SEMANTIC_AUDIT.md) · [Codec specification](docs/MASSIVE_CODEC_SPECIFICATION.md) · [External semantics](docs/EXTERNAL_DATA_SEMANTICS.md)

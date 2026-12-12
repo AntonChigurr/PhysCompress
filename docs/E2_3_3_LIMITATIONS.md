@@ -1,0 +1,10 @@
+# E2.3.3 limitations
+
+- One seeded sample per design tests two specific distributions. Stress categories are equally weighted by event count, while large records contribute more bytes. B ends at 16 particles. Neither sample establishes performance on ATLAS data or a population success probability.
+- The near category combines tiny positive masses and very close directions. The exclusion experiment measures their combined influence. Minimum slope distance is a chart-space proxy. Positive mass-squared range excludes zero entries. Sparse strata and repeated timing passes cannot establish statistical independence.
+- Both primary comparisons missed 10%. The two stricter stress passes coexist with small filtered gains and no positive wrapped result on B. A local bare-byte win can worsen whole-file compression. No tolerance or policy was substituted after measurement.
+- The scalar and default methods share v4 serialization. The SM controls store dense masses with separate framing. The verified float32 control can revert entire events. Their absolute sizes include these differences.
+- Solver budgets, fixed fields, infeasible rounded boxes and SLSQP statuses 4, 8 and 9 occurred. These are diagnostic search outcomes. Exact checks and raw fallback govern acceptance. There is no optimality guarantee.
+- The input has ordinal identities only. Equal records are indistinguishable. Certificates cover fixed subsets in the canonical rational model. Conversion, external identifiers, jet clustering and selection migration require separate evaluation. Checksums do not authenticate files.
+- The independent verifier uses original inputs. Its repeated quadratic work makes this a research implementation. Shared candidate timings and the small instrumented sample cannot predict end-to-end throughput on another workload.
+- A separately specified ATLAS pilot is required to establish real-data applicability regardless of these rankings. No external data were downloaded and no GUI or C++ work began.

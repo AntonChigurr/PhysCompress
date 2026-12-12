@@ -1,0 +1,13 @@
+corpus,percent,scope,method,solver_s,seconds
+stress,1.0,full,scalar-global,0.0,39.88720580000518
+stress,1.0,full,scalar-local,0.0,33.19878289995904
+stress,1.0,full,scalar-shared,0.0,2.062090600040392
+stress,1.0,full,tree-uniform,0.0,17.045329199998378
+stress,1.0,full,tree-greedy,1.8996019000151136,4.730717200010986
+stress,1.0,full,tree-convex,5.239345599995431,7.872020699989662
+generalization,1.0,full,scalar-global,0.0,0.6108649000016158
+generalization,1.0,full,scalar-local,0.0,0.48974509998515714
+generalization,1.0,full,scalar-shared,0.0,0.15375929999936488
+generalization,1.0,full,tree-uniform,0.0,0.4265392000306747
+generalization,1.0,full,tree-greedy,0.31815289999212837,0.5555489000034868
+generalization,1.0,full,tree-convex,8.389617600001657,8.62054790001639

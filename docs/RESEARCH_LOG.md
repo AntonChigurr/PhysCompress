@@ -14,5 +14,6 @@
 | E2.2 | `088a5386f35fcebb0f87c2a5432738a74f7baf27` | Completed both frozen synthetic corpora. All six byte endpoints passed. [Results](E2_2_RESULTS.md) |
 | E2.3.1 | Massive and mixed formal theory | Preserved 331 named Lean theorems and added 60. Verified attainable extrema, subset guarantees, convex sufficient constraints, rational semantics and non-vacuity witnesses. [Audit](E2_3_1_SEMANTIC_AUDIT.md) |
 | E2.3.2 | Canonical PHYC v4 Python codec | Implemented lossless mass serialization, exact independent verification, matched scalar and correlated tree methods. All 110 development smoke files passed. [Measured results](E2_3_2_RESULTS.md) |
+| E2.3.3 | Frozen at ffe1f3453b2603fb92d1a4d824f390dfff73fc20 | Independent synthetic validation passed engineering checks. Both primary endpoints failed. Only the two stricter stress endpoints passed. [Results](E2_3_3_RESULTS.md) |
 
-E2.3.2 ends with synthetic engineering checks. Independent massive validation and external-data evaluation remain future work.
+External-data applicability remains untested. A separate ATLAS pilot is required.
