@@ -16,5 +16,6 @@
 | E2.3.2 | Canonical PHYC v4 Python codec | Implemented lossless mass serialization, exact independent verification, matched scalar and correlated tree methods. All 110 development smoke files passed. [Measured results](E2_3_2_RESULTS.md) |
 | E2.3.3 | Frozen at ffe1f3453b2603fb92d1a4d824f390dfff73fc20 | Independent synthetic validation passed engineering checks. Both primary endpoints failed. Only the two stricter stress endpoints passed. [Results](E2_3_3_RESULTS.md) |
 | E2.3.4 | PX5 development | Added sensitivity and cluster proofs, 399 named results total. Ordinary development savings reached 19.66% against frozen scalar with zero incremental geometric savings. [Measurements](E2_3_4_RESULTS.md) |
+| E2.3.5 | Frozen at 24be4490eb99a20ac1141f656f07b9f70bb38671 | All three 1% size targets failed. All three runtime and both strict ordinary non-regression endpoints passed. [Independent results](E2_3_5_RESULTS.md) |
 
-E2.3.5 independent validation remains proposed. External-data applicability remains untested.
+External-data applicability remains untested. See [pilot readiness](PX5_ATLAS_READINESS.md).

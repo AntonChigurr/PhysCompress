@@ -1,0 +1,9 @@
+corpus,percent,endpoint,status
+ordinary,1.0,10% size,FAIL
+ordinary,1.0,2x runtime,PASS
+ordinary,0.01,no increase,PASS
+ordinary,0.1,no increase,PASS
+mixed,1.0,10% size,FAIL
+mixed,1.0,2x runtime,PASS
+high_multiplicity,1.0,10% size,FAIL
+high_multiplicity,1.0,2x runtime,PASS

@@ -16,9 +16,15 @@ E2.3.2 implements the PHYC v4 Python codec for ordered GeV particles (q, x, y, �
 
 [CLI and reproduction](docs/E2_3_2_REPRODUCIBILITY.md) · [Architecture](docs/E2_3_2_ARCHITECTURE.md) · [Format](docs/E2_3_2_FORMAT.md) · [Verification](docs/E2_3_2_VERIFICATION.md) · [Results](docs/E2_3_2_RESULTS.md) · [Limitations](docs/E2_3_2_LIMITATIONS.md) · [External readiness](docs/E2_3_2_ATLAS_READINESS.md)
 
+## Independent PX5 validation
+
+E2.3.5 missed the 10% size target on ordinary, mixed and high-multiplicity inputs. At 1% PX5 fast saved 6.82%, 5.52% and 3.72% versus v4 scalar. It passed all three runtime endpoints and both ordinary strict non-regression tests. The matched PX5 scalar tied all three wrapped sizes at 1%. Deliberately near-collinear events showed a separate 37.45% geometric saving.
+
+[Results](docs/E2_3_5_RESULTS.md) · [Full tables](results/e2_3_5/TABLES.md) · [Protocol](docs/E2_3_5_VALIDATION_PROTOCOL.md) · [Compliance](docs/E2_3_5_PROTOCOL_COMPLIANCE.md) · [Reproduction](docs/E2_3_5_REPRODUCIBILITY.md) · [Pilot readiness](docs/PX5_ATLAS_READINESS.md)
+
 ## Experimental coding research
 
-E2.3.4 adds an experimental PX5 codec and eight Lean proofs, bringing the total to 399 named results. On ordinary development events at 1%, the refined policy saved 19.66% versus frozen scalar and ran 9.25× faster than frozen geometric. The improved scalar control produced identical bytes. Independent validation is pending.
+E2.3.4 adds an experimental PX5 codec and eight Lean proofs, bringing the total to 399 named results. On ordinary development events at 1%, the refined policy saved 19.66% versus frozen scalar and ran 9.25× faster than frozen geometric. The improved scalar control produced identical bytes.
 
 [Development results](docs/E2_3_4_RESULTS.md) · [Reproduction](docs/E2_3_4_REPRODUCIBILITY.md) · [Semantic audit](docs/E2_3_4_SEMANTIC_AUDIT.md) · [Proposed independent protocol](docs/E2_3_5_PROPOSED_PROTOCOL.md)
 
