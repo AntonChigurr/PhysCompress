@@ -1,0 +1,161 @@
+tolerance,rep,method,status,events,record_bytes,raw_records,raw_record_bytes,cpu_s
+1/100,0,tree-greedy,greedy feasible,82,6119,0,0,1.171875
+1/100,0,tree-greedy,greedy budget,86,48582,0,0,33.265625
+1/100,0,tree-convex,convex SLSQP 0,112,13181,0,0,4.8125
+1/100,0,tree-convex,convex CPU budget,56,41520,0,0,44.640625
+1/100,0,tree-greedy-literal,greedy feasible,82,6142,0,0,1.28125
+1/100,0,tree-greedy-literal,greedy budget,86,48582,0,0,33.203125
+1/100,0,tree-convex-literal,convex SLSQP 0,112,13204,0,0,5.078125
+1/100,0,tree-convex-literal,convex CPU budget,56,41520,0,0,39.875
+1/100,1,tree-greedy,greedy feasible,82,6119,0,0,1.1875
+1/100,1,tree-greedy,greedy budget,86,48582,0,0,32.984375
+1/100,1,tree-convex,convex SLSQP 0,112,13181,0,0,5.359375
+1/100,1,tree-convex,convex CPU budget,56,41520,0,0,44.53125
+1/100,1,tree-greedy-literal,greedy feasible,82,6142,0,0,1.203125
+1/100,1,tree-greedy-literal,greedy budget,86,48582,0,0,33.125
+1/100,1,tree-convex-literal,convex SLSQP 0,112,13204,0,0,5.09375
+1/100,1,tree-convex-literal,convex CPU budget,56,41520,0,0,44.0625
+1/100,2,tree-greedy,greedy feasible,82,6119,0,0,1.21875
+1/100,2,tree-greedy,greedy budget,86,48582,0,0,32.984375
+1/100,2,tree-convex,convex SLSQP 0,112,13181,0,0,4.625
+1/100,2,tree-convex,convex CPU budget,56,41520,0,0,44.125
+1/100,2,tree-greedy-literal,greedy feasible,82,6142,0,0,0.8125
+1/100,2,tree-greedy-literal,greedy budget,86,48582,0,0,32.25
+1/100,2,tree-convex-literal,convex SLSQP 0,112,13204,0,0,3.765625
+1/100,2,tree-convex-literal,convex CPU budget,56,41520,0,0,44.03125
+1/100,3,tree-greedy,greedy feasible,82,6119,0,0,1.140625
+1/100,3,tree-greedy,greedy budget,86,48582,0,0,33.171875
+1/100,3,tree-convex,convex SLSQP 0,112,13181,0,0,4.640625
+1/100,3,tree-convex,convex CPU budget,56,41520,0,0,43.21875
+1/100,3,tree-greedy-literal,greedy feasible,82,6142,0,0,1.234375
+1/100,3,tree-greedy-literal,greedy budget,86,48582,0,0,33.3125
+1/100,3,tree-convex-literal,convex SLSQP 0,112,13204,0,0,4.921875
+1/100,3,tree-convex-literal,convex CPU budget,56,41520,0,0,45.171875
+1/10000,0,tree-greedy,greedy feasible,56,3447,0,0,0.78125
+1/10000,0,tree-greedy,greedy budget,112,66272,0,0,32.9375
+1/10000,0,tree-convex,convex SLSQP 0,112,16311,0,0,4.234375
+1/10000,0,tree-convex,convex CPU budget,56,53408,0,0,40.65625
+1/10000,0,tree-greedy-literal,greedy feasible,56,3470,0,0,0.90625
+1/10000,0,tree-greedy-literal,greedy budget,112,66272,0,0,33.125
+1/10000,0,tree-convex-literal,convex SLSQP 0,112,16334,0,0,4.015625
+1/10000,0,tree-convex-literal,convex CPU budget,56,53408,0,0,42.203125
+1/10000,1,tree-greedy,greedy feasible,56,3447,0,0,0.90625
+1/10000,1,tree-greedy,greedy budget,112,66272,0,0,33.390625
+1/10000,1,tree-convex,convex SLSQP 0,112,16311,0,0,4.171875
+1/10000,1,tree-convex,convex CPU budget,56,53408,0,0,45.765625
+1/10000,1,tree-greedy-literal,greedy feasible,56,3470,0,0,1.421875
+1/10000,1,tree-greedy-literal,greedy budget,112,66272,0,0,34.6875
+1/10000,1,tree-convex-literal,convex SLSQP 0,112,16334,0,0,4.421875
+1/10000,1,tree-convex-literal,convex CPU budget,56,53408,0,0,46.125
+1/10000,2,tree-greedy,greedy feasible,56,3447,0,0,0.953125
+1/10000,2,tree-greedy,greedy budget,112,66272,0,0,33.03125
+1/10000,2,tree-convex,convex SLSQP 0,112,16311,0,0,4.25
+1/10000,2,tree-convex,convex CPU budget,56,53408,0,0,42.453125
+1/10000,2,tree-greedy-literal,greedy feasible,56,3470,0,0,0.953125
+1/10000,2,tree-greedy-literal,greedy budget,112,66272,0,0,33.140625
+1/10000,2,tree-convex-literal,convex SLSQP 0,112,16334,0,0,4.046875
+1/10000,2,tree-convex-literal,convex CPU budget,56,53408,0,0,45.515625
+1/10000,3,tree-greedy,greedy feasible,56,3447,0,0,0.796875
+1/10000,3,tree-greedy,greedy budget,112,66272,0,0,32.78125
+1/10000,3,tree-convex,convex SLSQP 0,112,16311,0,0,4.25
+1/10000,3,tree-convex,convex CPU budget,56,53408,0,0,40.5
+1/10000,3,tree-greedy-literal,greedy feasible,56,3470,0,0,0.96875
+1/10000,3,tree-greedy-literal,greedy budget,112,66272,0,0,33.203125
+1/10000,3,tree-convex-literal,convex SLSQP 0,112,16334,0,0,4.25
+1/10000,3,tree-convex-literal,convex CPU budget,56,53408,0,0,39.828125
+1/1000,0,tree-greedy,greedy feasible,68,4783,0,0,1.03125
+1/1000,0,tree-greedy,greedy budget,100,55830,0,0,32.359375
+1/1000,0,tree-convex,convex SLSQP 0,112,14535,0,0,3.828125
+1/1000,0,tree-convex,convex CPU budget,56,46078,0,0,49.421875
+1/1000,0,tree-greedy-literal,greedy feasible,68,4806,0,0,0.984375
+1/1000,0,tree-greedy-literal,greedy budget,100,55830,0,0,32.828125
+1/1000,0,tree-convex-literal,convex SLSQP 0,112,14558,0,0,4.796875
+1/1000,0,tree-convex-literal,convex CPU budget,56,46078,0,0,49.65625
+1/1000,1,tree-greedy,greedy feasible,68,4783,0,0,1.4375
+1/1000,1,tree-greedy,greedy budget,100,55830,0,0,33.765625
+1/1000,1,tree-convex,convex SLSQP 0,112,14535,0,0,4.71875
+1/1000,1,tree-convex,convex CPU budget,56,46078,0,0,47.453125
+1/1000,1,tree-greedy-literal,greedy feasible,68,4806,0,0,1.640625
+1/1000,1,tree-greedy-literal,greedy budget,100,55830,0,0,33.5625
+1/1000,1,tree-convex-literal,convex SLSQP 0,112,14558,0,0,5.21875
+1/1000,1,tree-convex-literal,convex CPU budget,56,46078,0,0,46.078125
+1/1000,2,tree-greedy,greedy feasible,68,4783,0,0,0.96875
+1/1000,2,tree-greedy,greedy budget,100,55830,0,0,32.578125
+1/1000,2,tree-convex,convex SLSQP 0,112,14535,0,0,3.796875
+1/1000,2,tree-convex,convex CPU budget,56,46078,0,0,44.703125
+1/1000,2,tree-greedy-literal,greedy feasible,68,4806,0,0,0.984375
+1/1000,2,tree-greedy-literal,greedy budget,100,55830,0,0,32.5625
+1/1000,2,tree-convex-literal,convex SLSQP 0,112,14558,0,0,3.78125
+1/1000,2,tree-convex-literal,convex CPU budget,56,46078,0,0,46.0625
+1/1000,3,tree-greedy,greedy feasible,68,4783,0,0,1.296875
+1/1000,3,tree-greedy,greedy budget,100,55830,0,0,34.078125
+1/1000,3,tree-convex,convex SLSQP 0,112,14535,0,0,5.046875
+1/1000,3,tree-convex,convex CPU budget,56,46078,0,0,47.484375
+1/1000,3,tree-greedy-literal,greedy feasible,68,4806,0,0,1.296875
+1/1000,3,tree-greedy-literal,greedy budget,100,55830,0,0,34.171875
+1/1000,3,tree-convex-literal,convex SLSQP 0,112,14558,0,0,3.609375
+1/1000,3,tree-convex-literal,convex CPU budget,56,46078,0,0,48.96875
+1/200,0,tree-greedy,greedy feasible,80,5977,0,0,0.953125
+1/200,0,tree-greedy,greedy budget,88,50732,0,0,31.71875
+1/200,0,tree-convex,convex SLSQP 0,112,13461,0,0,3.21875
+1/200,0,tree-convex,convex CPU budget,56,43248,0,0,45.609375
+1/200,0,tree-greedy-literal,greedy feasible,80,6000,0,0,0.890625
+1/200,0,tree-greedy-literal,greedy budget,88,50732,0,0,32.375
+1/200,0,tree-convex-literal,convex SLSQP 0,112,13484,0,0,3.28125
+1/200,0,tree-convex-literal,convex CPU budget,56,43248,0,0,41.625
+1/200,1,tree-greedy,greedy feasible,80,5977,0,0,0.890625
+1/200,1,tree-greedy,greedy budget,88,50732,0,0,32.234375
+1/200,1,tree-convex,convex SLSQP 0,112,13461,0,0,3.21875
+1/200,1,tree-convex,convex CPU budget,56,43248,0,0,39.375
+1/200,1,tree-greedy-literal,greedy feasible,80,6000,0,0,0.984375
+1/200,1,tree-greedy-literal,greedy budget,88,50732,0,0,32.328125
+1/200,1,tree-convex-literal,convex SLSQP 0,112,13484,0,0,3.375
+1/200,1,tree-convex-literal,convex CPU budget,56,43248,0,0,46.65625
+1/200,2,tree-greedy,greedy feasible,80,5977,0,0,0.90625
+1/200,2,tree-greedy,greedy budget,88,50732,0,0,32.21875
+1/200,2,tree-convex,convex SLSQP 0,112,13461,0,0,3.328125
+1/200,2,tree-convex,convex CPU budget,56,43248,0,0,45.453125
+1/200,2,tree-greedy-literal,greedy feasible,80,6000,0,0,0.9375
+1/200,2,tree-greedy-literal,greedy budget,88,50732,0,0,31.90625
+1/200,2,tree-convex-literal,convex SLSQP 0,112,13484,0,0,3.21875
+1/200,2,tree-convex-literal,convex CPU budget,56,43248,0,0,40.171875
+1/200,3,tree-greedy,greedy feasible,80,5977,0,0,0.9375
+1/200,3,tree-greedy,greedy budget,88,50732,0,0,32.421875
+1/200,3,tree-convex,convex SLSQP 0,112,13461,0,0,3.296875
+1/200,3,tree-convex,convex CPU budget,56,43248,0,0,42.78125
+1/200,3,tree-greedy-literal,greedy feasible,80,6000,0,0,0.984375
+1/200,3,tree-greedy-literal,greedy budget,88,50732,0,0,32.0
+1/200,3,tree-convex-literal,convex SLSQP 0,112,13484,0,0,3.21875
+1/200,3,tree-convex-literal,convex CPU budget,56,43248,0,0,40.40625
+1/20,0,tree-greedy,greedy feasible,91,7916,0,0,1.40625
+1/20,0,tree-greedy,greedy budget,77,45551,0,0,31.375
+1/20,0,tree-convex,convex SLSQP 0,125,19261,0,0,6.640625
+1/20,0,tree-convex,convex CPU budget,43,34206,0,0,31.953125
+1/20,0,tree-greedy-literal,greedy feasible,91,7939,0,0,1.203125
+1/20,0,tree-greedy-literal,greedy budget,77,45551,0,0,31.15625
+1/20,0,tree-convex-literal,convex SLSQP 0,131,22122,0,0,8.75
+1/20,0,tree-convex-literal,convex CPU budget,37,31368,0,0,28.796875
+1/20,1,tree-greedy,greedy feasible,91,7916,0,0,1.328125
+1/20,1,tree-greedy,greedy budget,77,45551,0,0,31.328125
+1/20,1,tree-convex,convex SLSQP 0,129,21169,0,0,8.078125
+1/20,1,tree-convex,convex CPU budget,39,32298,0,0,29.734375
+1/20,1,tree-greedy-literal,greedy feasible,91,7939,0,0,1.375
+1/20,1,tree-greedy-literal,greedy budget,77,45551,0,0,31.171875
+1/20,1,tree-convex-literal,convex SLSQP 0,130,21681,0,0,8.75
+1/20,1,tree-convex-literal,convex CPU budget,38,31809,0,0,29.609375
+1/20,2,tree-greedy,greedy feasible,91,7916,0,0,1.453125
+1/20,2,tree-greedy,greedy budget,77,45551,0,0,31.171875
+1/20,2,tree-convex,convex SLSQP 0,136,24447,0,0,10.640625
+1/20,2,tree-convex,convex CPU budget,32,29020,0,0,25.15625
+1/20,2,tree-greedy-literal,greedy feasible,91,7939,0,0,1.34375
+1/20,2,tree-greedy-literal,greedy budget,77,45551,0,0,31.484375
+1/20,2,tree-convex-literal,convex SLSQP 0,132,22611,0,0,9.171875
+1/20,2,tree-convex-literal,convex CPU budget,36,30879,0,0,27.65625
+1/20,3,tree-greedy,greedy feasible,91,7916,0,0,1.328125
+1/20,3,tree-greedy,greedy budget,77,45551,0,0,31.671875
+1/20,3,tree-convex,convex SLSQP 0,131,22051,0,0,8.890625
+1/20,3,tree-convex,convex CPU budget,37,31416,0,0,28.328125
+1/20,3,tree-greedy-literal,greedy feasible,91,7939,0,0,1.296875
+1/20,3,tree-greedy-literal,greedy budget,77,45551,0,0,31.484375
+1/20,3,tree-convex-literal,convex SLSQP 0,132,22562,0,0,8.890625
+1/20,3,tree-convex-literal,convex CPU budget,36,30928,0,0,27.28125

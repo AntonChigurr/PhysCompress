@@ -1,0 +1,7 @@
+corpus,tolerance,control,control_bytes,hybrid_bytes,savings_pct,status
+heldout,1/100,event-v2,11823,5526,53.260593757929456,PASS
+heldout,1/10000,scalar-hybrid,9608,7770,19.129891756869277,PASS
+heldout,1/1000,scalar-hybrid,7710,6499,15.706874189364461,PASS
+large,1/100,event-v2,94533,42622,54.91309912940455,PASS
+large,1/10000,scalar-hybrid,78503,62202,20.764811535864872,PASS
+large,1/1000,scalar-hybrid,66345,51947,21.701710754389932,PASS

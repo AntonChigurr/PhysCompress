@@ -1,0 +1,1251 @@
+{
+  "seeds": [
+    67021,
+    67022,
+    67023,
+    67024
+  ],
+  "multiplicities": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "categories": [
+    "separated",
+    "clustered",
+    "almost_collinear",
+    "exact_collinear",
+    "wide_energy",
+    "unequal_sensitivity",
+    "out_of_domain"
+  ],
+  "config": {
+    "seeds": {
+      "development": 1701,
+      "validation": 2701,
+      "held_out": 3701
+    },
+    "multiplicities": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "tolerances": [
+      "1/10000",
+      "1/1000",
+      "1/200",
+      "1/100",
+      "1/20"
+    ],
+    "guarantees": {
+      "energy_factor": "101/100",
+      "x_cap": "1/1000",
+      "y_cap": "1/1000"
+    },
+    "domains": {
+      "centers": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scales": [
+        24.0,
+        4.0,
+        4.0
+      ]
+    },
+    "repeats": 3,
+    "warmups": 1
+  },
+  "events": 168,
+  "particles": 7056,
+  "identities": [
+    {
+      "seed": 67021,
+      "group_ordinal": 0,
+      "event": 0,
+      "n": 4,
+      "category": "separated"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 1,
+      "event": 1,
+      "n": 4,
+      "category": "clustered"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 2,
+      "event": 2,
+      "n": 4,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 3,
+      "event": 3,
+      "n": 4,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 4,
+      "event": 4,
+      "n": 4,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 5,
+      "event": 5,
+      "n": 4,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 6,
+      "event": 6,
+      "n": 4,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 7,
+      "event": 7,
+      "n": 8,
+      "category": "separated"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 8,
+      "event": 8,
+      "n": 8,
+      "category": "clustered"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 9,
+      "event": 9,
+      "n": 8,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 10,
+      "event": 10,
+      "n": 8,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 11,
+      "event": 11,
+      "n": 8,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 12,
+      "event": 12,
+      "n": 8,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 13,
+      "event": 13,
+      "n": 8,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 14,
+      "event": 14,
+      "n": 16,
+      "category": "separated"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 15,
+      "event": 15,
+      "n": 16,
+      "category": "clustered"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 16,
+      "event": 16,
+      "n": 16,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 17,
+      "event": 17,
+      "n": 16,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 18,
+      "event": 18,
+      "n": 16,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 19,
+      "event": 19,
+      "n": 16,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 20,
+      "event": 20,
+      "n": 16,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 21,
+      "event": 21,
+      "n": 32,
+      "category": "separated"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 22,
+      "event": 22,
+      "n": 32,
+      "category": "clustered"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 23,
+      "event": 23,
+      "n": 32,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 24,
+      "event": 24,
+      "n": 32,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 25,
+      "event": 25,
+      "n": 32,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 26,
+      "event": 26,
+      "n": 32,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 27,
+      "event": 27,
+      "n": 32,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 28,
+      "event": 28,
+      "n": 64,
+      "category": "separated"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 29,
+      "event": 29,
+      "n": 64,
+      "category": "clustered"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 30,
+      "event": 30,
+      "n": 64,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 31,
+      "event": 31,
+      "n": 64,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 32,
+      "event": 32,
+      "n": 64,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 33,
+      "event": 33,
+      "n": 64,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 34,
+      "event": 34,
+      "n": 64,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 35,
+      "event": 35,
+      "n": 128,
+      "category": "separated"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 36,
+      "event": 36,
+      "n": 128,
+      "category": "clustered"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 37,
+      "event": 37,
+      "n": 128,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 38,
+      "event": 38,
+      "n": 128,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 39,
+      "event": 39,
+      "n": 128,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 40,
+      "event": 40,
+      "n": 128,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67021,
+      "group_ordinal": 41,
+      "event": 41,
+      "n": 128,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 0,
+      "event": 42,
+      "n": 4,
+      "category": "separated"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 1,
+      "event": 43,
+      "n": 4,
+      "category": "clustered"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 2,
+      "event": 44,
+      "n": 4,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 3,
+      "event": 45,
+      "n": 4,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 4,
+      "event": 46,
+      "n": 4,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 5,
+      "event": 47,
+      "n": 4,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 6,
+      "event": 48,
+      "n": 4,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 7,
+      "event": 49,
+      "n": 8,
+      "category": "separated"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 8,
+      "event": 50,
+      "n": 8,
+      "category": "clustered"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 9,
+      "event": 51,
+      "n": 8,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 10,
+      "event": 52,
+      "n": 8,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 11,
+      "event": 53,
+      "n": 8,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 12,
+      "event": 54,
+      "n": 8,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 13,
+      "event": 55,
+      "n": 8,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 14,
+      "event": 56,
+      "n": 16,
+      "category": "separated"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 15,
+      "event": 57,
+      "n": 16,
+      "category": "clustered"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 16,
+      "event": 58,
+      "n": 16,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 17,
+      "event": 59,
+      "n": 16,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 18,
+      "event": 60,
+      "n": 16,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 19,
+      "event": 61,
+      "n": 16,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 20,
+      "event": 62,
+      "n": 16,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 21,
+      "event": 63,
+      "n": 32,
+      "category": "separated"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 22,
+      "event": 64,
+      "n": 32,
+      "category": "clustered"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 23,
+      "event": 65,
+      "n": 32,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 24,
+      "event": 66,
+      "n": 32,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 25,
+      "event": 67,
+      "n": 32,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 26,
+      "event": 68,
+      "n": 32,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 27,
+      "event": 69,
+      "n": 32,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 28,
+      "event": 70,
+      "n": 64,
+      "category": "separated"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 29,
+      "event": 71,
+      "n": 64,
+      "category": "clustered"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 30,
+      "event": 72,
+      "n": 64,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 31,
+      "event": 73,
+      "n": 64,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 32,
+      "event": 74,
+      "n": 64,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 33,
+      "event": 75,
+      "n": 64,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 34,
+      "event": 76,
+      "n": 64,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 35,
+      "event": 77,
+      "n": 128,
+      "category": "separated"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 36,
+      "event": 78,
+      "n": 128,
+      "category": "clustered"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 37,
+      "event": 79,
+      "n": 128,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 38,
+      "event": 80,
+      "n": 128,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 39,
+      "event": 81,
+      "n": 128,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 40,
+      "event": 82,
+      "n": 128,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67022,
+      "group_ordinal": 41,
+      "event": 83,
+      "n": 128,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 0,
+      "event": 84,
+      "n": 4,
+      "category": "separated"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 1,
+      "event": 85,
+      "n": 4,
+      "category": "clustered"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 2,
+      "event": 86,
+      "n": 4,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 3,
+      "event": 87,
+      "n": 4,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 4,
+      "event": 88,
+      "n": 4,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 5,
+      "event": 89,
+      "n": 4,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 6,
+      "event": 90,
+      "n": 4,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 7,
+      "event": 91,
+      "n": 8,
+      "category": "separated"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 8,
+      "event": 92,
+      "n": 8,
+      "category": "clustered"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 9,
+      "event": 93,
+      "n": 8,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 10,
+      "event": 94,
+      "n": 8,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 11,
+      "event": 95,
+      "n": 8,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 12,
+      "event": 96,
+      "n": 8,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 13,
+      "event": 97,
+      "n": 8,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 14,
+      "event": 98,
+      "n": 16,
+      "category": "separated"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 15,
+      "event": 99,
+      "n": 16,
+      "category": "clustered"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 16,
+      "event": 100,
+      "n": 16,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 17,
+      "event": 101,
+      "n": 16,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 18,
+      "event": 102,
+      "n": 16,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 19,
+      "event": 103,
+      "n": 16,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 20,
+      "event": 104,
+      "n": 16,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 21,
+      "event": 105,
+      "n": 32,
+      "category": "separated"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 22,
+      "event": 106,
+      "n": 32,
+      "category": "clustered"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 23,
+      "event": 107,
+      "n": 32,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 24,
+      "event": 108,
+      "n": 32,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 25,
+      "event": 109,
+      "n": 32,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 26,
+      "event": 110,
+      "n": 32,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 27,
+      "event": 111,
+      "n": 32,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 28,
+      "event": 112,
+      "n": 64,
+      "category": "separated"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 29,
+      "event": 113,
+      "n": 64,
+      "category": "clustered"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 30,
+      "event": 114,
+      "n": 64,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 31,
+      "event": 115,
+      "n": 64,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 32,
+      "event": 116,
+      "n": 64,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 33,
+      "event": 117,
+      "n": 64,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 34,
+      "event": 118,
+      "n": 64,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 35,
+      "event": 119,
+      "n": 128,
+      "category": "separated"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 36,
+      "event": 120,
+      "n": 128,
+      "category": "clustered"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 37,
+      "event": 121,
+      "n": 128,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 38,
+      "event": 122,
+      "n": 128,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 39,
+      "event": 123,
+      "n": 128,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 40,
+      "event": 124,
+      "n": 128,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67023,
+      "group_ordinal": 41,
+      "event": 125,
+      "n": 128,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 0,
+      "event": 126,
+      "n": 4,
+      "category": "separated"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 1,
+      "event": 127,
+      "n": 4,
+      "category": "clustered"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 2,
+      "event": 128,
+      "n": 4,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 3,
+      "event": 129,
+      "n": 4,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 4,
+      "event": 130,
+      "n": 4,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 5,
+      "event": 131,
+      "n": 4,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 6,
+      "event": 132,
+      "n": 4,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 7,
+      "event": 133,
+      "n": 8,
+      "category": "separated"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 8,
+      "event": 134,
+      "n": 8,
+      "category": "clustered"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 9,
+      "event": 135,
+      "n": 8,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 10,
+      "event": 136,
+      "n": 8,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 11,
+      "event": 137,
+      "n": 8,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 12,
+      "event": 138,
+      "n": 8,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 13,
+      "event": 139,
+      "n": 8,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 14,
+      "event": 140,
+      "n": 16,
+      "category": "separated"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 15,
+      "event": 141,
+      "n": 16,
+      "category": "clustered"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 16,
+      "event": 142,
+      "n": 16,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 17,
+      "event": 143,
+      "n": 16,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 18,
+      "event": 144,
+      "n": 16,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 19,
+      "event": 145,
+      "n": 16,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 20,
+      "event": 146,
+      "n": 16,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 21,
+      "event": 147,
+      "n": 32,
+      "category": "separated"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 22,
+      "event": 148,
+      "n": 32,
+      "category": "clustered"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 23,
+      "event": 149,
+      "n": 32,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 24,
+      "event": 150,
+      "n": 32,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 25,
+      "event": 151,
+      "n": 32,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 26,
+      "event": 152,
+      "n": 32,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 27,
+      "event": 153,
+      "n": 32,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 28,
+      "event": 154,
+      "n": 64,
+      "category": "separated"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 29,
+      "event": 155,
+      "n": 64,
+      "category": "clustered"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 30,
+      "event": 156,
+      "n": 64,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 31,
+      "event": 157,
+      "n": 64,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 32,
+      "event": 158,
+      "n": 64,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 33,
+      "event": 159,
+      "n": 64,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 34,
+      "event": 160,
+      "n": 64,
+      "category": "out_of_domain"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 35,
+      "event": 161,
+      "n": 128,
+      "category": "separated"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 36,
+      "event": 162,
+      "n": 128,
+      "category": "clustered"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 37,
+      "event": 163,
+      "n": 128,
+      "category": "almost_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 38,
+      "event": 164,
+      "n": 128,
+      "category": "exact_collinear"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 39,
+      "event": 165,
+      "n": 128,
+      "category": "wide_energy"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 40,
+      "event": 166,
+      "n": 128,
+      "category": "unequal_sensitivity"
+    },
+    {
+      "seed": 67024,
+      "group_ordinal": 41,
+      "event": 167,
+      "n": 128,
+      "category": "out_of_domain"
+    }
+  ],
+  "canonical_format": "PhysCompress PCRW binary64 complete raw file",
+  "raw_bytes": 170041,
+  "raw_zstd_bytes": 163661,
+  "sha256": "8e2f506844ea6d0fe2c6452ca1ae4b926e0b462aace28d77864722312a6e0e51",
+  "wrapped_sha256": "e175df5324d2556212eb7bcf58e78e92534a40f393984391ddab014435cba200"
+}
