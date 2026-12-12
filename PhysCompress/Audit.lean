@@ -41,6 +41,16 @@ import all PhysCompress.SharedDirections
 import all PhysCompress.CorrelatedConvexity
 import all PhysCompress.CorrelatedWitnesses
 public import PhysCompress.CorrelatedWitnesses
+import all PhysCompress.MassSquaredGeometry
+import all PhysCompress.MassiveTreeGeometry
+import all PhysCompress.MassiveTreeExtrema
+import all PhysCompress.MassiveTreeCertificate
+import all PhysCompress.MassiveTreeLoss
+import all PhysCompress.MassiveTreeConvexity
+import all PhysCompress.MassiveSharedDirections
+import all PhysCompress.MassiveRationalSemantics
+import all PhysCompress.MassiveTreeWitnesses
+public import PhysCompress.MassiveTreeWitnesses
 meta import Lean
 
 open Lean Elab Command in
@@ -68,7 +78,16 @@ run_cmd do
     logInfo m!"PHYS-THEOREM {owner} {name} [{String.intercalate ", " (dependencies.toList.map Name.toString)}]"
     if owner == `PhysCompress.TreeGeometry || owner == `PhysCompress.PathExtrema ||
       owner == `PhysCompress.CorrelatedCertificate || owner == `PhysCompress.SharedDirections ||
-      owner == `PhysCompress.CorrelatedConvexity || owner == `PhysCompress.CorrelatedWitnesses then
+      owner == `PhysCompress.CorrelatedConvexity || owner == `PhysCompress.CorrelatedWitnesses ||
+      owner == `PhysCompress.MassSquaredGeometry ||
+      owner == `PhysCompress.MassiveTreeGeometry ||
+      owner == `PhysCompress.MassiveTreeExtrema ||
+      owner == `PhysCompress.MassiveTreeCertificate ||
+      owner == `PhysCompress.MassiveTreeLoss ||
+      owner == `PhysCompress.MassiveTreeConvexity ||
+      owner == `PhysCompress.MassiveSharedDirections ||
+      owner == `PhysCompress.MassiveRationalSemantics ||
+      owner == `PhysCompress.MassiveTreeWitnesses then
       if let some info := env.find? name then
         let refs := info.getUsedConstantsAsSet.toArray.filter fun n => (env.find? n).any (·.isTheorem)
         logInfo m!"PHYS-DIRECT {name} {String.intercalate ", " ((refs.qsort Name.quickLt).toList.map Name.toString)}"

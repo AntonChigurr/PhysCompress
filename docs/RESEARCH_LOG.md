@@ -11,5 +11,7 @@
 | E1.0-A | Dedicated discrete and serialization audit commit | Reproduced E1.0, implemented bounded and joint rounding, and compared shared v2 formats. Joint rounding reduced payload bits. The 10% complete-file target remained unmet. [Audit results](E1_A_RESULTS.md) |
 | E2.0 | Dedicated correlated geometry commit | Derived exact path extrema and convex constraints, implemented v3 residual and scalar coding, and exact-verified the five-tolerance development comparison. The best scalar file reached 5,722 bytes at 1%. Tree coding recovered all prior fallback cases. [Results](E2_RESULTS.md) |
 | E2.1 | Dedicated hybrid and correlated proof commit | Kernel-checked the global correlated box certificate and coordinate caps, compared verified event-local policies, and froze the independent validation protocol. [Audit](E2_1_SEMANTIC_AUDIT.md) |
+| E2.2 | `088a5386f35fcebb0f87c2a5432738a74f7baf27` | Completed both frozen synthetic corpora. All six byte endpoints passed. [Results](E2_2_RESULTS.md) |
+| E2.3.1 | Massive and mixed formal theory | Preserved 331 named Lean theorems and added 60. Verified attainable extrema, subset guarantees, convex sufficient constraints, rational semantics and non-vacuity witnesses. [Audit](E2_3_1_SEMANTIC_AUDIT.md) |
 
-Each completed research phase receives a dedicated commit and is pushed to the independent PhysCompress repository. E2.1 closes at the development comparison and validation preregistration. The independent evaluation datasets remain unopened.
+E2.3.1 stops at theory and format design. The massive production codec and external-data evaluation remain future work.

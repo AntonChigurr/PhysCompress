@@ -12,6 +12,10 @@ The non-vacuity suite includes accepted and rejected reconstructions, exact acco
 
 ## Scope and research roadmap
 
+E2.3.1 extends the formal tree model to massive and mixed events. The 391 named Lean results include attainable massive cross extrema, a stronger subset bound, fixed-tree convex sufficient constraints and rational semantics. The proposed massive format remains a design. [Theory](docs/E2_3_1_THEORY.md) · [Semantic audit](docs/E2_3_1_SEMANTIC_AUDIT.md) · [Codec specification](docs/MASSIVE_CODEC_SPECIFICATION.md) · [External semantics](docs/EXTERNAL_DATA_SEMANTICS.md)
+
+E2.2 passed all six prespecified independent synthetic comparisons for the massless codec. [Results](docs/E2_2_RESULTS.md) · [Limitations](docs/E2_2_LIMITATIONS.md)
+
 E2.1 verifies correlated tree-path geometry in Lean and adds verified per-event selection between scalar and tree records. The exact-real proofs cover the independent error box. The codec's independent Fraction verifier checks the final binary64 records. [Semantic audit](docs/E2_1_SEMANTIC_AUDIT.md) · [Development results](docs/E2_1_RESULTS.md) · [Frozen validation protocol](docs/E2_VALIDATION_PROTOCOL.md)
 
 E2.0 evaluates exact dyadic angular residual trees, shared directions, local scales, and partial lossless escapes in a packed v3 Python format. On the original development corpus at 1%, the best file was 5,722 bytes with scalar scales and escapes. The best tree file was 6,136 bytes and recovered every original whole-event fallback. [Development results](docs/E2_RESULTS.md) · [Correlated theory](docs/E2_CORRELATED_THEORY.md) · [Reproduction](docs/E2_REPRODUCIBILITY.md)

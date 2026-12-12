@@ -1,5 +1,23 @@
 # PhysCompress theorem registry
 
+## E2.3.1 massive and mixed correlated events
+
+The 331 baseline theorems and 60 additions give 391 named results. Names below are relative to `PhysCompress` for the chart, `PhysCompress.RationalModel` for rationals, `PhysCompress.MassiveExamples` for witnesses and `PhysCompress.MassiveTree` otherwise.
+
+[Theory](E2_3_1_THEORY.md) · [Elaborated statements](E2_3_1_THEOREM_STATEMENTS.txt) · [Semantic audit](E2_3_1_SEMANTIC_AUDIT.md) · [Dependencies](E2_3_1_PROOF_DEPENDENCIES.md) · [Build](E2_3_1_BUILD.log)
+
+| Module | Count | Theorems |
+|---|---:|---|
+| [MassSquaredGeometry](../PhysCompress/MassSquaredGeometry.lean) | 8 | `mu_agrees`, `mu_null`, `mu_shell`, `mu_energy`, `mu_future`, `mu_inverse`, `mu_boundary`, `mu_cross` |
+| [MassiveTreeGeometry](../PhysCompress/MassiveTreeGeometry.lean) | 8 | `mass_eq`, `source_shell`, `cross_nonneg`, `pair_total`, `restored_shell`, `pair_simulation`, `forward_simulation`, `backward_simulation` |
+| [MassiveTreeExtrema](../PhysCompress/MassiveTreeExtrema.lean) | 6 | `reference`, `upper_formula`, `lower_formula`, `extrema`, `robust_iff`, `zero_iff` |
+| [MassiveTreeCertificate](../PhysCompress/MassiveTreeCertificate.lean) | 3 | `unordered_expansion`, `subset_bound`, `massless_recovery` |
+| [MassiveTreeLoss](../PhysCompress/MassiveTreeLoss.lean) | 5 | `signs`, `loss_sufficient`, `universal_lower`, `corners_exact`, `sufficient` |
+| [MassiveTreeConvexity](../PhysCompress/MassiveTreeConvexity.lean) | 9 | `tilted_square`, `energy_affine`, `angular_convex`, `corner_convex`, `path_convex`, `loss_convex`, `feasible_convex`, `feasible_sound`, `exact_coordinate` |
+| [MassiveSharedDirections](../PhysCompress/MassiveSharedDirections.lean) | 5 | `equal_angles`, `zero_cross`, `shared_positive`, `shared_group`, `shared_null` |
+| [MassiveRationalSemantics](../PhysCompress/MassiveRationalSemantics.lean) | 4 | `cartesian_exact`, `cross_exact`, `compare_exact`, `subset_exact` |
+| [MassiveTreeWitnesses](../PhysCompress/MassiveTreeWitnesses.lean) | 12 | `physical_mixed`, `nontrivial_shell`, `cancellation`, `shared_masses`, `one_percent`, `every_subset`, `attained`, `excessive`, `independent_rejected`, `noncorner`, `spread_coordinates`, `pair_not_subset` |
+
 ## E2.1 correlated geometry
 
 The 60 named declarations are verified in the pinned build. The main physical statement is `PhysCompress.TreeEvent.event_robust_iff`, the exact coordinate image is `PhysCompress.RootedTree.coordinate_image`, and the fixed-tree convexity result is `PhysCompress.TreeEvent.fixedTreeFeasible_convex`. [Complete statements and axioms](E2_1_THEOREM_STATEMENTS.txt) · [Semantic audit](E2_1_SEMANTIC_AUDIT.md) · [Direct dependencies](E2_1_PROOF_DEPENDENCIES.txt)

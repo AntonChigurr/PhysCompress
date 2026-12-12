@@ -6,6 +6,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "3e43d65b70d10e38e088366adf0989ef35f06061"
+E231_BASE = "088a5386f35fcebb0f87c2a5432738a74f7baf27"
 E21_BASE = "94163ec5cfdbfa56c701b159a7d09b82674c51f0"
 EXPECTED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 AUDIT = "PhysCompress/Audit.lean"
@@ -46,6 +47,7 @@ def main():
     parser.add_argument("build_log", type=Path)
     parser.add_argument("--export", action="store_true")
     parser.add_argument("--export-e21", action="store_true")
+    parser.add_argument("--export-e231", action="store_true")
     args = parser.parse_args()
     paths = git("ls-files", "--cached", "--others", "--exclude-standard", "--", "*.lean").splitlines()
     sources = {path: (ROOT / path).read_text(encoding="utf-8") for path in paths}
@@ -96,8 +98,39 @@ def main():
                     for kind, name in source_declarations(source)}
     new_claims = {name for name, kind in declarations.items() if kind in {"theorem", "lemma"}}
     require(new_claims <= audited, f"Missing theorem reports: {sorted(new_claims - audited)}")
+    previous = {path: git("show", f"{E231_BASE}:{path}") for path in
+                git("ls-tree", "-r", "--name-only", E231_BASE).splitlines() if path.endswith(".lean")}
+    prior = {name for source in previous.values() for kind, name in source_declarations(source)
+             if kind in {"theorem", "lemma"}}
+    require(len(prior) == 331 and prior <= audited, "Expected all 331 E2.2 baseline theorems")
+    for path, content in previous.items():
+        if path != AUDIT:
+            require(sources.get(path) == content, f"E2.2 proof file changed: {path}")
+    added = {name: kind for path, source in sources.items() if path not in previous
+             for kind, name in source_declarations(source)}
+    claims231 = {n for n, k in added.items() if k in {"theorem", "lemma"}}
+    direct = {line.split("PHYS-DIRECT ", 1)[1].split()[0]: line.split("PHYS-DIRECT ", 1)[1]
+              for line in output.splitlines() if line.startswith("info:") and "PHYS-DIRECT " in line}
+    require(claims231 <= audited & direct.keys(), "Missing E2.3.1 theorem or direct dependencies")
+    print(f"{len(prior)} baseline and {len(claims231)} new E2.3.1 named theorems.")
+    if args.export_e231:
+        script = ROOT / ".lake" / "E231Statements.lean"
+        prints = ["import PhysCompress", "set_option pp.all true", "set_option pp.proofs false"]
+        for name in sorted(added):
+            prints.append(f"#print {name}")
+            if name in claims231:
+                prints.append(f"#print axioms {name}")
+        script.write_text("\n".join(prints) + "\n", encoding="utf-8", newline="\n")
+        result = command("lake", "env", "lean", str(script))
+        (ROOT / "docs/E2_3_1_THEOREM_STATEMENTS.txt").write_text(result, encoding="utf-8", newline="\n")
+        lines = ["# E2.3.1 direct theorem dependencies", "",
+                 "Kernel declarations referenced directly by each proof, including generated helpers.",
+                 "The full transitive axiom check runs separately for every project theorem.", "", "```text"]
+        lines.extend(direct[n] for n in sorted(claims231))
+        (ROOT / "docs/E2_3_1_PROOF_DEPENDENCIES.md").write_text(
+            "\n".join(lines + ["```", ""]), encoding="utf-8", newline="\n")
     if args.export_e21:
-        current = {name: kind for path, source in sources.items() if path not in e21_base
+        current = {name: kind for path, source in sources.items() if path not in e21_base and path in previous
                    for kind, name in source_declarations(source)}
         script = ROOT / ".lake" / "E21Statements.lean"
         prints = ["import PhysCompress", "set_option pp.all true", "set_option pp.proofs false"]
@@ -108,7 +141,9 @@ def main():
         script.write_text("\n".join(prints) + "\n", encoding="utf-8", newline="\n")
         result = command("lake", "env", "lean", str(script))
         (ROOT / "docs/E2_1_THEOREM_STATEMENTS.txt").write_text(result, encoding="utf-8", newline="\n")
-        deps = [line for line in output.splitlines() if line.startswith("info:") and "PHYS-DIRECT " in line]
+        deps = [line for line in output.splitlines() if line.startswith("info:") and "PHYS-DIRECT " in line
+                and line.split("PHYS-DIRECT ", 1)[1].startswith("PhysCompress.")
+                and line.split("PHYS-DIRECT ", 1)[1].split()[0] in current]
         claims = {name for name, kind in current.items() if kind in {"theorem", "lemma"}}
         require(claims <= {line.split("PHYS-DIRECT ", 1)[1].split()[0] for line in deps},
                 "Missing direct proof dependency reports")
