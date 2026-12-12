@@ -1,0 +1,459 @@
+[
+  {
+    "id": "aee43e2257ba4256aa4a0d2b3c8fb050",
+    "req": {
+      "mode": "inspect",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ]
+    ],
+    "created": "2026-12-12T23:50:04+04:00",
+    "start": "2026-12-12T23:50:04+04:00",
+    "elapsed": 11.1,
+    "finish": "2026-12-12T23:50:15+04:00",
+    "output": "",
+    "status": ""
+  },
+  {
+    "id": "d450dd856e1f40428b4741287844662f",
+    "req": {
+      "mode": "compress",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding px_fast"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "Publishing verified output"
+      ]
+    ],
+    "created": "2026-12-12T23:50:15+04:00",
+    "start": "2026-12-12T23:50:15+04:00",
+    "elapsed": 2.07,
+    "finish": "2026-12-12T23:50:17+04:00",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+    "status": "External + canonical verified"
+  },
+  {
+    "id": "603a749db881431aaa2d7755fe6c98a8",
+    "req": {
+      "mode": "external",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ]
+    ],
+    "created": "2026-12-12T23:50:17+04:00",
+    "start": "2026-12-12T23:50:17+04:00",
+    "elapsed": 1.7,
+    "finish": "2026-12-12T23:50:19+04:00",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+    "status": "External + canonical verified"
+  },
+  {
+    "id": "77869f123926449ca996173f6111b99b",
+    "req": {
+      "mode": "benchmark",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 warm-up"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding shuffle"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding shuffle"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 run 2"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding shuffle"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 warm-up"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding px_fast"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding px_fast"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 2"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding px_fast"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ]
+    ],
+    "created": "2026-12-12T23:50:19+04:00",
+    "start": "2026-12-12T23:50:19+04:00",
+    "elapsed": 8.72,
+    "finish": "2026-12-12T23:50:28+04:00",
+    "output": "",
+    "status": "Losslessly preserved"
+  },
+  {
+    "id": "e5712ad1e69646ac960816720aa37ef9",
+    "req": {
+      "mode": "decode",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ]
+    ],
+    "created": "2026-12-12T23:50:28+04:00",
+    "start": "2026-12-12T23:50:28+04:00",
+    "elapsed": 1.37,
+    "finish": "2026-12-12T23:50:29+04:00",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+    "status": "Not performed"
+  },
+  {
+    "id": "eff2233d451e48c39676cb74696a597d",
+    "req": {
+      "mode": "analysis",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile2\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ]
+    ],
+    "created": "2026-12-12T23:50:29+04:00",
+    "start": "2026-12-12T23:50:29+04:00",
+    "elapsed": 1.66,
+    "finish": "2026-12-12T23:50:31+04:00",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg2\\px5.pcs",
+    "status": "External + canonical verified"
+  }
+]

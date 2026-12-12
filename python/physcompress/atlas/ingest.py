@@ -41,11 +41,11 @@ def align(arrays):
     return lengths[0]
 
 
-def branches(tree,spec,limit):
+def branches(tree,spec,limit,start=0):
     for key,t in spec.items():
         check(tree[key].typename==t,(key,t,tree[key].typename))
-    data=tree.arrays(list(spec),entry_stop=limit,library="ak",how=dict)
-    check(all(len(v)==min(limit,tree.num_entries) for v in data.values()),"entry mismatch")
+    data=tree.arrays(list(spec),entry_start=start,entry_stop=start+limit,library="ak",how=dict)
+    check(all(len(v)==min(limit,tree.num_entries-start) for v in data.values()),"entry mismatch")
     return data
 
 
@@ -53,16 +53,16 @@ def matrix(arrays,i):
     return np.column_stack([ak.to_numpy(a[i]) for a in arrays]).astype("<f4",copy=False)
 
 
-def research(path,count=1000):
+def research(path,count=1000,start=0):
     with uproot.open(path,num_workers=1) as f:
         tree=f["CollectionTree"]
-        check(tree.num_entries>=count,"short file")
+        check(start>=0 and tree.num_entries>=start+count,"short file")
         cols=[[f"Analysis{name}AuxDyn.{key}" for key in FIELDS[:w]] for name,w in zip(NAMES,WIDTH)]
         met=[MET+k for k in ("mpx","mpy","sumet","source","name")]
         spec={k:"std::vector<float>" for k in sum(cols,[])+met[:3]}
         spec.update({met[3]:"std::vector<uint64_t>",met[4]:"std::vector<std::string>",
                      INFO+"runNumber":"uint32_t",INFO+"eventNumber":"uint64_t",INFO+"lumiBlock":"uint32_t"})
-        data=branches(tree,spec,count)
+        data=branches(tree,spec,count,start)
         for keys in cols:
             align([data[k] for k in keys])
         lengths=align([data[k] for k in met])
@@ -75,7 +75,7 @@ def research(path,count=1000):
                 key=name.encode()
                 side.extend(term.tobytes()+struct.pack("<QH",source,len(key))+key)
             groups=tuple(matrix([data[k] for k in keys],i) for keys in cols)
-            result.append(Event(i,*(int(data[INFO+k][i]) for k in ("runNumber","lumiBlock","eventNumber")),
+            result.append(Event(start+i,*(int(data[INFO+k][i]) for k in ("runNumber","lumiBlock","eventNumber")),
                                 groups,bytes(side)))
         return result
 

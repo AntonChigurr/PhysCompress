@@ -20,7 +20,10 @@ jobs:
         with:
           python-version: "3.14.10"
       - run: python -m pip install -r requirements-atlas.txt
-      - run: python -m pytest python/tests -q
+      - run: python -m pip install PySide6-Essentials==6.12.1
+      - run: python -m pytest python/tests studio -q
+        env:
+          QT_QPA_PLATFORM: offscreen
       - run: python benchmarks/e1/run.py --smoke --out results/e1/work/ci
       - run: python benchmarks/e1/audit_run.py --smoke --out results/e1a/work/ci
       - run: python benchmarks/e1/e2_run.py --smoke --out results/e2/work/ci

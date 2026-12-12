@@ -1,0 +1,13 @@
+# Studio Alpha architecture
+
+The Qt main process owns Window, page state, Grid, Plot and Queue. The numerical engine runs in isolated QProcess workers. Each request is snapshotted to a private temporary directory with a progress journal, cancellation token and result or exception. History contains paths and job metadata in the local profile. On startup unfinished states become Interrupted. The limit controls simultaneous jobs. Each job uses one process and one BLAS thread. Closing with active work requests cancellation.
+
+Scope validates the range, collection mask, tolerance, coordinate caps and block size. PythonBackend implements the run(request, progress) boundary. Numerical dependencies are loaded by workers. The atlas.ingest reader now accepts an optional entry offset. The pilot and app share the extracted observable functions. Existing production encoders, conversion and independent verifiers are reused. No changes to PHYC v4 or PX5 policies.
+
+## PCS1
+
+ASCII PCS1 then one newline-terminated JSON object with version, method, source SHA-256 and scope. Each block has a little-endian uint32 length and one complete existing AT1, v4 or PX5 stream. Blocks are independent. Reported inner bytes sum the unwrapped frames. Wrapped bytes include the Studio envelope and lengths. Headers and checksums are the remaining inner bytes after classified sections. Original means selected native kinematics or 32 bytes per canonical point. Metadata includes all four collection counts even for projections. The source digest binds the full input. Frame CRCs are integrity checks. The envelope is not signed. Compare requested bounds and source paths before relying on results.
+
+For ATLAS, batches preserve order and split only between events. The source-relative test runs on the candidate and again after reading the actual output. Ambiguous events revert to native rows. Legacy streams use manually supplied verification scope. Verification compares exact decoded coordinates, masks, mass bits, source identifiers, selected counts and auxiliary bytes. Analysis includes fallback rows where observables exist.
+
+The automatic method computes three independent complete PCS1 files. Every candidate is re-read and verified. The minimum by actual file length is copied verbatim, with native shuffle first in ties. Thus successful selection cannot exceed the native candidate for the same scope. A failed candidate aborts the job. Atomic no-overwrite publication uses a sibling temporary file and a hard link. Temporary directories unwind on cooperative cancellation. Timing of candidate preparation includes input windows, conversion, encoding and any encoder-side source audit. Benchmarks report medians after one warm-up and process high-water memory.

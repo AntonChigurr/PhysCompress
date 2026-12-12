@@ -19,3 +19,5 @@
 | E2.3.5 | Frozen at 24be4490eb99a20ac1141f656f07b9f70bb38671 | All three 1% size targets failed. All three runtime and both strict ordinary non-regression endpoints passed. [Independent results](E2_3_5_RESULTS.md) |
 
 [E2.4.1](E2_4_1_RESULTS.md) retained 1,000 ATLAS events and 6,709 selected objects. At 1% PX5 fast used 3.48% fewer bytes than v4 scalar and 4.51% more than native shuffle. 392 events required source fallback.
+
+[E3.0 Studio Alpha](E3_0_TEST_REPORT.md) adds Windows desktop workflows. The 64-entry application demonstration retained 472 selected objects. PX5 fast used 9,452 bytes versus 8,969 for shuffle. [Versioned source investigation](ATLAS_FALLBACK_RESEARCH.md) leaves the accepted fallback policy unchanged.

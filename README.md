@@ -6,6 +6,18 @@ PhysCompress studies mathematical certificates for preserving observables under 
 
 Given two events indexed by the same finite set, the goal is to bound the change in the Minkowski square of the total four-momentum for every subset. The conditions use the original and reconstructed Gram entries, exact preservation of individual mass shells, and, when needed, a finite absolute-error budget shared across all subsets.
 
+## PhysCompress Studio 0.1.0-alpha
+
+Windows x64 desktop for bounded PHYSLITE and canonical datasets. From a checkout with CPython 3.14.10 in PowerShell
+
+```powershell
+py -3.14 -m venv .venv
+.venv/Scripts/python -m pip install -r requirements-studio.txt
+.\scripts\run_studio.ps1
+```
+
+[User guide](docs/E3_0_USER_GUIDE.md) | [Windows build](docs/E3_0_BUILD_GUIDE.md) | [Screenshots](results/e3_0/screenshots/) | [Test report](docs/E3_0_TEST_REPORT.md) | [Architecture](docs/E3_0_STUDIO_ARCHITECTURE.md) | [Limits](docs/E3_0_LIMITATIONS.md)
+
 ## Verified foundations
 
 The Lean 4 formalization covers Minkowski geometry, the massless and massive light-cone chart, the null boundary ray, mass-shell preservation, and the pairwise identities. It derives the subset Gram expansion from the square of the summed four-momentum. It proves the massless equivalence between distinct-pair relative constraints and all-subset guarantees, the massive cross-term sufficient condition, and the mixed absolute-relative certificate.

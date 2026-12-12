@@ -1,0 +1,3 @@
+# E3.1 | Backend boundary proposal
+
+Retain the Studio request, progress, cancellation and result contract. First build golden vectors for every decoder, malformed envelopes, native identity checks, escape masks, coordinate caps and exceptional cases. A versioned process protocol could substitute a native executable for the Python worker. Keep the existing independent Fraction and Arb verification as the reference. Require exact coverage parity, complete accounting and matched file comparisons before enabling any new writer. Measure latency and peak working set separately from scientific compression performance. No C++ implementation or new algorithm is included.
