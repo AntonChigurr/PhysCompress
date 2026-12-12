@@ -1,0 +1,130 @@
+PhysCompress.witness_three_collinear PhysCompress.TreeEvent.shared_pair_zero
+PhysCompress.RootedTree.pathError.eq_1
+PhysCompress.witness_cap_violation PhysCompress.witnessTree._proof_3, Finset.mem_singleton._simp_1, PhysCompress.RootedTree.coordinate_error, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+PhysCompress.TreeEvent.criterion_formula
+_private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_1
+PhysCompress.TreeEvent.pair_extrema PhysCompress.TreeEvent.backward_simulation, PhysCompress.TreeEvent.forward_simulation, PhysCompress.null_attainment, PhysCompress.RootedTree.pathRadius_nonneg, PhysCompress.null_bounds
+PhysCompress.TreeEvent.logRadii.eq_1
+PhysCompress.RootedTree.pathSign_shared
+PhysCompress.TreeEvent.coordinateLog_radius
+_private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_3
+PhysCompress.TreeEvent.coordinateLog_convex PhysCompress.TreeEvent.selectedRadius_convex, _private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.coordinateLog_convex._simp_1_1
+PhysCompress.RootedTree.pair_error PhysCompress.RootedTree.coordinate_error, _private.PhysCompress.TreeGeometry.0.PhysCompress.RootedTree.pair_error._simp_1_1
+PhysCompress.TreeEvent.pathWeight.congr_simp
+PhysCompress.TreeEvent.caps_redundant PhysCompress.RootedTree.coordinate_cap
+PhysCompress.witness_admissible Std.le_refl._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2, PhysCompress.witness_branch_attained
+PhysCompress.RootedTree.edges_step List.mem_toFinset._simp_1, PhysCompress.RootedTree.path_nodup, PhysCompress.RootedTree.path_step
+PhysCompress.RootedTree.edges.eq_1
+PhysCompress.RootedTree.angular_attained PhysCompress.square_interval_min, PhysCompress.RootedTree.pathRadius_nonneg, PhysCompress.square_interval_max, PhysCompress.RootedTree.axes_image
+PhysCompress.TreeEvent.shared_energy_independent PhysCompress.RootedTree.restore.congr_simp
+PhysCompress.RootedTree.rank_lt_of_path_mem PhysCompress.RootedTree.path_root, List.not_mem_nil._simp_1, PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.path_step
+PhysCompress.TreeRadii.mk.inj
+_private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_5
+PhysCompress.two_square_log_convex PhysCompress.PreservesBlend.add, PhysCompress.finite_log_sum_exp_convex
+PhysCompress.TreeEvent.pathWeight.eq_2
+PhysCompress.TreeEvent.pair_robust_iff PhysCompress.TreeEvent.backward_simulation, PhysCompress.TreeEvent.pair_reference, PhysCompress.TreeEvent.forward_simulation, PhysCompress.null_robust_iff, PhysCompress.RootedTree.pathRadius_nonneg, PhysCompress.TreeEvent.criterion.eq_1
+PhysCompress.signed_box_image
+PhysCompress.RootedTree.fixed_parent_iff PhysCompress.RootedTree.parent_root, lt_self_iff_false._simp_1, PhysCompress.RootedTree.decreases
+PhysCompress.TreeEvent.correctedX.congr_simp
+PhysCompress.TreeEvent.shared_vertex
+PhysCompress.RootedTree.coordinate_image PhysCompress.signed_box_image, Std.le_refl._simp_1, zero_le_one._simp_1, PhysCompress.RootedTree.coordinate_error, _private.PhysCompress.PathExtrema.0.PhysCompress.RootedTree.coordinate_image._simp_1_1, PhysCompress.RootedTree.coordinate_bound
+PhysCompress.witnessRadii.eq_1 PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+PhysCompress.RootedTree.pathSign_abs_le Std.le_refl._simp_1, zero_le_one._simp_1
+PhysCompress.TreeEvent.pathRate.eq_2
+PhysCompress.TreeEvent.original.eq_1
+PhysCompress.RootedTree.path_root
+PhysCompress.TreeEvent.selectedRadius_convex PhysCompress.PreservesBlend.exp_convex
+PhysCompress.TreeEvent.backward_simulation PhysCompress.TreeEvent.pair_simulation, PhysCompress.RootedTree.axes_image
+PhysCompress.witness_rejected PhysCompress.witnessTree._proof_5, PhysCompress.witnessTree._proof_3, PhysCompress.witnessTree._proof_2, Finset.mem_singleton._simp_1, zero_ne_one._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessTree._proof_4, PhysCompress.witnessTree._proof_1, PhysCompress.witnessRadii._proof_2, Finset.mem_insert._simp_1
+PhysCompress.TreeEvent.correctedY.eq_1
+PhysCompress.RootedTree.coordinateRadius.eq_1
+PhysCompress.witnessTree._proof_5 PhysCompress.witnessTree._proof_3
+PhysCompress.RootedTree.parent_root
+PhysCompress.RootedTree.mk.sizeOf_spec
+PhysCompress.RootedTree.pathSign_sq
+PhysCompress.TreeEvent.fixedTreeFeasible_convex PhysCompress.TreeEvent.coordinateLog_convex, PhysCompress.TreeEvent.selectedRadius_convex, PhysCompress.TreeEvent.logPair_convex, _private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.fixedTreeFeasible_convex._simp_1_1
+PhysCompress.TreeEvent.endpoint.eq_1
+PhysCompress.TreeEvent.pair_reference PhysCompress.reconstruct_null_unchanged, PhysCompress.nullPairSq._proof_1
+PhysCompress.TreeEvent.selectedRadius.eq_1
+PhysCompress.TreeEvent.correctedY.congr_simp
+PhysCompress.TreeEvent.mk.inj
+PhysCompress.RootedTree.acyclic PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.parent_iterate_rank
+PhysCompress.witness_shared_edge_cancels PhysCompress.RootedTree.pathSign_shared, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+PhysCompress.TreeEvent.logPair_criterion PhysCompress.RootedTree.pathRadius_nonneg, PhysCompress.TreeEvent.selectedRadius_nonneg, PhysCompress.reference_angular_formula
+PhysCompress.RootedTree.coordinate_attained PhysCompress.RootedTree.coordinate_error
+PhysCompress.witness_independent_box_insufficient PhysCompress.witnessTree._proof_5, PhysCompress.witnessTree._proof_3, PhysCompress.witnessTree._proof_2, Finset.mem_singleton._simp_1, PhysCompress.witness_one_percent, zero_ne_one._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessTree._proof_4, PhysCompress.witnessTree._proof_1, PhysCompress.witnessRadii._proof_2, Finset.mem_insert._simp_1
+PhysCompress.witnessErrors.eq_1 PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+PhysCompress.TreeRadii.mk.injEq PhysCompress.TreeRadii.mk.inj
+PhysCompress.witness_actual_pair PhysCompress.witness_admissible, PhysCompress.TreeEvent.pair_robust_iff, zero_lt_one._simp_1, PhysCompress.witness_one_percent, PhysCompress.witness_nonnegative, Nat.ofNat_pos._simp_1
+_private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_4
+PhysCompress.RootedTree.coordinateRadius.congr_simp
+PhysCompress.RootedTree.pathSign_support Finset.mem_union._simp_1, Finset.mem_sdiff._simp_1
+PhysCompress.TreeErrors.mk.sizeOf_spec
+PhysCompress.TreeEvent.logPair_convex PhysCompress.TreeEvent.selectedRadius_convex, PhysCompress.TreeEvent.path_square_convex
+PhysCompress.TreeEvent.reconstructed.eq_1
+PhysCompress.TreeEvent.proxy.eq_1
+PhysCompress.TreeEvent.shared_criterion Std.le_refl._simp_1, OfNat.ofNat_ne_zero._simp_1
+PhysCompress.RootedTree.pathSign.eq_1
+PhysCompress.TreeEvent.forward_simulation Std.le_refl._simp_1, PhysCompress.TreeEvent.pair_simulation, PhysCompress.RootedTree.path_image
+PhysCompress.TreeErrors.mk.injEq PhysCompress.TreeErrors.mk.inj
+PhysCompress.RootedTree.restore.eq_1
+PhysCompress.TreeEvent.pathWeight.eq_1
+PhysCompress.RootedTree.mk.inj
+PhysCompress.RootedTree.pathRadius.congr_simp
+PhysCompress.witnessTree._proof_3
+PhysCompress.TreeEvent.pair._proof_1
+PhysCompress.RootedTree.restore.congr_simp
+PhysCompress.witnessTree._proof_2
+PhysCompress.witness_one_percent PhysCompress.witnessTree._proof_5, PhysCompress.witnessTree._proof_3, PhysCompress.witnessTree._proof_2, Finset.mem_singleton._simp_1, zero_ne_one._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessTree._proof_4, PhysCompress.witnessTree._proof_1, PhysCompress.witnessRadii._proof_2, Finset.mem_insert._simp_1
+PhysCompress.TreeEvent.pair.eq_1 PhysCompress.TreeEvent.pair._proof_1
+PhysCompress.witness_nonnegative Std.le_refl._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+PhysCompress.RootedTree.path_nodup PhysCompress.RootedTree.rank_lt_of_path_mem, PhysCompress.RootedTree.path_root, List.nodup_nil._simp_1, PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.path_step
+PhysCompress.RootedTree.decreases
+PhysCompress.witnessTree.eq_1 PhysCompress.witnessTree._proof_5, PhysCompress.witnessTree._proof_3, PhysCompress.witnessTree._proof_2, PhysCompress.witnessTree._proof_4, PhysCompress.witnessTree._proof_1
+PhysCompress.TreeEvent.mk.sizeOf_spec
+PhysCompress.RootedTree.coordinate_cap PhysCompress.RootedTree.coordinate_bound
+PhysCompress.RootedTree.reaches_root PhysCompress.RootedTree.decreases
+PhysCompress.RootedTree.coordinate_error PhysCompress.RootedTree.restore_nominal
+PhysCompress.RootedTree.parent_iterate_rank PhysCompress.RootedTree.parent_root, Std.le_refl._simp_1, PhysCompress.RootedTree.decreases
+PhysCompress.TreeEvent.shared_pair_zero PhysCompress.massless_pair_identity, PhysCompress.TreeEvent.reconstructed.eq_1, PhysCompress.TreeEvent.pair._proof_1, PhysCompress.TreeEvent.pair.eq_1
+PhysCompress.RootedTree.path_step
+PhysCompress.witnessRadii._proof_1
+PhysCompress.witnessTree._proof_4 PhysCompress.witnessTree._proof_3
+_private.PhysCompress.PathExtrema.0.PhysCompress.RootedTree.coordinate_image._simp_1_1
+_private.PhysCompress.TreeGeometry.0.PhysCompress.RootedTree.pair_error._simp_1_1
+PhysCompress.witnessEvent.eq_1 PhysCompress.witnessTree._proof_3
+PhysCompress.TreeEvent.pair_simulation PhysCompress.RootedTree.pair_error, PhysCompress.massless_pair_identity, PhysCompress.TreeEvent.reconstructed.eq_1, PhysCompress.TreeEvent.pair._proof_1, PhysCompress.TreeEvent.pair.eq_1, PhysCompress.null_pair_formula
+PhysCompress.witnessTree._proof_1
+_private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_6
+PhysCompress.witnessRadii._proof_2
+PhysCompress.RootedTree.pathRadius_nonneg
+_private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_7
+PhysCompress.TreeEvent.upward_dominance PhysCompress.null_error_dominance, PhysCompress.RootedTree.pathRadius_nonneg
+PhysCompress.RootedTree.path_image PhysCompress.signed_box_image, PhysCompress.RootedTree.pathSign_abs_le, PhysCompress.RootedTree.pathSign_sq
+PhysCompress.TreeEvent.pair.congr_simp
+PhysCompress.RootedTree.mk.injEq PhysCompress.RootedTree.mk.inj
+_private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_2
+PhysCompress.witness_branch_attained Std.le_refl._simp_1, PhysCompress.witnessTree._proof_3, Finset.mem_singleton._simp_1, zero_ne_one._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2, Finset.mem_insert._simp_1
+_private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.fixedTreeFeasible_convex._simp_1_1
+PhysCompress.RootedTree.pathRadius.eq_1
+PhysCompress.TreeRadii.mk.sizeOf_spec
+PhysCompress.TreeEvent.correctedX.eq_1
+PhysCompress.RootedTree.restore_nominal PhysCompress.RootedTree.edges_step, PhysCompress.RootedTree.path_root, PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.residual.eq_1
+PhysCompress.TreeEvent.selectedRadius_nonneg Std.le_refl._simp_1
+PhysCompress.RootedTree.pathSign.congr_simp
+PhysCompress.TreeEvent.pathRate.eq_1
+PhysCompress.witness_root_cancels
+PhysCompress.TreeEvent.criterion.eq_1
+PhysCompress.TreeEvent.proxy.congr_simp
+_private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.coordinateLog_convex._simp_1_1
+PhysCompress.witness_excess_exists Mathlib.Tactic.Push.not_exists._simp_1, PhysCompress.TreeEvent.pair_robust_iff, PhysCompress.witness_rejected, Std.le_refl._simp_1, zero_lt_one._simp_1, zero_le_one._simp_1, not_lt._simp_1, PhysCompress.witness_nonnegative, Nat.ofNat_pos._simp_1
+PhysCompress.TreeErrors.mk.inj
+PhysCompress.TreeEvent.mk.injEq PhysCompress.TreeEvent.mk.inj
+PhysCompress.TreeEvent.event_robust_iff PhysCompress.TreeEvent.pair_robust_iff, PhysCompress.TreeEvent.pair._proof_1, PhysCompress.TreeEvent.pair.eq_1, PhysCompress.massless_shell, PhysCompress.massless_pair_constraints_iff
+PhysCompress.RootedTree.coordinate_bound PhysCompress.RootedTree.coordinate_error
+PhysCompress.RootedTree.axes_image PhysCompress.RootedTree.path_image
+PhysCompress.RootedTree.residual.eq_1
+PhysCompress.TreeEvent.distinct_directions_suffice PhysCompress.TreeEvent.shared_criterion, PhysCompress.TreeEvent.event_robust_iff
+PhysCompress.RootedTree.mk.congr_simp
+PhysCompress.TreeEvent.path_square_convex PhysCompress.blend_const, PhysCompress.two_square_log_convex, lt_self_iff_false._simp_1, OfNat.ofNat_ne_zero._simp_1, PhysCompress.reference_angular_formula
+PhysCompress.RootedTree.path_unique PhysCompress.RootedTree.path_root, PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.path_step

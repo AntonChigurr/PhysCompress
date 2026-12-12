@@ -1,0 +1,1965 @@
+structure PhysCompress.TreeEvent.{u_1, u_2} (V : Type u_1) (I : Type u_2) : Type (max u_1 u_2)
+number of parameters: 2
+fields:
+  PhysCompress.TreeEvent.tree.{u_1, u_2} : PhysCompress.RootedTree.{u_1} V
+  PhysCompress.TreeEvent.vertex.{u_1, u_2} : I → V
+  PhysCompress.TreeEvent.x.{u_1, u_2} : V → Real
+  PhysCompress.TreeEvent.y.{u_1, u_2} : V → Real
+  PhysCompress.TreeEvent.q.{u_1, u_2} : I → Real
+constructor:
+  PhysCompress.TreeEvent.mk.{u_1, u_2} {V : Type u_1} {I : Type u_2} (tree : PhysCompress.RootedTree.{u_1} V)
+    (vertex : I → V) (x y : V → Real) (q : I → Real) : PhysCompress.TreeEvent.{u_1, u_2} V I
+structure PhysCompress.TreeRadii.{u_1, u_2} (V : Type u_1) (I : Type u_2) : Type (max u_1 u_2)
+number of parameters: 2
+fields:
+  PhysCompress.TreeRadii.rootX.{u_1, u_2} : Real
+  PhysCompress.TreeRadii.rootY.{u_1, u_2} : Real
+  PhysCompress.TreeRadii.x.{u_1, u_2} : V → Real
+  PhysCompress.TreeRadii.y.{u_1, u_2} : V → Real
+  PhysCompress.TreeRadii.energy.{u_1, u_2} : I → Real
+constructor:
+  PhysCompress.TreeRadii.mk.{u_1, u_2} {V : Type u_1} {I : Type u_2} (rootX rootY : Real) (x y : V → Real)
+    (energy : I → Real) : PhysCompress.TreeRadii.{u_1, u_2} V I
+structure PhysCompress.TreeErrors.{u_1, u_2} (V : Type u_1) (I : Type u_2) : Type (max u_1 u_2)
+number of parameters: 2
+fields:
+  PhysCompress.TreeErrors.rootX.{u_1, u_2} : Real
+  PhysCompress.TreeErrors.rootY.{u_1, u_2} : Real
+  PhysCompress.TreeErrors.x.{u_1, u_2} : V → Real
+  PhysCompress.TreeErrors.y.{u_1, u_2} : V → Real
+  PhysCompress.TreeErrors.energy.{u_1, u_2} : I → Real
+constructor:
+  PhysCompress.TreeErrors.mk.{u_1, u_2} {V : Type u_1} {I : Type u_2} (rootX rootY : Real) (x y : V → Real)
+    (energy : I → Real) : PhysCompress.TreeErrors.{u_1, u_2} V I
+def PhysCompress.TreeRadii.Nonneg.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} → (r : PhysCompress.TreeRadii.{u_1, u_2} V I) → Prop :=
+fun {V : Type u_1} {I : Type u_2} (r : PhysCompress.TreeRadii.{u_1, u_2} V I) =>
+  And
+    (@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@PhysCompress.TreeRadii.rootX.{u_1, u_2} V I r))
+    (And
+      (@LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@PhysCompress.TreeRadii.rootY.{u_1, u_2} V I r))
+      (And
+        (∀ (v : V),
+          @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+            (@PhysCompress.TreeRadii.x.{u_1, u_2} V I r v))
+        (And
+          (∀ (v : V),
+            @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (@PhysCompress.TreeRadii.y.{u_1, u_2} V I r v))
+          (∀ (i : I),
+            @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (@PhysCompress.TreeRadii.energy.{u_1, u_2} V I r i)))))
+def PhysCompress.TreeRadii.Admits.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} → (r : PhysCompress.TreeRadii.{u_1, u_2} V I) → (e : PhysCompress.TreeErrors.{u_1, u_2} V I) → Prop :=
+fun {V : Type u_1} {I : Type u_2} (r : PhysCompress.TreeRadii.{u_1, u_2} V I)
+    (e : PhysCompress.TreeErrors.{u_1, u_2} V I) =>
+  And
+    (@LE.le.{0} Real Real.instLE
+      (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.TreeErrors.rootX.{u_1, u_2} V I e))
+      (@PhysCompress.TreeRadii.rootX.{u_1, u_2} V I r))
+    (And
+      (@LE.le.{0} Real Real.instLE
+        (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.TreeErrors.rootY.{u_1, u_2} V I e))
+        (@PhysCompress.TreeRadii.rootY.{u_1, u_2} V I r))
+      (And
+        (∀ (v : V),
+          @LE.le.{0} Real Real.instLE
+            (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.TreeErrors.x.{u_1, u_2} V I e v))
+            (@PhysCompress.TreeRadii.x.{u_1, u_2} V I r v))
+        (And
+          (∀ (v : V),
+            @LE.le.{0} Real Real.instLE
+              (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.TreeErrors.y.{u_1, u_2} V I e v))
+              (@PhysCompress.TreeRadii.y.{u_1, u_2} V I r v))
+          (∀ (i : I),
+            @LE.le.{0} Real Real.instLE
+              (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.TreeErrors.energy.{u_1, u_2} V I e i))
+              (@PhysCompress.TreeRadii.energy.{u_1, u_2} V I r i)))))
+def PhysCompress.TreeEvent.original.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} → (P : PhysCompress.TreeEvent.{u_1, u_2} V I) → (i : I) → PhysCompress.FourMomentum :=
+fun {V : Type u_1} {I : Type u_2} (P : PhysCompress.TreeEvent.{u_1, u_2} V I) (i : I) =>
+  PhysCompress.massless (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P i)
+    (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+    (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+def PhysCompress.TreeEvent.correctedX.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} →
+    [DecidableEq.{u_1 + 1} V] →
+      (P : PhysCompress.TreeEvent.{u_1, u_2} V I) → (e : PhysCompress.TreeErrors.{u_1, u_2} V I) → (v : V) → Real :=
+fun {V : Type u_1} {I : Type u_2} [inst : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+    (e : PhysCompress.TreeErrors.{u_1, u_2} V I) (v : V) =>
+  @PhysCompress.RootedTree.restore.{u_1} V (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P) inst
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P
+        (@PhysCompress.RootedTree.root.{u_1} V (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)))
+      (@PhysCompress.TreeErrors.rootX.{u_1, u_2} V I e))
+    (fun (k : V) =>
+      @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@PhysCompress.RootedTree.residual.{u_1} V (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)
+          (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P) k)
+        (@PhysCompress.TreeErrors.x.{u_1, u_2} V I e k))
+    v
+def PhysCompress.TreeEvent.correctedY.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} →
+    [DecidableEq.{u_1 + 1} V] →
+      (P : PhysCompress.TreeEvent.{u_1, u_2} V I) → (e : PhysCompress.TreeErrors.{u_1, u_2} V I) → (v : V) → Real :=
+fun {V : Type u_1} {I : Type u_2} [inst : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+    (e : PhysCompress.TreeErrors.{u_1, u_2} V I) (v : V) =>
+  @PhysCompress.RootedTree.restore.{u_1} V (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P) inst
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P
+        (@PhysCompress.RootedTree.root.{u_1} V (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)))
+      (@PhysCompress.TreeErrors.rootY.{u_1, u_2} V I e))
+    (fun (k : V) =>
+      @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@PhysCompress.RootedTree.residual.{u_1} V (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)
+          (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P) k)
+        (@PhysCompress.TreeErrors.y.{u_1, u_2} V I e k))
+    v
+def PhysCompress.TreeEvent.reconstructed.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} →
+    [DecidableEq.{u_1 + 1} V] →
+      (P : PhysCompress.TreeEvent.{u_1, u_2} V I) →
+        (e : PhysCompress.TreeErrors.{u_1, u_2} V I) → (i : I) → PhysCompress.FourMomentum :=
+fun {V : Type u_1} {I : Type u_2} [inst : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+    (e : PhysCompress.TreeErrors.{u_1, u_2} V I) (i : I) =>
+  PhysCompress.massless
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P i) (Real.exp (@PhysCompress.TreeErrors.energy.{u_1, u_2} V I e i)))
+    (@PhysCompress.TreeEvent.correctedX.{u_1, u_2} V I inst P e (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+    (@PhysCompress.TreeEvent.correctedY.{u_1, u_2} V I inst P e (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+def PhysCompress.TreeEvent.proxy.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} →
+    [Fintype.{u_1} V] →
+      [DecidableEq.{u_1 + 1} V] →
+        (P : PhysCompress.TreeEvent.{u_1, u_2} V I) →
+          (r : PhysCompress.TreeRadii.{u_1, u_2} V I) → (i j : I) → PhysCompress.ChartParticle :=
+fun {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V] [inst_1 : DecidableEq.{u_1 + 1} V]
+    (P : PhysCompress.TreeEvent.{u_1, u_2} V I) (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (i j : I) =>
+  PhysCompress.ChartParticle.mk (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P i)
+    (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+    (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+    (@PhysCompress.TreeRadii.energy.{u_1, u_2} V I r i)
+    (@PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)
+      (@PhysCompress.TreeRadii.x.{u_1, u_2} V I r) (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i)
+      (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j))
+    (@PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)
+      (@PhysCompress.TreeRadii.y.{u_1, u_2} V I r) (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i)
+      (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j))
+def PhysCompress.TreeEvent.endpoint.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} →
+    (P : PhysCompress.TreeEvent.{u_1, u_2} V I) →
+      (r : PhysCompress.TreeRadii.{u_1, u_2} V I) → (j : I) → PhysCompress.ChartParticle :=
+fun {V : Type u_1} {I : Type u_2} (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+    (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (j : I) =>
+  PhysCompress.ChartParticle.mk (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P j)
+    (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j))
+    (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j))
+    (@PhysCompress.TreeRadii.energy.{u_1, u_2} V I r j)
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def PhysCompress.TreeEvent.criterion.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} →
+    [Fintype.{u_1} V] →
+      [DecidableEq.{u_1 + 1} V] →
+        (P : PhysCompress.TreeEvent.{u_1, u_2} V I) →
+          (r : PhysCompress.TreeRadii.{u_1, u_2} V I) → (ε : Real) → (i j : I) → Prop :=
+fun {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V] [inst_1 : DecidableEq.{u_1 + 1} V]
+    (P : PhysCompress.TreeEvent.{u_1, u_2} V I) (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (ε : Real) (i j : I) =>
+  PhysCompress.NullCriterion (@PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j)
+    (@PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j) ε
+def PhysCompress.TreeEvent.pair.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} →
+    [DecidableEq.{u_1 + 1} V] →
+      (P : PhysCompress.TreeEvent.{u_1, u_2} V I) → (e : PhysCompress.TreeErrors.{u_1, u_2} V I) → (i j : I) → Real :=
+fun {V : Type u_1} {I : Type u_2} [inst : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+    (e : PhysCompress.TreeErrors.{u_1, u_2} V I) (i j : I) =>
+  @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+    (@OfNat.ofNat.{0} Real (nat_lit 2)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast PhysCompress.TreeEvent.pair._proof_1))
+    (PhysCompress.minkowski (@PhysCompress.TreeEvent.reconstructed.{u_1, u_2} V I inst P e i)
+      (@PhysCompress.TreeEvent.reconstructed.{u_1, u_2} V I inst P e j))
+theorem PhysCompress.TreeEvent.criterion_formula.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (ε : Real) (i j : I),
+  Iff (@PhysCompress.TreeEvent.criterion.{u_1, u_2} V I inst inst_1 P r ε i j)
+    (@LE.le.{0} Real Real.instLE
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (Real.exp
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (@PhysCompress.TreeRadii.energy.{u_1, u_2} V I r i) (@PhysCompress.TreeRadii.energy.{u_1, u_2} V I r j)))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@abs.{0} Real Real.lattice Real.instAddGroup
+                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                  (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+                  (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j))))
+              (@PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)
+                (@PhysCompress.TreeRadii.x.{u_1, u_2} V I r) (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i)
+                (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@abs.{0} Real Real.lattice Real.instAddGroup
+                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                  (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+                  (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j))))
+              (@PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)
+                (@PhysCompress.TreeRadii.y.{u_1, u_2} V I r) (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i)
+                (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) ε)
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+              (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+              (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))) :=
+⋯
+'PhysCompress.TreeEvent.criterion_formula' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.TreeEvent.WithCoordinateCaps.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} →
+    [DecidableEq.{u_1 + 1} V] →
+      (P : PhysCompress.TreeEvent.{u_1, u_2} V I) →
+        (r : PhysCompress.TreeRadii.{u_1, u_2} V I) →
+          (cx cy : V → Real) → (e : PhysCompress.TreeErrors.{u_1, u_2} V I) → Prop :=
+fun {V : Type u_1} {I : Type u_2} [inst : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+    (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (cx cy : V → Real) (e : PhysCompress.TreeErrors.{u_1, u_2} V I) =>
+  And (@PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e)
+    (∀ (v : V),
+      And
+        (@LE.le.{0} Real Real.instLE
+          (@abs.{0} Real Real.lattice Real.instAddGroup
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@PhysCompress.TreeEvent.correctedX.{u_1, u_2} V I inst P e v)
+              (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P v)))
+          (cx v))
+        (@LE.le.{0} Real Real.instLE
+          (@abs.{0} Real Real.lattice Real.instAddGroup
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@PhysCompress.TreeEvent.correctedY.{u_1, u_2} V I inst P e v)
+              (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P v)))
+          (cy v)))
+theorem PhysCompress.TreeEvent.caps_redundant.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2}
+  [inst : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (cx cy : V → Real) (e : PhysCompress.TreeErrors.{u_1, u_2} V I)
+  (hx :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE
+        (@PhysCompress.RootedTree.coordinateRadius.{u_1} V inst (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)
+          (@PhysCompress.TreeRadii.rootX.{u_1, u_2} V I r) (@PhysCompress.TreeRadii.x.{u_1, u_2} V I r) v)
+        (cx v))
+  (hy :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE
+        (@PhysCompress.RootedTree.coordinateRadius.{u_1} V inst (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P)
+          (@PhysCompress.TreeRadii.rootY.{u_1, u_2} V I r) (@PhysCompress.TreeRadii.y.{u_1, u_2} V I r) v)
+        (cy v)),
+  Iff (@PhysCompress.TreeEvent.WithCoordinateCaps.{u_1, u_2} V I inst P r cx cy e)
+    (@PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e) :=
+⋯
+'PhysCompress.TreeEvent.caps_redundant' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.pair_reference.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (i j : I),
+  @Eq.{1} Real
+    (PhysCompress.nullReference (@PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j)
+      (@PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+      (PhysCompress.minkowski (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P i)
+        (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P j))) :=
+⋯
+'PhysCompress.TreeEvent.pair_reference' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.pair_simulation.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (e : PhysCompress.TreeErrors.{u_1, u_2} V I) (i j : I)
+  (u v : PhysCompress.Perturbation)
+  (hu : @Eq.{1} Real (PhysCompress.Perturbation.energy u) (@PhysCompress.TreeErrors.energy.{u_1, u_2} V I e i))
+  (hv : @Eq.{1} Real (PhysCompress.Perturbation.energy v) (@PhysCompress.TreeErrors.energy.{u_1, u_2} V I e j))
+  (hx :
+    @Eq.{1} Real
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.Perturbation.x u)
+        (PhysCompress.Perturbation.x v))
+      (@PhysCompress.RootedTree.pathError.{u_1} V (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P) inst_1 inst
+        (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i) (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)
+        (@PhysCompress.TreeErrors.x.{u_1, u_2} V I e)))
+  (hy :
+    @Eq.{1} Real
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.Perturbation.y u)
+        (PhysCompress.Perturbation.y v))
+      (@PhysCompress.RootedTree.pathError.{u_1} V (@PhysCompress.TreeEvent.tree.{u_1, u_2} V I P) inst_1 inst
+        (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i) (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)
+        (@PhysCompress.TreeErrors.y.{u_1, u_2} V I e))),
+  @Eq.{1} Real (@PhysCompress.TreeEvent.pair.{u_1, u_2} V I inst_1 P e i j)
+    (PhysCompress.nullPairSq (@PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j)
+      (@PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j) u v) :=
+⋯
+'PhysCompress.TreeEvent.pair_simulation' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.forward_simulation.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (hr : @PhysCompress.TreeRadii.Nonneg.{u_1, u_2} V I r)
+  (e : PhysCompress.TreeErrors.{u_1, u_2} V I) (he : @PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e) (i j : I),
+  @Exists.{1} PhysCompress.Perturbation fun (u : PhysCompress.Perturbation) =>
+    @Exists.{1} PhysCompress.Perturbation fun (v : PhysCompress.Perturbation) =>
+      And (PhysCompress.ChartParticle.Admits (@PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j) u)
+        (And (PhysCompress.ChartParticle.Admits (@PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j) v)
+          (@Eq.{1} Real (@PhysCompress.TreeEvent.pair.{u_1, u_2} V I inst_1 P e i j)
+            (PhysCompress.nullPairSq (@PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j)
+              (@PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j) u v))) :=
+⋯
+'PhysCompress.TreeEvent.forward_simulation' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.backward_simulation.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I) [DecidableEq.{u_2 + 1} I]
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (hr : @PhysCompress.TreeRadii.Nonneg.{u_1, u_2} V I r) (i j : I)
+  (hij : @Ne.{u_2 + 1} I i j) (u v : PhysCompress.Perturbation)
+  (hu : PhysCompress.ChartParticle.Admits (@PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j) u)
+  (hv : PhysCompress.ChartParticle.Admits (@PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j) v),
+  @Exists.{max (u_1 + 1) (u_2 + 1)} (PhysCompress.TreeErrors.{u_1, u_2} V I)
+    fun (e : PhysCompress.TreeErrors.{u_1, u_2} V I) =>
+    And (@PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e)
+      (@Eq.{1} Real (@PhysCompress.TreeEvent.pair.{u_1, u_2} V I inst_1 P e i j)
+        (PhysCompress.nullPairSq (@PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j)
+          (@PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j) u v)) :=
+⋯
+'PhysCompress.TreeEvent.backward_simulation' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.pair_extrema.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I) [DecidableEq.{u_2 + 1} I]
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (hr : @PhysCompress.TreeRadii.Nonneg.{u_1, u_2} V I r) (i j : I)
+  (hi :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P i))
+  (hj :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P j))
+  (hij : @Ne.{u_2 + 1} I i j),
+  have p : PhysCompress.ChartParticle := @PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j;
+  have t : PhysCompress.ChartParticle := @PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j;
+  And
+    (∀ (e : PhysCompress.TreeErrors.{u_1, u_2} V I),
+      @PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e →
+        And
+          (@LE.le.{0} Real Real.instLE (PhysCompress.nullMinimum p t)
+            (@PhysCompress.TreeEvent.pair.{u_1, u_2} V I inst_1 P e i j))
+          (@LE.le.{0} Real Real.instLE (@PhysCompress.TreeEvent.pair.{u_1, u_2} V I inst_1 P e i j)
+            (PhysCompress.nullMaximum p t)))
+    (∀ (upper : Bool),
+      @Exists.{max (u_1 + 1) (u_2 + 1)} (PhysCompress.TreeErrors.{u_1, u_2} V I)
+        fun (e : PhysCompress.TreeErrors.{u_1, u_2} V I) =>
+        And (@PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e)
+          (@Eq.{1} Real (@PhysCompress.TreeEvent.pair.{u_1, u_2} V I inst_1 P e i j)
+            (@ite.{1} Real (@Eq.{1} Bool upper Bool.true) (instDecidableEqBool upper Bool.true)
+              (PhysCompress.nullMaximum p t) (PhysCompress.nullMinimum p t)))) :=
+⋯
+'PhysCompress.TreeEvent.pair_extrema' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.upward_dominance.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (hr : @PhysCompress.TreeRadii.Nonneg.{u_1, u_2} V I r) (i j : I)
+  (hi :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P i))
+  (hj :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P j)),
+  have p : PhysCompress.ChartParticle := @PhysCompress.TreeEvent.proxy.{u_1, u_2} V I inst inst_1 P r i j;
+  have t : PhysCompress.ChartParticle := @PhysCompress.TreeEvent.endpoint.{u_1, u_2} V I P r j;
+  @LE.le.{0} Real Real.instLE
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullReference p t)
+      (PhysCompress.nullMinimum p t))
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (PhysCompress.nullMaximum p t)
+      (PhysCompress.nullReference p t)) :=
+⋯
+'PhysCompress.TreeEvent.upward_dominance' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.pair_robust_iff.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I) [DecidableEq.{u_2 + 1} I]
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (hr : @PhysCompress.TreeRadii.Nonneg.{u_1, u_2} V I r) (ε : Real)
+  (i j : I)
+  (hi :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P i))
+  (hj :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P j))
+  (hij : @Ne.{u_2 + 1} I i j),
+  Iff
+    (∀ (e : PhysCompress.TreeErrors.{u_1, u_2} V I),
+      @PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e →
+        @LE.le.{0} Real Real.instLE
+          (@abs.{0} Real Real.lattice Real.instAddGroup
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@PhysCompress.TreeEvent.pair.{u_1, u_2} V I inst_1 P e i j)
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+                (PhysCompress.minkowski (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P i)
+                  (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P j)))))
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+              (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+              (PhysCompress.minkowski (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P i)
+                (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P j)))))
+    (@PhysCompress.TreeEvent.criterion.{u_1, u_2} V I inst inst_1 P r ε i j) :=
+⋯
+'PhysCompress.TreeEvent.pair_robust_iff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.event_robust_iff.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I) [DecidableEq.{u_2 + 1} I]
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (hr : @PhysCompress.TreeRadii.Nonneg.{u_1, u_2} V I r) (ε : Real)
+  (U : Finset.{u_2} I)
+  (hq :
+    ∀ (i : I),
+      @Membership.mem.{u_2, u_2} I (Finset.{u_2} I)
+          (@SetLike.instMembership.{u_2, u_2} (Finset.{u_2} I) I (@Finset.instSetLike.{u_2} I)) U i →
+        @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P i)),
+  Iff
+    (∀ (e : PhysCompress.TreeErrors.{u_1, u_2} V I),
+      @PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e →
+        ∀ (s : Finset.{u_2} I),
+          @LE.le.{u_2} (Finset.{u_2} I)
+              (@Preorder.toLE.{u_2} (Finset.{u_2} I)
+                (@PartialOrder.toPreorder.{u_2} (Finset.{u_2} I) (@Finset.instPartialOrder.{u_2} I)))
+              s U →
+            @LE.le.{0} Real Real.instLE
+              (@abs.{0} Real Real.lattice Real.instAddGroup
+                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                  (@PhysCompress.invariantMassSq.{u_2} I s
+                    (@PhysCompress.TreeEvent.reconstructed.{u_1, u_2} V I inst_1 P e))
+                  (@PhysCompress.invariantMassSq.{u_2} I s (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P))))
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε
+                (@PhysCompress.invariantMassSq.{u_2} I s (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P))))
+    (∀ (i : I),
+      @Membership.mem.{u_2, u_2} I (Finset.{u_2} I)
+          (@SetLike.instMembership.{u_2, u_2} (Finset.{u_2} I) I (@Finset.instSetLike.{u_2} I)) U i →
+        ∀ (j : I),
+          @Membership.mem.{u_2, u_2} I (Finset.{u_2} I)
+              (@SetLike.instMembership.{u_2, u_2} (Finset.{u_2} I) I (@Finset.instSetLike.{u_2} I)) U j →
+            @Ne.{u_2 + 1} I i j → @PhysCompress.TreeEvent.criterion.{u_1, u_2} V I inst inst_1 P r ε i j) :=
+⋯
+'PhysCompress.TreeEvent.event_robust_iff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.two_square_log_convex.{u_1, u_2} : ∀ {K : Type u_1} {E : Type u_2} [inst : Fintype.{u_1} K]
+  [inst_1 : AddCommGroup.{u_2} E]
+  [inst_2 : @Module.{0, u_2} Real E Real.semiring (@AddCommGroup.toAddCommMonoid.{u_2} E inst_1)] (c : Bool → K → Real)
+  (A : Bool → K → E → Real)
+  (hc :
+    ∀ (b : Bool) (k : K),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (c b k))
+  (hp :
+    @Exists.{1} Bool fun (b : Bool) =>
+      @Exists.{u_1 + 1} K fun (k : K) =>
+        @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (c b k))
+  (hA : ∀ (b : Bool) (k : K), @PhysCompress.PreservesBlend.{u_2} E inst_1 inst_2 (A b k)),
+  @ConvexOn.{0, u_2, 0} Real E Real Real.semiring Real.partialOrder (@AddCommGroup.toAddCommMonoid.{u_2} E inst_1)
+    Real.instAddCommMonoid Real.partialOrder
+    (@SMulZeroClass.toSMul.{0, u_2} Real E
+      (@AddZero.toZero.{u_2} E
+        (@AddZeroClass.toAddZero.{u_2} E
+          (@AddMonoid.toAddZeroClass.{u_2} E
+            (@SubNegMonoid.toAddMonoid.{u_2} E
+              (@AddGroup.toSubNegMonoid.{u_2} E (@AddCommGroup.toAddGroup.{u_2} E inst_1))))))
+      (@DistribSMul.toSMulZeroClass.{0, u_2} Real E
+        (@AddMonoid.toAddZeroClass.{u_2} E
+          (@SubNegMonoid.toAddMonoid.{u_2} E
+            (@AddGroup.toSubNegMonoid.{u_2} E (@AddCommGroup.toAddGroup.{u_2} E inst_1))))
+        (@DistribMulAction.toDistribSMul.{0, u_2} Real E Real.instMonoid
+          (@SubNegMonoid.toAddMonoid.{u_2} E
+            (@AddGroup.toSubNegMonoid.{u_2} E (@AddCommGroup.toAddGroup.{u_2} E inst_1)))
+          (@Module.toDistribMulAction.{0, u_2} Real E Real.semiring (@AddCommGroup.toAddCommMonoid.{u_2} E inst_1)
+            inst_2))))
+    (@instSMulOfMul.{0} Real Real.instMul) (@Set.univ.{u_2} E) fun (z : E) =>
+    Real.log
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@Finset.sum.{u_1, 0} K Real Real.instAddCommMonoid (@Finset.univ.{u_1} K inst) fun (k : K) =>
+            @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (c Bool.false k)
+              (Real.exp (A Bool.false k z)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+          (@Finset.sum.{u_1, 0} K Real Real.instAddCommMonoid (@Finset.univ.{u_1} K inst) fun (k : K) =>
+            @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (c Bool.true k)
+              (Real.exp (A Bool.true k z)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) :=
+⋯
+'PhysCompress.two_square_log_convex' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+@[reducible] def PhysCompress.TreeEvent.Parameter.{u_5, u_6} : (V : Type u_5) → (I : Type u_6) → Type (max u_5 u_6) :=
+fun (V : Type u_5) (I : Type u_6) => Sum.{u_5, u_6} (Prod.{0, u_5} Bool (Option.{u_5} V)) I
+def PhysCompress.TreeEvent.selectedRadius : (enabled : Bool) → (t : Real) → Real :=
+fun (enabled : Bool) (t : Real) =>
+  @ite.{1} Real (@Eq.{1} Bool enabled Bool.true) (instDecidableEqBool enabled Bool.true) (Real.exp t)
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def PhysCompress.TreeEvent.logRadii.{u_3, u_4} : {V : Type u_3} →
+  {I : Type u_4} →
+    (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) →
+      (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) → PhysCompress.TreeRadii.{u_3, u_4} V I :=
+fun {V : Type u_3} {I : Type u_4} (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool)
+    (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) =>
+  @PhysCompress.TreeRadii.mk.{u_3, u_4} V I
+    (PhysCompress.TreeEvent.selectedRadius
+      (active
+        (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+          (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) Bool.false (@Option.none.{u_3} V))))
+      (z
+        (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+          (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) Bool.false (@Option.none.{u_3} V)))))
+    (PhysCompress.TreeEvent.selectedRadius
+      (active
+        (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+          (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) Bool.true (@Option.none.{u_3} V))))
+      (z
+        (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+          (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) Bool.true (@Option.none.{u_3} V)))))
+    (fun (v : V) =>
+      PhysCompress.TreeEvent.selectedRadius
+        (active
+          (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+            (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) Bool.false (@Option.some.{u_3} V v))))
+        (z
+          (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+            (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) Bool.false (@Option.some.{u_3} V v)))))
+    (fun (v : V) =>
+      PhysCompress.TreeEvent.selectedRadius
+        (active
+          (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+            (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) Bool.true (@Option.some.{u_3} V v))))
+        (z
+          (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+            (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) Bool.true (@Option.some.{u_3} V v)))))
+    fun (i : I) =>
+    PhysCompress.TreeEvent.selectedRadius (active (@Sum.inr.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I i))
+      (z (@Sum.inr.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I i))
+theorem PhysCompress.TreeEvent.selectedRadius_convex.{u_3, u_4} : ∀ {V : Type u_3} {I : Type u_4}
+  (k : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) (enabled : Bool),
+  @ConvexOn.{0, max u_3 u_4, 0} Real (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) Real Real.semiring
+    Real.partialOrder
+    (@Pi.addCommMonoid.{max u_3 u_4, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I)
+      (fun (a : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real)
+      fun (i : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real.instAddCommMonoid)
+    Real.instAddCommMonoid Real.partialOrder
+    (@Function.hasSMul.{max u_3 u_4, 0, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) Real Real
+      (@instSMulOfMul.{0} Real Real.instMul))
+    (@instSMulOfMul.{0} Real Real.instMul)
+    (@Set.univ.{max u_3 u_4} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real))
+    fun (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) =>
+    PhysCompress.TreeEvent.selectedRadius enabled (z k) :=
+⋯
+'PhysCompress.TreeEvent.selectedRadius_convex' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.TreeEvent.pathWeight.{u_3, u_4} : {V : Type u_3} →
+  {I : Type u_4} →
+    [DecidableEq.{u_3 + 1} V] →
+      (P : PhysCompress.TreeEvent.{u_3, u_4} V I) →
+        (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) →
+          (i j : I) → (b : Bool) → Option.{u_3} V → Real :=
+fun {V : Type u_3} {I : Type u_4} [inst : DecidableEq.{u_3 + 1} V] (P : PhysCompress.TreeEvent.{u_3, u_4} V I)
+    (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) (i j : I) (b : Bool) (x : Option.{u_3} V) =>
+  @PhysCompress.TreeEvent.pathWeight.match_1.{u_3, 1} V (fun (x : Option.{u_3} V) => Real) x
+    (fun (_ : Unit) =>
+      @ite.{1} Real (@Eq.{1} Bool b Bool.true) (instDecidableEqBool b Bool.true)
+        (@abs.{0} Real Real.lattice Real.instAddGroup
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@PhysCompress.TreeEvent.y.{u_3, u_4} V I P (@PhysCompress.TreeEvent.vertex.{u_3, u_4} V I P i))
+            (@PhysCompress.TreeEvent.y.{u_3, u_4} V I P (@PhysCompress.TreeEvent.vertex.{u_3, u_4} V I P j))))
+        (@abs.{0} Real Real.lattice Real.instAddGroup
+          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+            (@PhysCompress.TreeEvent.x.{u_3, u_4} V I P (@PhysCompress.TreeEvent.vertex.{u_3, u_4} V I P i))
+            (@PhysCompress.TreeEvent.x.{u_3, u_4} V I P (@PhysCompress.TreeEvent.vertex.{u_3, u_4} V I P j)))))
+    fun (v : V) =>
+    @ite.{1} Real
+      (@Eq.{1} Bool
+        (active
+          (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+            (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) b (@Option.some.{u_3} V v))))
+        Bool.true)
+      (instDecidableEqBool
+        (active
+          (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+            (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) b (@Option.some.{u_3} V v))))
+        Bool.true)
+      (@abs.{0} Real Real.lattice Real.instAddGroup
+        (@PhysCompress.RootedTree.pathSign.{u_3} V (@PhysCompress.TreeEvent.tree.{u_3, u_4} V I P) inst
+          (@PhysCompress.TreeEvent.vertex.{u_3, u_4} V I P i) (@PhysCompress.TreeEvent.vertex.{u_3, u_4} V I P j) v))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+def PhysCompress.TreeEvent.pathRate.{u_3, u_4} : {V : Type u_3} →
+  {I : Type u_4} →
+    (b : Bool) → (v : Option.{u_3} V) → (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) → Real :=
+fun {V : Type u_3} {I : Type u_4} (b : Bool) (v : Option.{u_3} V)
+    (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) =>
+  @PhysCompress.TreeEvent.pathWeight.match_1.{u_3, 1} V (fun (v : Option.{u_3} V) => Real) v
+    (fun (_ : Unit) => @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) fun (v : V) =>
+    z
+      (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+        (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) b (@Option.some.{u_3} V v)))
+theorem PhysCompress.TreeEvent.path_square_convex.{u_3, u_4} : ∀ {V : Type u_3} {I : Type u_4} [inst : Fintype.{u_3} V]
+  [inst_1 : DecidableEq.{u_3 + 1} V] (P : PhysCompress.TreeEvent.{u_3, u_4} V I)
+  (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) (i j : I)
+  (h :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.referenceAngular
+        (@PhysCompress.TreeEvent.proxy.{u_3, u_4} V I inst inst_1 P
+          (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active
+            fun (x : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) =>
+            @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          i j)
+        (@PhysCompress.TreeEvent.endpoint.{u_3, u_4} V I P
+          (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active
+            fun (x : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) =>
+            @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          j))),
+  @ConvexOn.{0, max u_3 u_4, 0} Real (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) Real Real.semiring
+    Real.partialOrder
+    (@Pi.addCommMonoid.{max u_3 u_4, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I)
+      (fun (a : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real)
+      fun (i : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real.instAddCommMonoid)
+    Real.instAddCommMonoid Real.partialOrder
+    (@Function.hasSMul.{max u_3 u_4, 0, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) Real Real
+      (@instSMulOfMul.{0} Real Real.instMul))
+    (@instSMulOfMul.{0} Real Real.instMul)
+    (@Set.univ.{max u_3 u_4} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real))
+    fun (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) =>
+    Real.log
+      (PhysCompress.angularUpper
+        (@PhysCompress.TreeEvent.proxy.{u_3, u_4} V I inst inst_1 P
+          (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) i j)
+        (@PhysCompress.TreeEvent.endpoint.{u_3, u_4} V I P (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z)
+          j)) :=
+⋯
+'PhysCompress.TreeEvent.path_square_convex' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.TreeEvent.logPair.{u_3, u_4} : {V : Type u_3} →
+  {I : Type u_4} →
+    [Fintype.{u_3} V] →
+      [DecidableEq.{u_3 + 1} V] →
+        (P : PhysCompress.TreeEvent.{u_3, u_4} V I) →
+          (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) →
+            (i j : I) → (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) → Real :=
+fun {V : Type u_3} {I : Type u_4} [inst : Fintype.{u_3} V] [inst_1 : DecidableEq.{u_3 + 1} V]
+    (P : PhysCompress.TreeEvent.{u_3, u_4} V I) (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool)
+    (i j : I) (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+      (@PhysCompress.TreeRadii.energy.{u_3, u_4} V I (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) i)
+      (@PhysCompress.TreeRadii.energy.{u_3, u_4} V I (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) j))
+    (Real.log
+      (PhysCompress.angularUpper
+        (@PhysCompress.TreeEvent.proxy.{u_3, u_4} V I inst inst_1 P
+          (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) i j)
+        (@PhysCompress.TreeEvent.endpoint.{u_3, u_4} V I P (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z)
+          j)))
+theorem PhysCompress.TreeEvent.logPair_convex.{u_3, u_4} : ∀ {V : Type u_3} {I : Type u_4} [inst : Fintype.{u_3} V]
+  [inst_1 : DecidableEq.{u_3 + 1} V] (P : PhysCompress.TreeEvent.{u_3, u_4} V I)
+  (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) (i j : I)
+  (h :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.referenceAngular
+        (@PhysCompress.TreeEvent.proxy.{u_3, u_4} V I inst inst_1 P
+          (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active
+            fun (x : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) =>
+            @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          i j)
+        (@PhysCompress.TreeEvent.endpoint.{u_3, u_4} V I P
+          (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active
+            fun (x : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) =>
+            @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          j))),
+  @ConvexOn.{0, max u_3 u_4, 0} Real (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) Real Real.semiring
+    Real.partialOrder
+    (@Pi.addCommMonoid.{max u_3 u_4, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I)
+      (fun (a : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real)
+      fun (i : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real.instAddCommMonoid)
+    Real.instAddCommMonoid Real.partialOrder
+    (@Function.hasSMul.{max u_3 u_4, 0, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) Real Real
+      (@instSMulOfMul.{0} Real Real.instMul))
+    (@instSMulOfMul.{0} Real Real.instMul)
+    (@Set.univ.{max u_3 u_4} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real))
+    (@PhysCompress.TreeEvent.logPair.{u_3, u_4} V I inst inst_1 P active i j) :=
+⋯
+'PhysCompress.TreeEvent.logPair_convex' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.selectedRadius_nonneg : ∀ (b : Bool) (z : Real),
+  @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (PhysCompress.TreeEvent.selectedRadius b z) :=
+⋯
+'PhysCompress.TreeEvent.selectedRadius_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.logPair_criterion.{u_3, u_4} : ∀ {V : Type u_3} {I : Type u_4} [inst : Fintype.{u_3} V]
+  [inst_1 : DecidableEq.{u_3 + 1} V] (P : PhysCompress.TreeEvent.{u_3, u_4} V I)
+  (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) (i j : I)
+  (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) (ε : Real)
+  (hε :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) ε))
+  (hD :
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (PhysCompress.referenceAngular
+        (@PhysCompress.TreeEvent.proxy.{u_3, u_4} V I inst inst_1 P
+          (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) i j)
+        (@PhysCompress.TreeEvent.endpoint.{u_3, u_4} V I P (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z)
+          j))),
+  Iff
+    (@LE.le.{0} Real Real.instLE (@PhysCompress.TreeEvent.logPair.{u_3, u_4} V I inst inst_1 P active i j z)
+      (Real.log
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) ε)
+          (PhysCompress.referenceAngular
+            (@PhysCompress.TreeEvent.proxy.{u_3, u_4} V I inst inst_1 P
+              (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) i j)
+            (@PhysCompress.TreeEvent.endpoint.{u_3, u_4} V I P
+              (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) j)))))
+    (@PhysCompress.TreeEvent.criterion.{u_3, u_4} V I inst inst_1 P
+      (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) ε i j) :=
+⋯
+'PhysCompress.TreeEvent.logPair_criterion' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.TreeEvent.coordinateLog.{u_3, u_4} : {V : Type u_3} →
+  {I : Type u_4} →
+    [DecidableEq.{u_3 + 1} V] →
+      (P : PhysCompress.TreeEvent.{u_3, u_4} V I) →
+        (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) →
+          (b : Bool) → (v : V) → (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) → Real :=
+fun {V : Type u_3} {I : Type u_4} [inst : DecidableEq.{u_3 + 1} V] (P : PhysCompress.TreeEvent.{u_3, u_4} V I)
+    (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) (b : Bool) (v : V)
+    (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (PhysCompress.TreeEvent.selectedRadius
+      (active
+        (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+          (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) b (@Option.none.{u_3} V))))
+      (z
+        (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+          (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) b (@Option.none.{u_3} V)))))
+    (@Finset.sum.{u_3, 0} V Real Real.instAddCommMonoid
+      (@PhysCompress.RootedTree.edges.{u_3} V (@PhysCompress.TreeEvent.tree.{u_3, u_4} V I P) inst v) fun (k : V) =>
+      PhysCompress.TreeEvent.selectedRadius
+        (active
+          (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+            (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) b (@Option.some.{u_3} V k))))
+        (z
+          (@Sum.inl.{u_3, u_4} (Prod.{0, u_3} Bool (Option.{u_3} V)) I
+            (@Prod.mk.{0, u_3} Bool (Option.{u_3} V) b (@Option.some.{u_3} V k)))))
+theorem PhysCompress.TreeEvent.coordinateLog_radius.{u_3, u_4} : ∀ {V : Type u_3} {I : Type u_4}
+  [inst : DecidableEq.{u_3 + 1} V] (P : PhysCompress.TreeEvent.{u_3, u_4} V I)
+  (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) (b : Bool) (v : V)
+  (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real),
+  @Eq.{1} Real (@PhysCompress.TreeEvent.coordinateLog.{u_3, u_4} V I inst P active b v z)
+    (@ite.{1} Real (@Eq.{1} Bool b Bool.true) (instDecidableEqBool b Bool.true)
+      (@PhysCompress.RootedTree.coordinateRadius.{u_3} V inst (@PhysCompress.TreeEvent.tree.{u_3, u_4} V I P)
+        (@PhysCompress.TreeRadii.rootY.{u_3, u_4} V I (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z))
+        (@PhysCompress.TreeRadii.y.{u_3, u_4} V I (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z)) v)
+      (@PhysCompress.RootedTree.coordinateRadius.{u_3} V inst (@PhysCompress.TreeEvent.tree.{u_3, u_4} V I P)
+        (@PhysCompress.TreeRadii.rootX.{u_3, u_4} V I (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z))
+        (@PhysCompress.TreeRadii.x.{u_3, u_4} V I (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z)) v)) :=
+⋯
+'PhysCompress.TreeEvent.coordinateLog_radius' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.coordinateLog_convex.{u_3, u_4} : ∀ {V : Type u_3} {I : Type u_4}
+  [inst : DecidableEq.{u_3 + 1} V] (P : PhysCompress.TreeEvent.{u_3, u_4} V I)
+  (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) (b : Bool) (v : V),
+  @ConvexOn.{0, max u_3 u_4, 0} Real (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) Real Real.semiring
+    Real.partialOrder
+    (@Pi.addCommMonoid.{max u_3 u_4, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I)
+      (fun (a : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real)
+      fun (i : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real.instAddCommMonoid)
+    Real.instAddCommMonoid Real.partialOrder
+    (@Function.hasSMul.{max u_3 u_4, 0, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) Real Real
+      (@instSMulOfMul.{0} Real Real.instMul))
+    (@instSMulOfMul.{0} Real Real.instMul)
+    (@Set.univ.{max u_3 u_4} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real))
+    (@PhysCompress.TreeEvent.coordinateLog.{u_3, u_4} V I inst P active b v) :=
+⋯
+'PhysCompress.TreeEvent.coordinateLog_convex' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.TreeEvent.fixedTreeFeasible.{u_3, u_4} : {V : Type u_3} →
+  {I : Type u_4} →
+    [Fintype.{u_3} V] →
+      [DecidableEq.{u_3 + 1} V] →
+        (P : PhysCompress.TreeEvent.{u_3, u_4} V I) →
+          (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) →
+            (pairs : Set.{u_4} (Prod.{u_4, u_4} I I)) →
+              (threshold : I → I → Real) →
+                (cap : Bool → V → Real) →
+                  (energyCap : I → Real) → Set.{max u_3 u_4} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) :=
+fun {V : Type u_3} {I : Type u_4} [inst : Fintype.{u_3} V] [inst_1 : DecidableEq.{u_3 + 1} V]
+    (P : PhysCompress.TreeEvent.{u_3, u_4} V I) (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool)
+    (pairs : Set.{u_4} (Prod.{u_4, u_4} I I)) (threshold : I → I → Real) (cap : Bool → V → Real)
+    (energyCap : I → Real) =>
+  @Set.ofPred.{max u_3 u_4} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real)
+    fun (z : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) =>
+    And
+      (∀ (ij : Prod.{u_4, u_4} I I),
+        @Membership.mem.{u_4, u_4} (Prod.{u_4, u_4} I I) (Set.{u_4} (Prod.{u_4, u_4} I I))
+            (@Set.instMembership.{u_4} (Prod.{u_4, u_4} I I)) pairs ij →
+          @LE.le.{0} Real Real.instLE
+            (@PhysCompress.TreeEvent.logPair.{u_3, u_4} V I inst inst_1 P active (@Prod.fst.{u_4, u_4} I I ij)
+              (@Prod.snd.{u_4, u_4} I I ij) z)
+            (threshold (@Prod.fst.{u_4, u_4} I I ij) (@Prod.snd.{u_4, u_4} I I ij)))
+      (And
+        (∀ (b : Bool) (v : V),
+          @LE.le.{0} Real Real.instLE (@PhysCompress.TreeEvent.coordinateLog.{u_3, u_4} V I inst_1 P active b v z)
+            (cap b v))
+        (∀ (i : I),
+          @LE.le.{0} Real Real.instLE
+            (@PhysCompress.TreeRadii.energy.{u_3, u_4} V I (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active z) i)
+            (energyCap i)))
+theorem PhysCompress.TreeEvent.fixedTreeFeasible_convex.{u_3, u_4} : ∀ {V : Type u_3} {I : Type u_4}
+  [inst : Fintype.{u_3} V] [inst_1 : DecidableEq.{u_3 + 1} V] (P : PhysCompress.TreeEvent.{u_3, u_4} V I)
+  (active : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Bool) (pairs : Set.{u_4} (Prod.{u_4, u_4} I I))
+  (threshold : I → I → Real) (cap : Bool → V → Real) (energyCap : I → Real)
+  (h :
+    ∀ (ij : Prod.{u_4, u_4} I I),
+      @Membership.mem.{u_4, u_4} (Prod.{u_4, u_4} I I) (Set.{u_4} (Prod.{u_4, u_4} I I))
+          (@Set.instMembership.{u_4} (Prod.{u_4, u_4} I I)) pairs ij →
+        @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (PhysCompress.referenceAngular
+            (@PhysCompress.TreeEvent.proxy.{u_3, u_4} V I inst inst_1 P
+              (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active
+                fun (x : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) =>
+                @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (@Prod.fst.{u_4, u_4} I I ij) (@Prod.snd.{u_4, u_4} I I ij))
+            (@PhysCompress.TreeEvent.endpoint.{u_3, u_4} V I P
+              (@PhysCompress.TreeEvent.logRadii.{u_3, u_4} V I active
+                fun (x : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) =>
+                @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              (@Prod.snd.{u_4, u_4} I I ij)))),
+  @Convex.{0, max u_3 u_4} Real (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I → Real) Real.semiring Real.partialOrder
+    (@Pi.addCommMonoid.{max u_3 u_4, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I)
+      (fun (a : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real)
+      fun (i : PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) => Real.instAddCommMonoid)
+    (@Function.hasSMul.{max u_3 u_4, 0, 0} (PhysCompress.TreeEvent.Parameter.{u_3, u_4} V I) Real Real
+      (@instSMulOfMul.{0} Real Real.instMul))
+    (@PhysCompress.TreeEvent.fixedTreeFeasible.{u_3, u_4} V I inst inst_1 P active pairs threshold cap energyCap) :=
+⋯
+'PhysCompress.TreeEvent.fixedTreeFeasible_convex' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.witnessTree : PhysCompress.RootedTree.{0}
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+@PhysCompress.RootedTree.mk.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+    (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) PhysCompress.witnessTree._proof_3
+      (nat_lit 0)))
+  (@Matrix.vecCons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) PhysCompress.witnessTree._proof_3
+        (nat_lit 0)))
+    (@Matrix.vecCons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) PhysCompress.witnessTree._proof_3
+          (nat_lit 0)))
+      (@Matrix.vecCons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            PhysCompress.witnessTree._proof_3 (nat_lit 1)))
+        (@Matrix.vecCons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+              PhysCompress.witnessTree._proof_3 (nat_lit 1)))
+          (@Matrix.vecEmpty.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))))))
+  (fun (i : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) =>
+    @Fin.val (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) i)
+  PhysCompress.witnessTree._proof_4 PhysCompress.witnessTree._proof_1
+  (@Matrix.vecCons.{0} (List.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+    (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+    (@List.nil.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+    (@Matrix.vecCons.{0} (List.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+      (@List.cons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            PhysCompress.witnessTree._proof_3 (nat_lit 1)))
+        (@List.nil.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))
+      (@Matrix.vecCons.{0} (List.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@List.cons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+              PhysCompress.witnessTree._proof_3 (nat_lit 2)))
+          (@List.cons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                PhysCompress.witnessTree._proof_3 (nat_lit 1)))
+            (@List.nil.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))))
+        (@Matrix.vecCons.{0} (List.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+          (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+          (@List.cons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                PhysCompress.witnessTree._proof_3 (nat_lit 3)))
+            (@List.cons.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+              (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+                (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                  PhysCompress.witnessTree._proof_3 (nat_lit 1)))
+              (@List.nil.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))))
+          (@Matrix.vecEmpty.{0} (List.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))))))))
+  PhysCompress.witnessTree._proof_5 PhysCompress.witnessTree._proof_2
+def PhysCompress.witnessEvent : PhysCompress.TreeEvent.{0, 0}
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+@PhysCompress.TreeEvent.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessTree
+  (fun (i : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) =>
+    @ite.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) i
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            PhysCompress.witnessTree._proof_3 (nat_lit 1))))
+      (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) i
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            PhysCompress.witnessTree._proof_3 (nat_lit 1))))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) PhysCompress.witnessTree._proof_3
+          (nat_lit 3)))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) PhysCompress.witnessTree._proof_3
+          (nat_lit 2))))
+  (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (@Matrix.vecEmpty.{0} Real)))))
+  (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) =>
+    @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  fun (i : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+    (@Nat.cast.{0} Real Real.instNatCast (@Fin.val (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) i))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+def PhysCompress.witnessRadii : PhysCompress.TreeRadii.{0, 0}
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+@PhysCompress.TreeRadii.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 10)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast PhysCompress.witnessRadii._proof_1)))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 10)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast PhysCompress.witnessRadii._proof_1)))
+      (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@OfNat.ofNat.{0} Real (nat_lit 1000)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 1000) Real.instNatCast PhysCompress.witnessRadii._proof_2)))
+        (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+            (@OfNat.ofNat.{0} Real (nat_lit 1000)
+              (@instOfNatAtLeastTwo.{0} Real (nat_lit 1000) Real.instNatCast PhysCompress.witnessRadii._proof_2)))
+          (@Matrix.vecEmpty.{0} Real)))))
+  (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) =>
+    @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) =>
+  @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)
+def PhysCompress.witnessErrors : PhysCompress.TreeErrors.{0, 0}
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+@PhysCompress.TreeErrors.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 10)
+      (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast PhysCompress.witnessRadii._proof_1)))
+  (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 10)
+          (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast PhysCompress.witnessRadii._proof_1)))
+      (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@OfNat.ofNat.{0} Real (nat_lit 1000)
+            (@instOfNatAtLeastTwo.{0} Real (nat_lit 1000) Real.instNatCast PhysCompress.witnessRadii._proof_2)))
+        (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+          (@Neg.neg.{0} Real Real.instNeg
+            (@HDiv.hDiv.{0, 0, 0} Real Real Real
+              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@OfNat.ofNat.{0} Real (nat_lit 1000)
+                (@instOfNatAtLeastTwo.{0} Real (nat_lit 1000) Real.instNatCast PhysCompress.witnessRadii._proof_2))))
+          (@Matrix.vecEmpty.{0} Real)))))
+  (fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) =>
+    @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+  fun (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) =>
+  @OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)
+theorem PhysCompress.witness_root_cancels : @Eq.{1} Real
+  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+    (@PhysCompress.TreeEvent.correctedX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+      PhysCompress.witnessErrors
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2))))
+    (@PhysCompress.TreeEvent.correctedX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+      PhysCompress.witnessErrors
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 3)))))
+  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+    (@PhysCompress.TreeEvent.correctedX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+      (have __src :
+        PhysCompress.TreeErrors.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+        PhysCompress.witnessErrors;
+      @PhysCompress.TreeErrors.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@PhysCompress.TreeErrors.rootY.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+        (@PhysCompress.TreeErrors.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+        (@PhysCompress.TreeErrors.y.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+        (@PhysCompress.TreeErrors.energy.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2))))
+    (@PhysCompress.TreeEvent.correctedX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+      (have __src :
+        PhysCompress.TreeErrors.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+        PhysCompress.witnessErrors;
+      @PhysCompress.TreeErrors.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@PhysCompress.TreeErrors.rootY.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+        (@PhysCompress.TreeErrors.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+        (@PhysCompress.TreeErrors.y.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+        (@PhysCompress.TreeErrors.energy.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 3))))) :=
+⋯
+'PhysCompress.witness_root_cancels' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_shared_edge_cancels : And
+  (@Eq.{1} Real
+    (@PhysCompress.RootedTree.pathSign.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      PhysCompress.witnessTree (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2)))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 3)))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+  (@Ne.{1} Real
+    (@PhysCompress.TreeErrors.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessErrors
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))))
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) :=
+⋯
+'PhysCompress.witness_shared_edge_cancels' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_branch_attained : And
+  (∀ (v : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+    @LE.le.{0} Real Real.instLE
+      (@abs.{0} Real Real.lattice Real.instAddGroup
+        (@PhysCompress.TreeErrors.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessErrors v))
+      (@PhysCompress.TreeRadii.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessRadii v))
+  (@Eq.{1} Real
+    (@PhysCompress.RootedTree.pathError.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      PhysCompress.witnessTree (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2)))
+      (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+        (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 3)))
+      (@PhysCompress.TreeErrors.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessErrors))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 500) (@instOfNatAtLeastTwo.{0} Real (nat_lit 500) Real.instNatCast ⋯)))) :=
+⋯
+'PhysCompress.witness_branch_attained' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_nonnegative : @PhysCompress.TreeRadii.Nonneg.{0, 0}
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessRadii :=
+⋯
+'PhysCompress.witness_nonnegative' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_admissible : @PhysCompress.TreeRadii.Admits.{0, 0}
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessRadii
+  PhysCompress.witnessErrors :=
+⋯
+'PhysCompress.witness_admissible' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_one_percent : @PhysCompress.TreeEvent.criterion.{0, 0}
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+  (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+  PhysCompress.witnessRadii
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯)))
+  (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+    (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0)))
+  (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+    (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))) :=
+⋯
+'PhysCompress.witness_one_percent' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_actual_pair : @LE.le.{0} Real Real.instLE
+  (@abs.{0} Real Real.lattice Real.instAddGroup
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+      (@PhysCompress.TreeEvent.pair.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+        PhysCompress.witnessErrors
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0)))
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+        (PhysCompress.minkowski
+          (@PhysCompress.TreeEvent.original.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0))))
+          (@PhysCompress.TreeEvent.original.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))))))))
+  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯)))
+    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+      (PhysCompress.minkowski
+        (@PhysCompress.TreeEvent.original.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0))))
+        (@PhysCompress.TreeEvent.original.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))))))) :=
+⋯
+'PhysCompress.witness_actual_pair' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_rejected : Not
+  (@PhysCompress.TreeEvent.criterion.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+    (have __src :
+      PhysCompress.TreeRadii.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+      PhysCompress.witnessRadii;
+    @PhysCompress.TreeRadii.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (@PhysCompress.TreeRadii.rootX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+      (@PhysCompress.TreeRadii.rootY.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+      (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+            (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) (@Matrix.vecEmpty.{0} Real)))))
+      (@PhysCompress.TreeRadii.y.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+      (@PhysCompress.TreeRadii.energy.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src))
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯)))
+    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0)))
+    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1)))) :=
+⋯
+'PhysCompress.witness_rejected' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_excess_exists : have r :
+  PhysCompress.TreeRadii.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+  have __src :
+    PhysCompress.TreeRadii.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) :=
+    PhysCompress.witnessRadii;
+  @PhysCompress.TreeRadii.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (@PhysCompress.TreeRadii.rootX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+    (@PhysCompress.TreeRadii.rootY.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+    (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+        (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@Matrix.vecCons.{0} Real (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) (@Matrix.vecEmpty.{0} Real)))))
+    (@PhysCompress.TreeRadii.y.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src)
+    (@PhysCompress.TreeRadii.energy.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) __src);
+@Exists.{1}
+  (PhysCompress.TreeErrors.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+  fun
+    (e :
+      PhysCompress.TreeErrors.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))) =>
+  And
+    (@PhysCompress.TreeRadii.Admits.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) r e)
+    (@LT.lt.{0} Real Real.instLT
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+          (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯)))
+        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+          (PhysCompress.minkowski
+            (@PhysCompress.TreeEvent.original.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+              (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+                (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0))))
+            (@PhysCompress.TreeEvent.original.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+              (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+                (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1)))))))
+      (@abs.{0} Real Real.lattice Real.instAddGroup
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (@PhysCompress.TreeEvent.pair.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+            e
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0)))
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))))
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+            (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+            (PhysCompress.minkowski
+              (@PhysCompress.TreeEvent.original.{0, 0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+                (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+                  (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0))))
+              (@PhysCompress.TreeEvent.original.{0, 0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+                (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+                  (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))))))))) :=
+⋯
+'PhysCompress.witness_excess_exists' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_three_collinear : ∀
+  (e :
+    PhysCompress.TreeErrors.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))),
+  And
+    (@Eq.{1} Real
+      (@PhysCompress.TreeEvent.pair.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent e
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0)))
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2))))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (And
+      (@Eq.{1} Real
+        (@PhysCompress.TreeEvent.pair.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent e
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0)))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 3))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Eq.{1} Real
+        (@PhysCompress.TreeEvent.pair.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent e
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2)))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 3))))
+        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))) :=
+⋯
+'PhysCompress.witness_three_collinear' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_cap_violation : @LT.lt.{0} Real Real.instLT
+  (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+    (@OfNat.ofNat.{0} Real (nat_lit 1000) (@instOfNatAtLeastTwo.{0} Real (nat_lit 1000) Real.instNatCast ⋯)))
+  (@abs.{0} Real Real.lattice Real.instAddGroup
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+      (@PhysCompress.TreeEvent.correctedX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+        PhysCompress.witnessErrors
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2))))
+      (@PhysCompress.TreeEvent.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+        (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+          (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2)))))) :=
+⋯
+'PhysCompress.witness_cap_violation' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.witness_independent_box_insufficient : And
+  (@PhysCompress.TreeEvent.criterion.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+    (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+    PhysCompress.witnessRadii
+    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯)))
+    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0)))
+    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1))))
+  (Not
+    (PhysCompress.NullCriterion
+      (have __src : PhysCompress.ChartParticle :=
+        @PhysCompress.TreeEvent.proxy.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+          PhysCompress.witnessRadii
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 0)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 0)))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1)));
+      PhysCompress.ChartParticle.mk (PhysCompress.ChartParticle.q __src) (PhysCompress.ChartParticle.x __src)
+        (PhysCompress.ChartParticle.y __src) (PhysCompress.ChartParticle.r __src)
+        (@PhysCompress.RootedTree.coordinateRadius.{0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessTree
+          (@PhysCompress.TreeRadii.rootX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessRadii)
+          (@PhysCompress.TreeRadii.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessRadii)
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 2)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 2))))
+        (PhysCompress.ChartParticle.b __src))
+      (have __src : PhysCompress.ChartParticle :=
+        @PhysCompress.TreeEvent.endpoint.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessEvent
+          PhysCompress.witnessRadii
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 1)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 1)));
+      PhysCompress.ChartParticle.mk (PhysCompress.ChartParticle.q __src) (PhysCompress.ChartParticle.x __src)
+        (PhysCompress.ChartParticle.y __src) (PhysCompress.ChartParticle.r __src)
+        (@PhysCompress.RootedTree.coordinateRadius.{0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+          (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessTree
+          (@PhysCompress.TreeRadii.rootX.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessRadii)
+          (@PhysCompress.TreeRadii.x.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) PhysCompress.witnessRadii)
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))) (nat_lit 3)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) ⋯ (nat_lit 3))))
+        (PhysCompress.ChartParticle.b __src))
+      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+        (@OfNat.ofNat.{0} Real (nat_lit 100) (@instOfNatAtLeastTwo.{0} Real (nat_lit 100) Real.instNatCast ⋯))))) :=
+⋯
+'PhysCompress.witness_independent_box_insufficient' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.signed_box_image.{u_1} : ∀ {V : Type u_1} [inst : Fintype.{u_1} V] (s a : V → Real)
+  (ha :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (a v))
+  (hs :
+    ∀ (v : V),
+      @Eq.{1} Real
+        (@HPow.hPow.{0, 0, 0} Real Nat Real
+          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) (s v)
+          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@abs.{0} Real Real.lattice Real.instAddGroup (s v)))
+  (hunit :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (s v))
+        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+  (x : Real),
+  Iff
+    (@Exists.{u_1 + 1} (V → Real) fun (e : V → Real) =>
+      And (∀ (v : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (e v)) (a v))
+        (@Eq.{1} Real
+          (@Finset.sum.{u_1, 0} V Real Real.instAddCommMonoid (@Finset.univ.{u_1} V inst) fun (v : V) =>
+            @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) (s v) (e v))
+          x))
+    (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup x)
+      (@Finset.sum.{u_1, 0} V Real Real.instAddCommMonoid (@Finset.univ.{u_1} V inst) fun (v : V) =>
+        @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+          (@abs.{0} Real Real.lattice Real.instAddGroup (s v)) (a v))) :=
+⋯
+'PhysCompress.signed_box_image' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.RootedTree.pathRadius.{u_1} : {V : Type u_1} →
+  [Fintype.{u_1} V] →
+    [DecidableEq.{u_1 + 1} V] → (T : PhysCompress.RootedTree.{u_1} V) → (a : V → Real) → (i j : V) → Real :=
+fun {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : DecidableEq.{u_1 + 1} V] (T : PhysCompress.RootedTree.{u_1} V)
+    (a : V → Real) (i j : V) =>
+  @Finset.sum.{u_1, 0} V Real Real.instAddCommMonoid (@Finset.univ.{u_1} V inst) fun (v : V) =>
+    @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.RootedTree.pathSign.{u_1} V T inst_1 i j v)) (a v)
+theorem PhysCompress.RootedTree.pathRadius_nonneg.{u_1} : ∀ {V : Type u_1} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (T : PhysCompress.RootedTree.{u_1} V) (a : V → Real)
+  (ha :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (a v))
+  (i j : V),
+  @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+    (@PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 T a i j) :=
+⋯
+'PhysCompress.RootedTree.pathRadius_nonneg' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.path_image.{u_1} : ∀ {V : Type u_1} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (T : PhysCompress.RootedTree.{u_1} V) (a : V → Real)
+  (ha :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (a v))
+  (i j : V) (x : Real),
+  Iff
+    (@Exists.{u_1 + 1} (V → Real) fun (e : V → Real) =>
+      And (∀ (v : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (e v)) (a v))
+        (@Eq.{1} Real (@PhysCompress.RootedTree.pathError.{u_1} V T inst_1 inst i j e) x))
+    (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup x)
+      (@PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 T a i j)) :=
+⋯
+'PhysCompress.RootedTree.path_image' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.axes_image.{u_1} : ∀ {V : Type u_1} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (T : PhysCompress.RootedTree.{u_1} V) (a b : V → Real)
+  (ha :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (a v))
+  (hb :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (b v))
+  (i j : V) (x y : Real),
+  Iff
+    (@Exists.{u_1 + 1} (V → Real) fun (e : V → Real) =>
+      @Exists.{u_1 + 1} (V → Real) fun (f : V → Real) =>
+        And (∀ (v : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (e v)) (a v))
+          (And (∀ (v : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (f v)) (b v))
+            (And (@Eq.{1} Real (@PhysCompress.RootedTree.pathError.{u_1} V T inst_1 inst i j e) x)
+              (@Eq.{1} Real (@PhysCompress.RootedTree.pathError.{u_1} V T inst_1 inst i j f) y))))
+    (And
+      (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup x)
+        (@PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 T a i j))
+      (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup y)
+        (@PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 T b i j))) :=
+⋯
+'PhysCompress.RootedTree.axes_image' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.angular_attained.{u_1} : ∀ {V : Type u_1} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (T : PhysCompress.RootedTree.{u_1} V) (a b : V → Real)
+  (ha :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (a v))
+  (hb :
+    ∀ (v : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (b v))
+  (i j : V) (dx dy : Real) (upper : Bool),
+  have A : Real := @PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 T a i j;
+  have B : Real := @PhysCompress.RootedTree.pathRadius.{u_1} V inst inst_1 T b i j;
+  @Exists.{u_1 + 1} (V → Real) fun (e : V → Real) =>
+    @Exists.{u_1 + 1} (V → Real) fun (f : V → Real) =>
+      And (∀ (v : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (e v)) (a v))
+        (And (∀ (v : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (f v)) (b v))
+          (@Eq.{1} Real
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@HPow.hPow.{0, 0, 0} Real Nat Real
+                (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) dx
+                  (@PhysCompress.RootedTree.pathError.{u_1} V T inst_1 inst i j e))
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@HPow.hPow.{0, 0, 0} Real Nat Real
+                (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) dy
+                  (@PhysCompress.RootedTree.pathError.{u_1} V T inst_1 inst i j f))
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+            (@ite.{1} Real (@Eq.{1} Bool upper Bool.true) (instDecidableEqBool upper Bool.true)
+              (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (@abs.{0} Real Real.lattice Real.instAddGroup dx) A)
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (@abs.{0} Real Real.lattice Real.instAddGroup dy) B)
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+              (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                  (@Max.max.{0} Real Real.instMax
+                    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+                    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                      (@abs.{0} Real Real.lattice Real.instAddGroup dx) A))
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                  (@Max.max.{0} Real Real.instMax
+                    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+                    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                      (@abs.{0} Real Real.lattice Real.instAddGroup dy) B))
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))) :=
+⋯
+'PhysCompress.RootedTree.angular_attained' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.RootedTree.coordinateRadius.{u_1} : {V : Type u_1} →
+  [DecidableEq.{u_1 + 1} V] → (T : PhysCompress.RootedTree.{u_1} V) → (r : Real) → (a : V → Real) → (v : V) → Real :=
+fun {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V] (T : PhysCompress.RootedTree.{u_1} V) (r : Real) (a : V → Real)
+    (v : V) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) r
+    (@Finset.sum.{u_1, 0} V Real Real.instAddCommMonoid (@PhysCompress.RootedTree.edges.{u_1} V T inst v) fun (e : V) =>
+      a e)
+theorem PhysCompress.RootedTree.coordinate_bound.{u_1} : ∀ {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V]
+  (T : PhysCompress.RootedTree.{u_1} V) (nominal : V → Real) (r : Real) (a : V → Real) (v : V) (rootErr : Real)
+  (err : V → Real) (hr : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup rootErr) r)
+  (he : ∀ (e : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (err e)) (a e)),
+  @LE.le.{0} Real Real.instLE
+    (@abs.{0} Real Real.lattice Real.instAddGroup
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+        (@PhysCompress.RootedTree.restore.{u_1} V T inst
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (nominal (@PhysCompress.RootedTree.root.{u_1} V T)) rootErr)
+          (fun (e : V) =>
+            @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@PhysCompress.RootedTree.residual.{u_1} V T nominal e) (err e))
+          v)
+        (nominal v)))
+    (@PhysCompress.RootedTree.coordinateRadius.{u_1} V inst T r a v) :=
+⋯
+'PhysCompress.RootedTree.coordinate_bound' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.coordinate_attained.{u_1} : ∀ {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V]
+  (T : PhysCompress.RootedTree.{u_1} V) (nominal : V → Real) (r : Real) (a : V → Real)
+  (hr : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) r)
+  (ha :
+    ∀ (e : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (a e))
+  (v : V),
+  And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup r) r)
+    (And (∀ (e : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (a e)) (a e))
+      (@Eq.{1} Real
+        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+          (@PhysCompress.RootedTree.restore.{u_1} V T inst
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (nominal (@PhysCompress.RootedTree.root.{u_1} V T)) r)
+            (fun (e : V) =>
+              @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                (@PhysCompress.RootedTree.residual.{u_1} V T nominal e) (a e))
+            v)
+          (nominal v))
+        (@PhysCompress.RootedTree.coordinateRadius.{u_1} V inst T r a v))) :=
+⋯
+'PhysCompress.RootedTree.coordinate_attained' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.coordinate_cap.{u_1} : ∀ {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V]
+  (T : PhysCompress.RootedTree.{u_1} V) (nominal : V → Real) (r cap : Real) (a : V → Real) (v : V)
+  (hcap : @LE.le.{0} Real Real.instLE (@PhysCompress.RootedTree.coordinateRadius.{u_1} V inst T r a v) cap)
+  (rootErr : Real) (err : V → Real)
+  (hr : @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup rootErr) r)
+  (he : ∀ (e : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (err e)) (a e)),
+  @LE.le.{0} Real Real.instLE
+    (@abs.{0} Real Real.lattice Real.instAddGroup
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+        (@PhysCompress.RootedTree.restore.{u_1} V T inst
+          (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (nominal (@PhysCompress.RootedTree.root.{u_1} V T)) rootErr)
+          (fun (e : V) =>
+            @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@PhysCompress.RootedTree.residual.{u_1} V T nominal e) (err e))
+          v)
+        (nominal v)))
+    cap :=
+⋯
+'PhysCompress.RootedTree.coordinate_cap' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.coordinate_image.{u_1} : ∀ {V : Type u_1} [Fintype.{u_1} V]
+  [inst : DecidableEq.{u_1 + 1} V] (T : PhysCompress.RootedTree.{u_1} V) (nominal : V → Real) (r : Real) (a : V → Real)
+  (v : V)
+  (hr : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) r)
+  (ha :
+    ∀ (e : V),
+      @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (a e))
+  (x : Real),
+  Iff
+    (@Exists.{1} Real fun (rootErr : Real) =>
+      @Exists.{u_1 + 1} (V → Real) fun (err : V → Real) =>
+        And (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup rootErr) r)
+          (And (∀ (e : V), @LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup (err e)) (a e))
+            (@Eq.{1} Real
+              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                (@PhysCompress.RootedTree.restore.{u_1} V T inst
+                  (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                    (nominal (@PhysCompress.RootedTree.root.{u_1} V T)) rootErr)
+                  (fun (e : V) =>
+                    @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                      (@PhysCompress.RootedTree.residual.{u_1} V T nominal e) (err e))
+                  v)
+                (nominal v))
+              x)))
+    (@LE.le.{0} Real Real.instLE (@abs.{0} Real Real.lattice Real.instAddGroup x)
+      (@PhysCompress.RootedTree.coordinateRadius.{u_1} V inst T r a v)) :=
+⋯
+'PhysCompress.RootedTree.coordinate_image' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.TreeEvent.CanonicalDirections.{u_1, u_2} : {V : Type u_1} →
+  {I : Type u_2} → (P : PhysCompress.TreeEvent.{u_1, u_2} V I) → Prop :=
+fun {V : Type u_1} {I : Type u_2} (P : PhysCompress.TreeEvent.{u_1, u_2} V I) =>
+  ∀ (i j : I),
+    @Eq.{1} Real (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+        (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)) →
+      @Eq.{1} Real (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+          (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)) →
+        @Eq.{u_1 + 1} V (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i)
+          (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)
+theorem PhysCompress.TreeEvent.shared_vertex.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2}
+  (P : PhysCompress.TreeEvent.{u_1, u_2} V I) (h : @PhysCompress.TreeEvent.CanonicalDirections.{u_1, u_2} V I P)
+  (e : PhysCompress.TreeErrors.{u_1, u_2} V I) (i j : I)
+  (hx :
+    @Eq.{1} Real (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+      (@PhysCompress.TreeEvent.x.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)))
+  (hy :
+    @Eq.{1} Real (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+      (@PhysCompress.TreeEvent.y.{u_1, u_2} V I P (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)))
+  [inst : DecidableEq.{u_1 + 1} V],
+  And
+    (@Eq.{1} Real
+      (@PhysCompress.TreeEvent.correctedX.{u_1, u_2} V I inst P e (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+      (@PhysCompress.TreeEvent.correctedX.{u_1, u_2} V I inst P e (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)))
+    (@Eq.{1} Real
+      (@PhysCompress.TreeEvent.correctedY.{u_1, u_2} V I inst P e (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i))
+      (@PhysCompress.TreeEvent.correctedY.{u_1, u_2} V I inst P e
+        (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j))) :=
+⋯
+'PhysCompress.TreeEvent.shared_vertex' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.shared_pair_zero.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2}
+  [inst : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (e : PhysCompress.TreeErrors.{u_1, u_2} V I) (i j : I)
+  (h :
+    @Eq.{u_1 + 1} V (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i)
+      (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)),
+  @Eq.{1} Real (@PhysCompress.TreeEvent.pair.{u_1, u_2} V I inst P e i j)
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) :=
+⋯
+'PhysCompress.TreeEvent.shared_pair_zero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.shared_energy_independent.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2}
+  [inst : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (e f : PhysCompress.TreeErrors.{u_1, u_2} V I) (i : I)
+  (hx :
+    @Eq.{u_1 + 1} (V → Real) (@PhysCompress.TreeErrors.x.{u_1, u_2} V I e)
+      (@PhysCompress.TreeErrors.x.{u_1, u_2} V I f))
+  (hy :
+    @Eq.{u_1 + 1} (V → Real) (@PhysCompress.TreeErrors.y.{u_1, u_2} V I e)
+      (@PhysCompress.TreeErrors.y.{u_1, u_2} V I f))
+  (hrx :
+    @Eq.{1} Real (@PhysCompress.TreeErrors.rootX.{u_1, u_2} V I e) (@PhysCompress.TreeErrors.rootX.{u_1, u_2} V I f))
+  (hry :
+    @Eq.{1} Real (@PhysCompress.TreeErrors.rootY.{u_1, u_2} V I e) (@PhysCompress.TreeErrors.rootY.{u_1, u_2} V I f))
+  (hh :
+    @Eq.{1} Real (@PhysCompress.TreeErrors.energy.{u_1, u_2} V I e i)
+      (@PhysCompress.TreeErrors.energy.{u_1, u_2} V I f i)),
+  @Eq.{1} PhysCompress.FourMomentum (@PhysCompress.TreeEvent.reconstructed.{u_1, u_2} V I inst P e i)
+    (@PhysCompress.TreeEvent.reconstructed.{u_1, u_2} V I inst P f i) :=
+⋯
+'PhysCompress.TreeEvent.shared_energy_independent' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.shared_criterion.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2} [inst : Fintype.{u_1} V]
+  [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  (r : PhysCompress.TreeRadii.{u_1, u_2} V I) (ε : Real) (i j : I)
+  (h :
+    @Eq.{u_1 + 1} V (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i)
+      (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j)),
+  @PhysCompress.TreeEvent.criterion.{u_1, u_2} V I inst inst_1 P r ε i j :=
+⋯
+'PhysCompress.TreeEvent.shared_criterion' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.TreeEvent.distinct_directions_suffice.{u_1, u_2} : ∀ {V : Type u_1} {I : Type u_2}
+  [inst : Fintype.{u_1} V] [inst_1 : DecidableEq.{u_1 + 1} V] (P : PhysCompress.TreeEvent.{u_1, u_2} V I)
+  [DecidableEq.{u_2 + 1} I] (r : PhysCompress.TreeRadii.{u_1, u_2} V I)
+  (hr : @PhysCompress.TreeRadii.Nonneg.{u_1, u_2} V I r) (ε : Real) (U : Finset.{u_2} I)
+  (hq :
+    ∀ (i : I),
+      @Membership.mem.{u_2, u_2} I (Finset.{u_2} I)
+          (@SetLike.instMembership.{u_2, u_2} (Finset.{u_2} I) I (@Finset.instSetLike.{u_2} I)) U i →
+        @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+          (@PhysCompress.TreeEvent.q.{u_1, u_2} V I P i))
+  (h :
+    ∀ (i : I),
+      @Membership.mem.{u_2, u_2} I (Finset.{u_2} I)
+          (@SetLike.instMembership.{u_2, u_2} (Finset.{u_2} I) I (@Finset.instSetLike.{u_2} I)) U i →
+        ∀ (j : I),
+          @Membership.mem.{u_2, u_2} I (Finset.{u_2} I)
+              (@SetLike.instMembership.{u_2, u_2} (Finset.{u_2} I) I (@Finset.instSetLike.{u_2} I)) U j →
+            @Ne.{u_1 + 1} V (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P i)
+                (@PhysCompress.TreeEvent.vertex.{u_1, u_2} V I P j) →
+              @PhysCompress.TreeEvent.criterion.{u_1, u_2} V I inst inst_1 P r ε i j)
+  (e : PhysCompress.TreeErrors.{u_1, u_2} V I),
+  @PhysCompress.TreeRadii.Admits.{u_1, u_2} V I r e →
+    ∀ (s : Finset.{u_2} I),
+      @LE.le.{u_2} (Finset.{u_2} I)
+          (@Preorder.toLE.{u_2} (Finset.{u_2} I)
+            (@PartialOrder.toPreorder.{u_2} (Finset.{u_2} I) (@Finset.instPartialOrder.{u_2} I)))
+          s U →
+        @LE.le.{0} Real Real.instLE
+          (@abs.{0} Real Real.lattice Real.instAddGroup
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@PhysCompress.invariantMassSq.{u_2} I s
+                (@PhysCompress.TreeEvent.reconstructed.{u_1, u_2} V I inst_1 P e))
+              (@PhysCompress.invariantMassSq.{u_2} I s (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P))))
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) ε
+            (@PhysCompress.invariantMassSq.{u_2} I s (@PhysCompress.TreeEvent.original.{u_1, u_2} V I P))) :=
+⋯
+'PhysCompress.TreeEvent.distinct_directions_suffice' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+structure PhysCompress.RootedTree.{u_1} (V : Type u_1) : Type u_1
+number of parameters: 1
+fields:
+  PhysCompress.RootedTree.root.{u_1} : V
+  PhysCompress.RootedTree.parent.{u_1} : V → V
+  PhysCompress.RootedTree.rank.{u_1} : V → Nat
+  PhysCompress.RootedTree.parent_root.{u_1} : @Eq.{u_1 + 1} V
+      (@PhysCompress.RootedTree.parent.{u_1} V self (@PhysCompress.RootedTree.root.{u_1} V self))
+      (@PhysCompress.RootedTree.root.{u_1} V self)
+  PhysCompress.RootedTree.decreases.{u_1} : ∀ (v : V),
+      @Ne.{u_1 + 1} V v (@PhysCompress.RootedTree.root.{u_1} V self) →
+        @LT.lt.{0} Nat instLTNat
+          (@PhysCompress.RootedTree.rank.{u_1} V self (@PhysCompress.RootedTree.parent.{u_1} V self v))
+          (@PhysCompress.RootedTree.rank.{u_1} V self v)
+  PhysCompress.RootedTree.path.{u_1} : V → List.{u_1} V
+  PhysCompress.RootedTree.path_root.{u_1} : @Eq.{u_1 + 1} (List.{u_1} V)
+      (@PhysCompress.RootedTree.path.{u_1} V self (@PhysCompress.RootedTree.root.{u_1} V self)) (@List.nil.{u_1} V)
+  PhysCompress.RootedTree.path_step.{u_1} : ∀ (v : V),
+      @Ne.{u_1 + 1} V v (@PhysCompress.RootedTree.root.{u_1} V self) →
+        @Eq.{u_1 + 1} (List.{u_1} V) (@PhysCompress.RootedTree.path.{u_1} V self v)
+          (@List.cons.{u_1} V v
+            (@PhysCompress.RootedTree.path.{u_1} V self (@PhysCompress.RootedTree.parent.{u_1} V self v)))
+constructor:
+  PhysCompress.RootedTree.mk.{u_1} {V : Type u_1} (root : V) (parent : V → V) (rank : V → Nat)
+    (parent_root : @Eq.{u_1 + 1} V (parent root) root)
+    (decreases : ∀ (v : V), @Ne.{u_1 + 1} V v root → @LT.lt.{0} Nat instLTNat (rank (parent v)) (rank v))
+    (path : V → List.{u_1} V) (path_root : @Eq.{u_1 + 1} (List.{u_1} V) (path root) (@List.nil.{u_1} V))
+    (path_step :
+      ∀ (v : V),
+        @Ne.{u_1 + 1} V v root → @Eq.{u_1 + 1} (List.{u_1} V) (path v) (@List.cons.{u_1} V v (path (parent v)))) :
+    PhysCompress.RootedTree.{u_1} V
+theorem PhysCompress.RootedTree.path_unique.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  (p : V → List.{u_1} V)
+  (h₀ : @Eq.{u_1 + 1} (List.{u_1} V) (p (@PhysCompress.RootedTree.root.{u_1} V T)) (@List.nil.{u_1} V))
+  (hs :
+    ∀ (v : V),
+      @Ne.{u_1 + 1} V v (@PhysCompress.RootedTree.root.{u_1} V T) →
+        @Eq.{u_1 + 1} (List.{u_1} V) (p v) (@List.cons.{u_1} V v (p (@PhysCompress.RootedTree.parent.{u_1} V T v))))
+  (v : V), @Eq.{u_1 + 1} (List.{u_1} V) (p v) (@PhysCompress.RootedTree.path.{u_1} V T v) :=
+⋯
+'PhysCompress.RootedTree.path_unique' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.fixed_parent_iff.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) (v : V),
+  Iff (@Eq.{u_1 + 1} V (@PhysCompress.RootedTree.parent.{u_1} V T v) v)
+    (@Eq.{u_1 + 1} V v (@PhysCompress.RootedTree.root.{u_1} V T)) :=
+⋯
+'PhysCompress.RootedTree.fixed_parent_iff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.rank_lt_of_path_mem.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  (v e : V)
+  (he :
+    @Membership.mem.{u_1, u_1} V (List.{u_1} V) (@List.instMembership.{u_1} V)
+      (@PhysCompress.RootedTree.path.{u_1} V T v) e),
+  @LE.le.{0} Nat instLENat (@PhysCompress.RootedTree.rank.{u_1} V T e) (@PhysCompress.RootedTree.rank.{u_1} V T v) :=
+⋯
+'PhysCompress.RootedTree.rank_lt_of_path_mem' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.path_nodup.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) (v : V),
+  @List.Nodup.{u_1} V (@PhysCompress.RootedTree.path.{u_1} V T v) :=
+⋯
+'PhysCompress.RootedTree.path_nodup' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.reaches_root.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) (v : V),
+  @Exists.{1} Nat fun (n : Nat) =>
+    @Eq.{u_1 + 1} V (@Nat.iterate.{u_1 + 1} V (@PhysCompress.RootedTree.parent.{u_1} V T) n v)
+      (@PhysCompress.RootedTree.root.{u_1} V T) :=
+⋯
+'PhysCompress.RootedTree.reaches_root' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.parent_iterate_rank.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  (n : Nat) (v : V),
+  @LE.le.{0} Nat instLENat
+    (@PhysCompress.RootedTree.rank.{u_1} V T (@Nat.iterate.{u_1 + 1} V (@PhysCompress.RootedTree.parent.{u_1} V T) n v))
+    (@PhysCompress.RootedTree.rank.{u_1} V T v) :=
+⋯
+'PhysCompress.RootedTree.parent_iterate_rank' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.acyclic.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) (v : V)
+  (hv : @Ne.{u_1 + 1} V v (@PhysCompress.RootedTree.root.{u_1} V T)) (n : Nat),
+  @Ne.{u_1 + 1} V
+    (@Nat.iterate.{u_1 + 1} V (@PhysCompress.RootedTree.parent.{u_1} V T)
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+      v)
+    v :=
+⋯
+'PhysCompress.RootedTree.acyclic' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.RootedTree.edges.{u_1} : {V : Type u_1} →
+  (T : PhysCompress.RootedTree.{u_1} V) → [DecidableEq.{u_1 + 1} V] → (v : V) → Finset.{u_1} V :=
+fun {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) [inst : DecidableEq.{u_1 + 1} V] (v : V) =>
+  @List.toFinset.{u_1} V inst (@PhysCompress.RootedTree.path.{u_1} V T v)
+def PhysCompress.RootedTree.residual.{u_1} : {V : Type u_1} →
+  (T : PhysCompress.RootedTree.{u_1} V) → (nominal : V → Real) → (v : V) → Real :=
+fun {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) (nominal : V → Real) (v : V) =>
+  @HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (nominal v)
+    (nominal (@PhysCompress.RootedTree.parent.{u_1} V T v))
+def PhysCompress.RootedTree.restore.{u_1} : {V : Type u_1} →
+  (T : PhysCompress.RootedTree.{u_1} V) →
+    [DecidableEq.{u_1 + 1} V] → (rootValue : Real) → (res : V → Real) → (v : V) → Real :=
+fun {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) [inst : DecidableEq.{u_1 + 1} V] (rootValue : Real)
+    (res : V → Real) (v : V) =>
+  @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) rootValue
+    (@Finset.sum.{u_1, 0} V Real Real.instAddCommMonoid (@PhysCompress.RootedTree.edges.{u_1} V T inst v) fun (e : V) =>
+      res e)
+theorem PhysCompress.RootedTree.edges_step.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  [inst : DecidableEq.{u_1 + 1} V] (v : V) (hv : @Ne.{u_1 + 1} V v (@PhysCompress.RootedTree.root.{u_1} V T)),
+  And
+    (@Eq.{u_1 + 1} (Finset.{u_1} V) (@PhysCompress.RootedTree.edges.{u_1} V T inst v)
+      (@Insert.insert.{u_1, u_1} V (Finset.{u_1} V) (@Finset.instInsert.{u_1} V inst) v
+        (@PhysCompress.RootedTree.edges.{u_1} V T inst (@PhysCompress.RootedTree.parent.{u_1} V T v))))
+    (Not
+      (@Membership.mem.{u_1, u_1} V (Finset.{u_1} V)
+        (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} V) V (@Finset.instSetLike.{u_1} V))
+        (@PhysCompress.RootedTree.edges.{u_1} V T inst (@PhysCompress.RootedTree.parent.{u_1} V T v)) v)) :=
+⋯
+'PhysCompress.RootedTree.edges_step' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.restore_nominal.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  [inst : DecidableEq.{u_1 + 1} V] (nominal : V → Real) (v : V),
+  @Eq.{1} Real
+    (@PhysCompress.RootedTree.restore.{u_1} V T inst (nominal (@PhysCompress.RootedTree.root.{u_1} V T))
+      (@PhysCompress.RootedTree.residual.{u_1} V T nominal) v)
+    (nominal v) :=
+⋯
+'PhysCompress.RootedTree.restore_nominal' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.coordinate_error.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  [inst : DecidableEq.{u_1 + 1} V] (nominal : V → Real) (rootError : Real) (err : V → Real) (v : V),
+  @Eq.{1} Real
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+      (@PhysCompress.RootedTree.restore.{u_1} V T inst
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (nominal (@PhysCompress.RootedTree.root.{u_1} V T)) rootError)
+        (fun (e : V) =>
+          @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+            (@PhysCompress.RootedTree.residual.{u_1} V T nominal e) (err e))
+        v)
+      (nominal v))
+    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) rootError
+      (@Finset.sum.{u_1, 0} V Real Real.instAddCommMonoid (@PhysCompress.RootedTree.edges.{u_1} V T inst v)
+        fun (e : V) => err e)) :=
+⋯
+'PhysCompress.RootedTree.coordinate_error' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+def PhysCompress.RootedTree.pathSign.{u_1} : {V : Type u_1} →
+  (T : PhysCompress.RootedTree.{u_1} V) → [DecidableEq.{u_1 + 1} V] → (i j e : V) → Real :=
+fun {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) [inst : DecidableEq.{u_1 + 1} V] (i j e : V) =>
+  @HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+    (@ite.{1} Real
+      (@Membership.mem.{u_1, u_1} V (Finset.{u_1} V)
+        (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} V) V (@Finset.instSetLike.{u_1} V))
+        (@PhysCompress.RootedTree.edges.{u_1} V T inst i) e)
+      (@Finset.decidableMem.{u_1} V inst e (@PhysCompress.RootedTree.edges.{u_1} V T inst i))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+    (@ite.{1} Real
+      (@Membership.mem.{u_1, u_1} V (Finset.{u_1} V)
+        (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} V) V (@Finset.instSetLike.{u_1} V))
+        (@PhysCompress.RootedTree.edges.{u_1} V T inst j) e)
+      (@Finset.decidableMem.{u_1} V inst e (@PhysCompress.RootedTree.edges.{u_1} V T inst j))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+def PhysCompress.RootedTree.pathError.{u_1} : {V : Type u_1} →
+  (T : PhysCompress.RootedTree.{u_1} V) →
+    [DecidableEq.{u_1 + 1} V] → [Fintype.{u_1} V] → (i j : V) → (err : V → Real) → Real :=
+fun {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V) [inst : DecidableEq.{u_1 + 1} V] [inst_1 : Fintype.{u_1} V]
+    (i j : V) (err : V → Real) =>
+  @Finset.sum.{u_1, 0} V Real Real.instAddCommMonoid (@Finset.univ.{u_1} V inst_1) fun (e : V) =>
+    @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+      (@PhysCompress.RootedTree.pathSign.{u_1} V T inst i j e) (err e)
+theorem PhysCompress.RootedTree.pathSign_shared.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  [inst : DecidableEq.{u_1 + 1} V] (i j e : V)
+  (hi :
+    @Membership.mem.{u_1, u_1} V (Finset.{u_1} V)
+      (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} V) V (@Finset.instSetLike.{u_1} V))
+      (@PhysCompress.RootedTree.edges.{u_1} V T inst i) e)
+  (hj :
+    @Membership.mem.{u_1, u_1} V (Finset.{u_1} V)
+      (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} V) V (@Finset.instSetLike.{u_1} V))
+      (@PhysCompress.RootedTree.edges.{u_1} V T inst j) e),
+  @Eq.{1} Real (@PhysCompress.RootedTree.pathSign.{u_1} V T inst i j e)
+    (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) :=
+⋯
+'PhysCompress.RootedTree.pathSign_shared' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.pathSign_sq.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  [inst : DecidableEq.{u_1 + 1} V] (i j e : V),
+  @Eq.{1} Real
+    (@HPow.hPow.{0, 0, 0} Real Nat Real
+      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+      (@PhysCompress.RootedTree.pathSign.{u_1} V T inst i j e)
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.RootedTree.pathSign.{u_1} V T inst i j e)) :=
+⋯
+'PhysCompress.RootedTree.pathSign_sq' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.pathSign_abs_le.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  [inst : DecidableEq.{u_1 + 1} V] (i j e : V),
+  @LE.le.{0} Real Real.instLE
+    (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.RootedTree.pathSign.{u_1} V T inst i j e))
+    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) :=
+⋯
+'PhysCompress.RootedTree.pathSign_abs_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.pathSign_support.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  [inst : DecidableEq.{u_1 + 1} V] (i j e : V),
+  @Eq.{1} Real (@abs.{0} Real Real.lattice Real.instAddGroup (@PhysCompress.RootedTree.pathSign.{u_1} V T inst i j e))
+    (@ite.{1} Real
+      (@Membership.mem.{u_1, u_1} V (Finset.{u_1} V)
+        (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} V) V (@Finset.instSetLike.{u_1} V))
+        (@Union.union.{u_1} (Finset.{u_1} V) (@Finset.instUnion.{u_1} V inst)
+          (@SDiff.sdiff.{u_1} (Finset.{u_1} V) (@Finset.instSDiff.{u_1} V inst)
+            (@PhysCompress.RootedTree.edges.{u_1} V T inst i) (@PhysCompress.RootedTree.edges.{u_1} V T inst j))
+          (@SDiff.sdiff.{u_1} (Finset.{u_1} V) (@Finset.instSDiff.{u_1} V inst)
+            (@PhysCompress.RootedTree.edges.{u_1} V T inst j) (@PhysCompress.RootedTree.edges.{u_1} V T inst i)))
+        e)
+      (@Finset.decidableMem.{u_1} V inst e
+        (@Union.union.{u_1} (Finset.{u_1} V) (@Finset.instUnion.{u_1} V inst)
+          (@SDiff.sdiff.{u_1} (Finset.{u_1} V) (@Finset.instSDiff.{u_1} V inst)
+            (@PhysCompress.RootedTree.edges.{u_1} V T inst i) (@PhysCompress.RootedTree.edges.{u_1} V T inst j))
+          (@SDiff.sdiff.{u_1} (Finset.{u_1} V) (@Finset.instSDiff.{u_1} V inst)
+            (@PhysCompress.RootedTree.edges.{u_1} V T inst j) (@PhysCompress.RootedTree.edges.{u_1} V T inst i))))
+      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+      (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))) :=
+⋯
+'PhysCompress.RootedTree.pathSign_support' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+theorem PhysCompress.RootedTree.pair_error.{u_1} : ∀ {V : Type u_1} (T : PhysCompress.RootedTree.{u_1} V)
+  [inst : DecidableEq.{u_1 + 1} V] [inst_1 : Fintype.{u_1} V] (nominal : V → Real) (rootError : Real) (err : V → Real)
+  (i j : V),
+  have z : (v : V) → Real :=
+    @PhysCompress.RootedTree.restore.{u_1} V T inst
+      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (nominal (@PhysCompress.RootedTree.root.{u_1} V T)) rootError)
+      fun (e : V) =>
+      @HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+        (@PhysCompress.RootedTree.residual.{u_1} V T nominal e) (err e);
+  @Eq.{1} Real
+    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (z i) (z j))
+      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (nominal i) (nominal j)))
+    (@PhysCompress.RootedTree.pathError.{u_1} V T inst inst_1 i j err) :=
+⋯
+'PhysCompress.RootedTree.pair_error' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

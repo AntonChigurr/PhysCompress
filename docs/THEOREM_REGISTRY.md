@@ -1,5 +1,9 @@
 # PhysCompress theorem registry
 
+## E2.1 correlated geometry
+
+The 60 named declarations are verified in the pinned build. The main physical statement is `PhysCompress.TreeEvent.event_robust_iff`, the exact coordinate image is `PhysCompress.RootedTree.coordinate_image`, and the fixed-tree convexity result is `PhysCompress.TreeEvent.fixedTreeFeasible_convex`. [Complete statements and axioms](E2_1_THEOREM_STATEMENTS.txt) · [Semantic audit](E2_1_SEMANTIC_AUDIT.md) · [Direct dependencies](E2_1_PROOF_DEPENDENCIES.txt)
+
 ## M7.4 global optimality and sparse certificates
 
 The [elaborated export](M7_4_THEOREM_STATEMENTS.txt), [semantic audit](M7_4_SEMANTIC_AUDIT.md), [dependency inventory](M7_4_PROOF_DEPENDENCIES.md), and [build log](M7_4_BUILD.log) give exact statements and results. Identifiers below are in `PhysCompress`.

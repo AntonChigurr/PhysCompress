@@ -6,6 +6,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "3e43d65b70d10e38e088366adf0989ef35f06061"
+E21_BASE = "94163ec5cfdbfa56c701b159a7d09b82674c51f0"
 EXPECTED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 AUDIT = "PhysCompress/Audit.lean"
 ROOT_MODULE = "PhysCompress.lean"
@@ -29,16 +30,22 @@ def require(condition, message):
 
 
 def source_declarations(text):
-    namespace = re.search(r"^namespace (\S+)", text, re.M)
-    for kind, name in re.findall(r"^(theorem|lemma|def|structure|abbrev) ([\w.]+)", text, re.M):
-        require(namespace is not None, f"Missing namespace for {name}")
-        yield kind, f"{namespace[1]}.{name}"
+    namespaces = []
+    for line in text.splitlines():
+        if match := re.fullmatch(r"namespace (\S+)", line):
+            namespaces.append(match[1])
+        elif namespaces and line == f"end {namespaces[-1]}":
+            namespaces.pop()
+        elif match := re.match(r"^(?:noncomputable )?(theorem|lemma|def|structure|abbrev) ([\w.]+)", line):
+            require(namespaces, f"Missing namespace for {match[2]}")
+            yield match[1], ".".join([*namespaces, match[2]])
 
 
 def main():
     parser = ArgumentParser()
     parser.add_argument("build_log", type=Path)
     parser.add_argument("--export", action="store_true")
+    parser.add_argument("--export-e21", action="store_true")
     args = parser.parse_args()
     paths = git("ls-files", "--cached", "--others", "--exclude-standard", "--", "*.lean").splitlines()
     sources = {path: (ROOT / path).read_text(encoding="utf-8") for path in paths}
@@ -76,15 +83,45 @@ def main():
                 f"Unexpected axiom for {name}: {deps}")
     audited = {name for _, name, _ in entries}
     require(baseline <= audited, "Missing baseline theorem from environment audit")
+    e21_base = {path: git("show", f"{E21_BASE}:{path}") for path in
+                git("ls-tree", "-r", "--name-only", E21_BASE).splitlines() if path.endswith(".lean")}
+    old_names = {name for source in e21_base.values() for kind, name in source_declarations(source)
+                 if kind in {"theorem", "lemma"}}
+    require(len(old_names) == 271 and old_names <= audited, "Expected all 271 E2.0 baseline theorems")
+    for path, content in e21_base.items():
+        if path != AUDIT:
+            require(sources.get(path) == content, f"E2.0 proof file changed: {path}")
 
     declarations = {name: kind for path, source in sources.items() if path not in original
                     for kind, name in source_declarations(source)}
     new_claims = {name for name, kind in declarations.items() if kind in {"theorem", "lemma"}}
     require(new_claims <= audited, f"Missing theorem reports: {sorted(new_claims - audited)}")
+    if args.export_e21:
+        current = {name: kind for path, source in sources.items() if path not in e21_base
+                   for kind, name in source_declarations(source)}
+        script = ROOT / ".lake" / "E21Statements.lean"
+        prints = ["import PhysCompress", "set_option pp.all true", "set_option pp.proofs false"]
+        for name, kind in current.items():
+            prints.append(f"#print {name}")
+            if kind in {"theorem", "lemma"}:
+                prints.append(f"#print axioms {name}")
+        script.write_text("\n".join(prints) + "\n", encoding="utf-8", newline="\n")
+        result = command("lake", "env", "lean", str(script))
+        (ROOT / "docs/E2_1_THEOREM_STATEMENTS.txt").write_text(result, encoding="utf-8", newline="\n")
+        deps = [line for line in output.splitlines() if line.startswith("info:") and "PHYS-DIRECT " in line]
+        claims = {name for name, kind in current.items() if kind in {"theorem", "lemma"}}
+        require(claims <= {line.split("PHYS-DIRECT ", 1)[1].split()[0] for line in deps},
+                "Missing direct proof dependency reports")
+        (ROOT / "docs/E2_1_PROOF_DEPENDENCIES.txt").write_text(
+            "\n".join(line.split("PHYS-DIRECT ", 1)[1] for line in deps) + "\n", encoding="utf-8", newline="\n")
+        print(f"{len(old_names)} E2.0 baseline named theorems, {len(claims)} E2.1 named theorems.")
     if args.export:
         export = ROOT / ".lake" / "M74Statements.lean"
         commands = ["import PhysCompress", "set_option pp.all true", "set_option pp.proofs false"]
+        historical = {name for source in e21_base.values() for _, name in source_declarations(source)}
         for name, kind in declarations.items():
+            if name not in historical:
+                continue
             commands.append(f"#print {name}")
             if kind in {"theorem", "lemma"}:
                 commands.append(f"set_option pp.proofs true in\n#check @{name}")

@@ -36,8 +36,9 @@ def _offenders(event, restored, g):
 
 
 class Context:
-    def __init__(self,event,guarantee,local,shared,tree):
+    def __init__(self,event,guarantee,local,shared,tree,compact=False):
         self.event,self.g,self.local=event,guarantee,local
+        self.compact=compact
         self.vertices,self.groups=directions(event,shared)
         self.parents=mst(self.vertices) if tree else None
         self.residuals=angular_residuals(self.vertices,self.parents)
@@ -57,7 +58,7 @@ class Context:
 
     def encode(self,widths):
         return record(self.event,self.vertices,self.groups,self.parents,self.residuals,
-                      self.exponents,widths,self.local)
+                      self.exponents,widths,self.local,compact=self.compact)
 
     def uniform_plans(self):
         energy=min(MAX_BITS,max(0,math.ceil(math.log2(24/min(

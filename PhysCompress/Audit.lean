@@ -34,6 +34,13 @@ import all PhysCompress.ConstraintScreening
 import all PhysCompress.Irredundancy
 public import PhysCompress.OptimalityWitnesses
 import all PhysCompress.OptimalityWitnesses
+import all PhysCompress.TreeGeometry
+import all PhysCompress.PathExtrema
+import all PhysCompress.CorrelatedCertificate
+import all PhysCompress.SharedDirections
+import all PhysCompress.CorrelatedConvexity
+import all PhysCompress.CorrelatedWitnesses
+public import PhysCompress.CorrelatedWitnesses
 meta import Lean
 
 open Lean Elab Command in
@@ -59,6 +66,12 @@ run_cmd do
     unless dependencies.all (fun n => n == `propext || n == `Classical.choice || n == `Quot.sound) do
       throwError "unexpected kernel dependency for {name}: {dependencies}"
     logInfo m!"PHYS-THEOREM {owner} {name} [{String.intercalate ", " (dependencies.toList.map Name.toString)}]"
+    if owner == `PhysCompress.TreeGeometry || owner == `PhysCompress.PathExtrema ||
+      owner == `PhysCompress.CorrelatedCertificate || owner == `PhysCompress.SharedDirections ||
+      owner == `PhysCompress.CorrelatedConvexity || owner == `PhysCompress.CorrelatedWitnesses then
+      if let some info := env.find? name then
+        let refs := info.getUsedConstantsAsSet.toArray.filter fun n => (env.find? n).any (·.isTheorem)
+        logInfo m!"PHYS-DIRECT {name} {String.intercalate ", " ((refs.qsort Name.quickLt).toList.map Name.toString)}"
 
 #print axioms PhysCompress.minkowski_signature
 #print axioms PhysCompress.lightCone_coordinates

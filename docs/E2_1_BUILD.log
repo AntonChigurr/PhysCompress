@@ -1,0 +1,838 @@
+✔ [6628/6644] Built PhysCompress.TreeGeometry (8.6s)
+✔ [6630/6644] Built PhysCompress.PathExtrema (2.2s)
+✔ [6632/6644] Built PhysCompress.CorrelatedCertificate (2.4s)
+✔ [6634/6644] Built PhysCompress.SharedDirections (2.0s)
+✔ [6636/6644] Built PhysCompress.CorrelatedConvexity (2.3s)
+✔ [6638/6644] Built PhysCompress.CorrelatedWitnesses (2.4s)
+ℹ [6640/6644] Built PhysCompress.Audit (6.8s)
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.Geometry
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.Certificates
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.NonVacuity
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.ExactScalarExtrema
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.Perturbations
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.MasslessExtrema
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.RobustCertificate
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.ExponentialExtrema
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.MassiveExtrema
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.ExtremaWitnesses
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.LogSumExp
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.ConvexAllocation
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.EventOptimization
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.Existence
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.BitBudget
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.MassiveConvexity
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.MassiveGuarantee
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.ConvexityWitnesses
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.StrictConvexity
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.OptimizationConstraints
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.UniqueOptimum
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.Gradients
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.MultiplierSeparation
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.KKT
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.Duality
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.OptimalityGap
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.ConicCaratheodory
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.SparseCertificate
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.ConstraintScreening
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.Irredundancy
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.OptimalityWitnesses
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.TreeGeometry
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.PathExtrema
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.CorrelatedCertificate
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.SharedDirections
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.CorrelatedConvexity
+info: PhysCompress/Audit.lean:47:0: PHYS-MODULE PhysCompress.CorrelatedWitnesses
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.LogSumExp PhysCompress.blend_const [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.allocateMixed.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening _private.PhysCompress.ConstraintScreening.0.PhysCompress.geometric_screen._simp_1_4 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_three_collinear [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_three_collinear PhysCompress.TreeEvent.shared_pair_zero
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.RootedTree.pathError.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathError.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.ordered_budget [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.KKTCertificate.complementary [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_cap_violation [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_cap_violation PhysCompress.witnessTree._proof_3, Finset.mem_singleton._simp_1, PhysCompress.RootedTree.coordinate_error, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.optimizerLower.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixedCornerLog.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses _private.PhysCompress.ExtremaWitnesses.0.PhysCompress.ExtremaWitnesses.all_positive_radii._simp_1_4 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.chart_inverse_example [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityGap PhysCompress.pairOnly.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.criterion_formula [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.criterion_formula
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Existence PhysCompress.log_superlevel_compact [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityGap PhysCompress.box_linear_bound [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.pair_extrema [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pair_extrema PhysCompress.TreeEvent.backward_simulation, PhysCompress.TreeEvent.forward_simulation, PhysCompress.null_attainment, PhysCompress.RootedTree.pathRadius_nonneg, PhysCompress.null_bounds
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeLogs.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeRadius._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.finite_sum_mixed [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.collinear.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.logRadii.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.logRadii.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.EventOptimization PhysCompress.allocated_criterion_mono [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.null_error_dominance [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.modelBit._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.collinear_changed [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.scalar_boundary_witnesses [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.active_gradient_values [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema _private.PhysCompress.MassiveExtrema.0.PhysCompress.massive_pair_formula._simp_1_6 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_domain_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.LogSumExp PhysCompress.exp_sum_pos [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.modelBit_nonneg [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.pathSign_shared [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathSign_shared
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.accepted_all_subsets [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.naive_cross_exceeds [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MultiplierSeparation PhysCompress.coordinate_linear_eval [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.invariantMassSq_expansion [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.dot_sub_left [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.coordinateLog_radius [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.coordinateLog_radius
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.massive_coeff_signs [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.angularWeight.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_3
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.coordinateLog_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.coordinateLog_convex PhysCompress.TreeEvent.selectedRadius_convex, _private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.coordinateLog_convex._simp_1_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_reference_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening PhysCompress.geometric_upper_bound [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.null_reference_formula [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients _private.PhysCompress.Gradients.0.PhysCompress.dot_unit_right._simp_1_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.witness_scale_pos [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.mixed_triple_error [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probe_valid [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.pair_error [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pair_error PhysCompress.RootedTree.coordinate_error, _private.PhysCompress.TreeGeometry.0.PhysCompress.RootedTree.pair_error._simp_1_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.naive_pair_values [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.pathWeight.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pathWeight.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.caps_redundant [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.caps_redundant PhysCompress.RootedTree.coordinate_cap
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimizationConstraints PhysCompress.pairF_comm [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_admissible [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_admissible Std.le_refl._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2, PhysCompress.witness_branch_attained
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Existence PhysCompress.log_global_maximizer [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.edges_step [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.edges_step List.mem_toFinset._simp_1, PhysCompress.RootedTree.path_nodup, PhysCompress.RootedTree.path_step
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.massiveB.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema _private.PhysCompress.MassiveExtrema.0.PhysCompress.massive_pair_formula._simp_1_4 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveGuarantee PhysCompress.mixed_old_implies_improved [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.expCurve.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.axis_square_exp_sum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.edges.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.edges.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.angular_attained [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.angular_attained PhysCompress.square_interval_min, PhysCompress.RootedTree.pathRadius_nonneg, PhysCompress.square_interval_max, PhysCompress.RootedTree.axes_image
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Existence PhysCompress.angularPolynomial.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SharedDirections PhysCompress.TreeEvent.shared_energy_independent [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.shared_energy_independent PhysCompress.RootedTree.restore.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.nullMinimum.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.witness_scale_cap [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Existence PhysCompress.log_objective_continuous [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.rank_lt_of_path_mem [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.rank_lt_of_path_mem PhysCompress.RootedTree.path_root, List.not_mem_nil._simp_1, PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.path_step
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeRadii.mk.inj [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeRadii.mk.inj
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.logRadiusEquiv._proof_2 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.dot_smul_left [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_5 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_5
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.FutureCausal.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.two_square_log_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.two_square_log_convex PhysCompress.PreservesBlend.add, PhysCompress.finite_log_sum_exp_convex
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.angularLoss.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.pathWeight.eq_2 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pathWeight.eq_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.pair_robust_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pair_robust_iff PhysCompress.TreeEvent.backward_simulation, PhysCompress.TreeEvent.pair_reference, PhysCompress.TreeEvent.forward_simulation, PhysCompress.null_robust_iff, PhysCompress.RootedTree.pathRadius_nonneg, PhysCompress.TreeEvent.criterion.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.signed_box_image [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.signed_box_image
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.relative_error_all_subsets [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixedImproved.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimizationConstraints PhysCompress.constraint_strict_point [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityGap PhysCompress.certified_objective_gap [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.fixed_parent_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.fixed_parent_iff PhysCompress.RootedTree.parent_root, lt_self_iff_false._simp_1, PhysCompress.RootedTree.decreases
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeRadius._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.RobustCertificate PhysCompress.null_zero_reference_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.correctedX.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.correctedX.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.signedAllowance.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_corner_log_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveGuarantee PhysCompress.mixed_improved_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SharedDirections PhysCompress.TreeEvent.shared_vertex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.shared_vertex
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.coordinate_image [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.coordinate_image PhysCompress.signed_box_image, Std.le_refl._simp_1, zero_le_one._simp_1, PhysCompress.RootedTree.coordinate_error, _private.PhysCompress.PathExtrema.0.PhysCompress.RootedTree.coordinate_image._simp_1_1, PhysCompress.RootedTree.coordinate_bound
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessRadii.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessRadii.eq_1 PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.pathSign_abs_le [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathSign_abs_le Std.le_refl._simp_1, zero_le_one._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.EventOptimization PhysCompress.LogFeasible.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.pathRate.eq_2 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pathRate.eq_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.allocate_valid [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.fullProbe.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.original.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.original.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation _private.PhysCompress.ConvexAllocation.0.PhysCompress.angular_weight_nonneg._simp_1_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.nullPairSq.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.path_root []
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.path_root
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.selectedRadius_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.selectedRadius_convex PhysCompress.PreservesBlend.exp_convex
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.constraintGradient.eq_2 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probe._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.rounding_preserves [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.massiveWitness.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.backward_simulation [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.backward_simulation PhysCompress.TreeEvent.pair_simulation, PhysCompress.RootedTree.axes_image
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.LogSumExp PhysCompress.PreservesBlend.mul_const [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.blend_coordinate [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.rounded_logs_le [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum _private.PhysCompress.UniqueOptimum.0.PhysCompress.objective_bump._simp_1_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening _private.PhysCompress.ConstraintScreening.0.PhysCompress.geometric_screen._simp_1_6 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_rejected [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_rejected PhysCompress.witnessTree._proof_5, PhysCompress.witnessTree._proof_3, PhysCompress.witnessTree._proof_2, Finset.mem_singleton._simp_1, zero_ne_one._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessTree._proof_4, PhysCompress.witnessTree._proof_1, PhysCompress.witnessRadii._proof_2, Finset.mem_insert._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probeEvent.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SparseCertificate PhysCompress.sparse_kkt_certificate [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Existence PhysCompress.uniform_pair_limit [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.crossPairs.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.mixed_accepts [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.StrictConvexity _private.PhysCompress.StrictConvexity.0.PhysCompress.finite_log_sum_exp_strict._simp_1_2 [propext, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema PhysCompress.clipped_stationary_minimum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SharedDirections PhysCompress.TreeEvent.correctedY.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.correctedY.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Irredundancy PhysCompress.selectedRadius.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.irredundant_pair_witness [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.minkowski_nonneg [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.collinear_zero_tolerance [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.pairF_robust [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening PhysCompress.screened_feasible_eq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.RootedTree.coordinateRadius.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.coordinateRadius.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massiveEnergy.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessTree._proof_5 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessTree._proof_5 PhysCompress.witnessTree._proof_3
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.parent_root []
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.parent_root
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityGap PhysCompress.optimizer_box [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MultiplierSeparation PhysCompress.separated_boundary_nonnegative [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.modelBit_formula [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.massiveMaximum.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.logRadiusEquiv._proof_4 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.NominalParticle.mk.inj [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityGap PhysCompress.certified_model_gap [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.massive_corners_strictly_above_minimum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.KKTCertificate.primal [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.angular_order [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.rounding_strict_error [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.large.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.mk.sizeOf_spec []
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.mk.sizeOf_spec
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.pathSign_sq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathSign_sq
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.fixedTreeFeasible_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.fixedTreeFeasible_convex PhysCompress.TreeEvent.coordinateLog_convex, PhysCompress.TreeEvent.selectedRadius_convex, PhysCompress.TreeEvent.logPair_convex, _private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.fixedTreeFeasible_convex._simp_1_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExactScalarExtrema PhysCompress.interval_difference [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.cornerMaximum.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.LogSumExp PhysCompress.PreservesBlend.add [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.StrictConvexity _private.PhysCompress.StrictConvexity.0.PhysCompress.finite_log_sum_exp_strict._simp_1_1 []
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.small.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.angular_rate_affine [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.axisEvent.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.endpoint.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.endpoint.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.pair_reference [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pair_reference PhysCompress.reconstruct_null_unchanged, PhysCompress.nullPairSq._proof_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.smaller._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.mixedOld.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.EventOptimization PhysCompress.separation_pos_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.selectedRadius.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.selectedRadius.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.NullCriterion.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.allocationDot.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimizationConstraints PhysCompress.constraint_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.correctedY.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.correctedY.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.gram.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.exists_unique_model_bit_allocation [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Duality PhysCompress.weak_duality [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening _private.PhysCompress.ConstraintScreening.0.PhysCompress.geometric_screen._simp_1_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.mk.inj [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.mk.inj
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.cap_optimizer [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_corner_dominates [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.naive_triple_rejected [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.radiusSign.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimizationConstraints PhysCompress.feasible_iff_constraints [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Irredundancy PhysCompress.selectedRadius._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.acyclic [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.acyclic PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.parent_iterate_rank
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_shared_edge_cancels [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_shared_edge_cancels PhysCompress.RootedTree.pathSign_shared, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.budget_order_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.coincident_excludes_positive_logs [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.massive_pair_identity [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.minkowski_signature [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.lagrangianGradient.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.logPair_criterion [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.logPair_criterion PhysCompress.RootedTree.pathRadius_nonneg, PhysCompress.TreeEvent.selectedRadius_nonneg, PhysCompress.reference_angular_formula
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.restEvent.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.coordinate_attained [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.coordinate_attained PhysCompress.RootedTree.coordinate_error
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.exp_weighted_dominance [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.angular_dominance [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_physical_extrema [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Irredundancy PhysCompress.selectedRadius.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry _private.PhysCompress.Geometry.0.PhysCompress.lightCone_inverse._simp_1_6 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.FourMomentum.mk.sizeOf_spec [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_independent_box_insufficient [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_independent_box_insufficient PhysCompress.witnessTree._proof_5, PhysCompress.witnessTree._proof_3, PhysCompress.witnessTree._proof_2, Finset.mem_singleton._simp_1, PhysCompress.witness_one_percent, zero_ne_one._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessTree._proof_4, PhysCompress.witnessTree._proof_1, PhysCompress.witnessRadii._proof_2, Finset.mem_insert._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.axisRate.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.original_distinct [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessErrors.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessErrors.eq_1 PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExactScalarExtrema PhysCompress.square_extrema_dominance [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening _private.PhysCompress.ConstraintScreening.0.PhysCompress.geometric_screen._simp_1_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.RobustCertificate PhysCompress.null_pair_bound_iff_gram [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeRadii.mk.injEq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeRadii.mk.injEq PhysCompress.TreeRadii.mk.inj
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening _private.PhysCompress.ConstraintScreening.0.PhysCompress.geometric_screen._simp_1_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.near_collinear_massive [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_actual_pair [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_actual_pair PhysCompress.witness_admissible, PhysCompress.TreeEvent.pair_robust_iff, zero_lt_one._simp_1, PhysCompress.witness_one_percent, PhysCompress.witness_nonnegative, Nat.ofNat_pos._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.boundaryRay_future_massless [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeLogs._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_4 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_4
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.rejected_subset [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.coordinateRadius.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.coordinateRadius.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.pathSign_support [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathSign_support Finset.mem_union._simp_1, Finset.mem_sdiff._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Existence PhysCompress.separation.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum _private.PhysCompress.UniqueOptimum.0.PhysCompress.logObjective_blend._simp_1_2 [propext, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening PhysCompress.geometric_distance_threshold [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.fullAnchor.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeErrors.mk.sizeOf_spec [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeErrors.mk.sizeOf_spec
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.logPair_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.logPair_convex PhysCompress.TreeEvent.selectedRadius_convex, PhysCompress.TreeEvent.path_square_convex
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.firstPair.eq_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.totalMomentum.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveGuarantee PhysCompress.square_angular_loss [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.near.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.lagrangianGradient.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.witness_log_two_pos [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.gram_nonneg [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.small._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.massless_pair_identity [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.Perturbation.mk.inj [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pairX.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.log_maximizer_unique [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.optimal_zero_gap [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.StrictConvexity PhysCompress.finite_log_sum_exp_strict_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.reconstructed.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.reconstructed.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.scale._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.zero_chart_nonzero_mass_fails [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.allowance.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.active_radius_pos [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.constraintGradient.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeQ._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.RobustCertificate PhysCompress.extend_pair_perturbation [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.proxy.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.proxy.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.FourMomentum.mk.inj [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SharedDirections PhysCompress.TreeEvent.shared_criterion [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.shared_criterion Std.le_refl._simp_1, OfNat.ofNat_ne_zero._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveGuarantee PhysCompress.mixed_angular_loss_bound [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_lower_boundary_dominates [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.pairQ.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.pathSign.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathSign.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.RobustCertificate PhysCompress.event_robust_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.angular_attainment [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.event.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.forward_simulation [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.forward_simulation Std.le_refl._simp_1, PhysCompress.TreeEvent.pair_simulation, PhysCompress.RootedTree.path_image
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.massless_pair_constraints_necessary [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeErrors.mk.injEq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeErrors.mk.injEq PhysCompress.TreeErrors.mk.inj
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.reconstruct_null_unchanged [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pair_gradient_local [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.NominalParticle.mk.injEq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_pair_formula [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.restore.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.restore.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.pathWeight.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pathWeight.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.mk.inj []
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.mk.inj
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.exists_unique_model_minimizer [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_upper_angular [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probe_accepted_and_rejected [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MultiplierSeparation PhysCompress.nonnegative_separator_coefficient [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.axial.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.RootedTree.pathRadius.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathRadius.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessTree._proof_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessTree._proof_3
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probe_exact_attainment [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.pair._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pair._proof_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.reconstructNull.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.small_energy_exponential [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.NominalParticle.mk.sizeOf_spec [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.restore.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.restore.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_corners_exact [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema _private.PhysCompress.MassiveExtrema.0.PhysCompress.massive_pair_formula._simp_1_10 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessTree._proof_2 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessTree._proof_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.massive_strict_witness [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.KKTCertificate.stationary [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pairGradient.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.exists_unique_physical_maximizer [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_log_iff_corner [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.rejected_pairwise [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.massive_coordinates [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.dot_add_left [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.naive_individual_shells [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.Perturbation.mk.sizeOf_spec [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityGap PhysCompress.gapUpper.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.signedBudgetEvent.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_lower_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema PhysCompress.exp_curve_endpoint [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.coincident.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.massive_noncorner_minimum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.constraint_supporting [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.integerLogs_modelBit [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.active_physical_optimizer [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_one_percent [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_one_percent PhysCompress.witnessTree._proof_5, PhysCompress.witnessTree._proof_3, PhysCompress.witnessTree._proof_2, Finset.mem_singleton._simp_1, zero_ne_one._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessTree._proof_4, PhysCompress.witnessTree._proof_1, PhysCompress.witnessRadii._proof_2, Finset.mem_insert._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.large_not_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry _private.PhysCompress.Geometry.0.PhysCompress.lightCone_inverse._simp_1_4 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pairX._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConicCaratheodory PhysCompress.conic_caratheodory_finite [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.angular_weight_positive [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_energy_curve_bottom [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.pair.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pair.eq_1 PhysCompress.TreeEvent.pair._proof_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_objective_concave [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pair_gradient_unrelated [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.accepted_pairwise [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.ChartParticle.mk.inj [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.EventOptimization PhysCompress.log_feasible_downward [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_nonnegative [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_nonnegative Std.le_refl._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity _private.PhysCompress.MassiveConvexity.0.PhysCompress.mixed_corners_exact._simp_1_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.witness_exp_four [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConicCaratheodory _private.PhysCompress.ConicCaratheodory.0.PhysCompress.conic_caratheodory_finite._simp_1_1 [propext, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.dot_sum_left [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.minkowski.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.invariantMassSq.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.all_positive_radii [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.LogSumExp PhysCompress.finite_log_sum_exp_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Irredundancy PhysCompress.selectedRadius._proof_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExactScalarExtrema PhysCompress.square_interval_bounds [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pairGradient.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.axial_massive_formula [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.collinear_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.dot_unit_left [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.roundedBits_interval [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.negative_tolerance_fails [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.RobustCertificate PhysCompress.null_robust_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.path_nodup [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.path_nodup PhysCompress.RootedTree.rank_lt_of_path_mem, PhysCompress.RootedTree.path_root, List.nodup_nil._simp_1, PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.path_step
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity _private.PhysCompress.NonVacuity.0.PhysCompress.NonVacuity.signed_budget_counterexample._simp_1_4 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probe_exact_values [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.objective_bump [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.massive_shells [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.reconstruct.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.EventOptimization PhysCompress.log_feasible_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.decreases []
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.decreases
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Irredundancy PhysCompress.worst_case_pair_irredundancy [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.null_pair_formula [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema PhysCompress.exp_curve_decreasing_step [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessTree.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessTree.eq_1 PhysCompress.witnessTree._proof_5, PhysCompress.witnessTree._proof_3, PhysCompress.witnessTree._proof_2, PhysCompress.witnessTree._proof_4, PhysCompress.witnessTree._proof_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.mk.sizeOf_spec [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.mk.sizeOf_spec
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.EventOptimization PhysCompress.log_feasible_closed [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.dot_sub_right [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.exact_collinearity [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.constraint_directional_derivative [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.StrictConvexity PhysCompress.finite_log_sum_exp_strict [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.dot_unit_right [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.coordinate_cap [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.coordinate_cap PhysCompress.RootedTree.coordinate_bound
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.reaches_root [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.reaches_root PhysCompress.RootedTree.decreases
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.coordinate_error [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.coordinate_error PhysCompress.RootedTree.restore_nominal
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.angularLower.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityGap PhysCompress.certified_rounding_gap [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Irredundancy PhysCompress.selected_radius_margins [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.collinear_zero_cross [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.parent_iterate_rank [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.parent_iterate_rank PhysCompress.RootedTree.parent_root, Std.le_refl._simp_1, PhysCompress.RootedTree.decreases
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.constraintValue.eq_2 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.small_feasible [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.angularLoss._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MultiplierSeparation PhysCompress.slater_multipliers [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.null_attainment [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.mixed_error_certificate [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.massiveWitness._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.ChartParticle.mk.sizeOf_spec [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SharedDirections PhysCompress.TreeEvent.shared_pair_zero [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.shared_pair_zero PhysCompress.massless_pair_identity, PhysCompress.TreeEvent.reconstructed.eq_1, PhysCompress.TreeEvent.pair._proof_1, PhysCompress.TreeEvent.pair.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.ordered_allowances [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.pairEvent.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.path_step []
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.path_step
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_corner_positive [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pairGradient._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.lowerShift.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.FourMomentum.mk.injEq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema PhysCompress.exp_curve_increasing_step [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.boundaryRay.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening _private.PhysCompress.ConstraintScreening.0.PhysCompress.geometric_screen._simp_1_7 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.lightCone_coordinates [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.LogSumExp _private.PhysCompress.LogSumExp.0.PhysCompress.finite_log_sum_exp_convex._simp_1_1 []
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.rounding_vs_integer_optimum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probe_event_robust [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema PhysCompress.exp_curve_difference [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema _private.PhysCompress.ExponentialExtrema.0.PhysCompress.exp_curve_difference._simp_1_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.angular_weight_nonneg [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry _private.PhysCompress.Geometry.0.PhysCompress.lightCone_inverse._simp_1_5 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimizationConstraints PhysCompress.constraint_continuous [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessRadii._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessRadii._proof_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.lagrangian_split [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.positive_pair_kkt [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massivePairSq.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExactScalarExtrema PhysCompress.square_interval_min [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.EventOptimization PhysCompress.log_feasible_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.momentum._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ChartParticle.Valid.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massivePairSq._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessTree._proof_4 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessTree._proof_4 PhysCompress.witnessTree._proof_3
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.massive_chart_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema _private.PhysCompress.PathExtrema.0.PhysCompress.RootedTree.coordinate_image._simp_1_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.PathExtrema.0.PhysCompress.RootedTree.coordinate_image._simp_1_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.concrete_log_physical_match [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.massless_shell [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry _private.PhysCompress.TreeGeometry.0.PhysCompress.RootedTree.pair_error._simp_1_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.TreeGeometry.0.PhysCompress.RootedTree.pair_error._simp_1_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessEvent.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessEvent.eq_1 PhysCompress.witnessTree._proof_3
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.signedAllowance._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.allocateMixed._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.collinear_positive_angular_fails [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.singleton_massless [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.pairF_criterion [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeMultipliers.eq_2 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.witness_positive_q [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.massiveK.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.distinct_feasible_midpoint [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.StrictConvexity PhysCompress.pairF_directional_strict [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.Perturbation.mk.injEq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.mass_shell [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.kkt_lagrangian_max [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.pair_simulation [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pair_simulation PhysCompress.RootedTree.pair_error, PhysCompress.massless_pair_identity, PhysCompress.TreeEvent.reconstructed.eq_1, PhysCompress.TreeEvent.pair._proof_1, PhysCompress.TreeEvent.pair.eq_1, PhysCompress.null_pair_formula
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.nullReference.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.unchanged.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessTree._proof_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessTree._proof_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.collinear._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.massive_strict_inclusion [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.lagrangian_dominates_feasible [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.continuous_optimum_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema _private.PhysCompress.MassiveExtrema.0.PhysCompress.massive_pair_formula._simp_1_7 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.signedAllowance._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.logRadiusEquiv._proof_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening PhysCompress.geometric_screen [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.nullMaximum.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeQ._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SparseCertificate PhysCompress.supported_objective_bound [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema _private.PhysCompress.MassiveExtrema.0.PhysCompress.massive_pair_formula._simp_1_3 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pair_supporting [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.massiveWitness._proof_4 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.pairF_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Duality PhysCompress.strong_duality [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeRadius._proof_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.axisWeight.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema PhysCompress.expArgmin._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_6 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_6
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.anchor.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.StrictConvexity PhysCompress.pairF_local_congr [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witnessRadii._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witnessRadii._proof_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry _private.PhysCompress.Geometry.0.PhysCompress.lightCone_inverse._simp_1_7 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.angular_exp_sum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.witness_separated [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.coordinateUnit.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.modelBit.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.ChartParticle.mk.injEq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.pathRadius_nonneg [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathRadius_nonneg
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.unchanged_admissible [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Irredundancy PhysCompress.selectedRadius._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_7 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_7
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.referenceAngular.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.angularRate.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.nullPairSq._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.upward_dominance [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.upward_dominance PhysCompress.null_error_dominance, PhysCompress.RootedTree.pathRadius_nonneg
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.constraintValue.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.path_image [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.path_image PhysCompress.signed_box_image, PhysCompress.RootedTree.pathSign_abs_le, PhysCompress.RootedTree.pathSign_sq
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.reconstruct_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.allowance._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.pair.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pair.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.mk.injEq [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.mk.injEq PhysCompress.RootedTree.mk.inj
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.lagrangian_supporting [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_corner_maximum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.nonoptimal_positive_gap [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.PathExtrema.0.PhysCompress.signed_box_image._simp_1_2
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.KKTCertificate.dual [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SparseCertificate PhysCompress.supported_optimum_unique [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.event.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_angular_monotone [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses _private.PhysCompress.OptimalityWitnesses.0.PhysCompress.OptimalityWitnesses.positive_pair_kkt._simp_1_5 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.allocate._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.logObjective_blend [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.StrictConvexity PhysCompress.pairQ_log_directional_strict [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.integerCost.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_branch_attained [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_branch_attained Std.le_refl._simp_1, PhysCompress.witnessTree._proof_3, Finset.mem_singleton._simp_1, zero_ne_one._simp_1, PhysCompress.witnessRadii._proof_1, PhysCompress.witnessRadii._proof_2, Finset.mem_insert._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.empty_subset [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema _private.PhysCompress.MassiveExtrema.0.PhysCompress.massive_pair_formula._simp_1_9 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity _private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.fixedTreeFeasible_convex._simp_1_1 []
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.fixedTreeFeasible_convex._simp_1_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExactScalarExtrema PhysCompress.square_interval_max [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.massive_identity_values [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.pairQ_pos [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.witness_log_four_eq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.modelBudget_formula [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pair_directional_derivative [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.kkt_necessary [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveGuarantee PhysCompress.mixed_lower_guarantee [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SharedDirections PhysCompress.RootedTree.pathRadius.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathRadius.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.firstPair._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.axisEvent._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema _private.PhysCompress.MasslessExtrema.0.PhysCompress.null_bounds._simp_1_3 []
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.angular_bounds [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.StrictConvexity PhysCompress.pairF.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.future_shell_parametrization [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.witness_exp_two [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.LogSumExp _private.PhysCompress.LogSumExp.0.PhysCompress.finite_log_sum_exp_convex._simp_1_2 [propext, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeRadii.mk.sizeOf_spec [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeRadii.mk.sizeOf_spec
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SharedDirections PhysCompress.TreeEvent.correctedX.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.correctedX.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.scale.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.restore_nominal [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.restore_nominal PhysCompress.RootedTree.edges_step, PhysCompress.RootedTree.path_root, PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.residual.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.invariantMassSq_gram [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_energy_curve_left [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.active_pair_log_zero [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.axis_exp_sum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.logRadiusEquiv._proof_3 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.momentum_futureCausal [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.active_radius_lower [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.selectedRadius_nonneg [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.selectedRadius_nonneg Std.le_refl._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.logObjective.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.RootedTree.pathSign.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.pathSign.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.allocation_line_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.naive_triple_values [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.invariantMassSq_pair [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.pathRate.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.pathRate.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.missing_shell_fails [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry _private.PhysCompress.Geometry.0.PhysCompress.lightCone_inverse._simp_1_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.allocate_reference [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeLogs._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.massless_pair_constraints_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry _private.PhysCompress.Geometry.0.PhysCompress.lightCone_inverse._simp_1_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.massive_loose_strict_gap [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.kkt_sufficient [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.allocationLine.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.small_positive_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.certified_rounding_witness [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.axisEvent._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema PhysCompress.expArgmin.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_root_cancels [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_root_cancels
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema _private.PhysCompress.MassiveExtrema.0.PhysCompress.massive_pair_formula._simp_1_5 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.criterion.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.criterion.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.massiveC.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.chart_boundaries [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.axial_massive_valid [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.lagrangian.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.proxy.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.proxy.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.massiveWitness._proof_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry _private.PhysCompress.Geometry.0.PhysCompress.lightCone_inverse._simp_1_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixed_improved_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.signed_budget_counterexample [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeRadius.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.mixed_zero_budget_fails [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probe_shifts [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.massiveReference.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveGuarantee PhysCompress.mixed_upper_physical_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Existence PhysCompress.log_strict_feasible [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.momentum.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.LogSumExp PhysCompress.PreservesBlend.exp_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeMultipliers.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.naive_every_pair [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening _private.PhysCompress.ConstraintScreening.0.PhysCompress.geometric_screen._simp_1_5 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.probe.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity _private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.coordinateLog_convex._simp_1_1 [propext, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT _private.PhysCompress.CorrelatedConvexity.0.PhysCompress.TreeEvent.coordinateLog_convex._simp_1_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.modelBudget.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.log_two_positive [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Certificates PhysCompress.massive_cross_constraints_sufficient [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.angularSq.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.witness_excess_exists [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.witness_excess_exists Mathlib.Tactic.Push.not_exists._simp_1, PhysCompress.TreeEvent.pair_robust_iff, PhysCompress.witness_rejected, Std.le_refl._simp_1, zero_lt_one._simp_1, zero_le_one._simp_1, not_lt._simp_1, PhysCompress.witness_nonnegative, Nat.ofNat_pos._simp_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.gapUpper.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema _private.PhysCompress.MassiveExtrema.0.PhysCompress.massive_pair_formula._simp_1_8 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeErrors.mk.inj [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeErrors.mk.inj
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Existence PhysCompress.uniform_pair_eventually_strict [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.pairQ_eq_angularUpper [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.constraintGradient.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.mk.injEq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.mk.injEq PhysCompress.TreeEvent.mk.inj
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.lightCone_inverse [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients _private.PhysCompress.Gradients.0.PhysCompress.dot_unit_left._simp_1_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexAllocation PhysCompress.pairQ_log_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.exact_mass_preservation [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.lagrangian_directional_derivative [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.massiveWitness._proof_2 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedCertificate PhysCompress.TreeEvent.event_robust_iff [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.event_robust_iff PhysCompress.TreeEvent.pair_robust_iff, PhysCompress.TreeEvent.pair._proof_1, PhysCompress.TreeEvent.pair.eq_1, PhysCompress.massless_shell, PhysCompress.massless_pair_constraints_iff
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.event_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.coordinate_bound [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.coordinate_bound PhysCompress.RootedTree.coordinate_error
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.PathExtrema PhysCompress.RootedTree.axes_image [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.axes_image PhysCompress.RootedTree.path_image
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixedCorner.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExponentialExtrema PhysCompress.exp_argmin_spec [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.residual.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.residual.eq_1
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.original_cross_positive [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.small_bit_interval [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.accepted_event_differs [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.SharedDirections PhysCompress.TreeEvent.distinct_directions_suffice [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.distinct_directions_suffice PhysCompress.TreeEvent.shared_criterion, PhysCompress.TreeEvent.event_robust_iff
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.integer_optimum_exists [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Geometry PhysCompress.massless.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeQ.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.exists_unique_log_maximizer [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveConvexity PhysCompress.mixedLowerLoss.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.firstPair._proof_1 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Gradients PhysCompress.pairY.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.axisEvent._proof_3 [propext]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.integer_budget_eq [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedWitnesses PhysCompress.RootedTree.mk.congr_simp []
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.mk.congr_simp
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.CorrelatedConvexity PhysCompress.TreeEvent.path_square_convex [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.TreeEvent.path_square_convex PhysCompress.blend_const, PhysCompress.two_square_log_convex, lt_self_iff_false._simp_1, OfNat.ofNat_ne_zero._simp_1, PhysCompress.reference_angular_formula
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveExtrema PhysCompress.massive_boundary_minimum [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.distant_pair_screened [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.active_pair_physical [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.KKT PhysCompress.lagrangian.congr_simp [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.UniqueOptimum PhysCompress.coordinateUnit.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MassiveGuarantee PhysCompress.lower_massive_energy_estimate [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConvexityWitnesses PhysCompress.ConvexityWitnesses.genuine_rounding [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ExtremaWitnesses PhysCompress.ExtremaWitnesses.upperShift.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.BitBudget PhysCompress.integerLogs.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.ConstraintScreening PhysCompress.cap_pair_redundant [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.angularUpper.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.EventOptimization PhysCompress.pairF_continuous [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.NonVacuity PhysCompress.NonVacuity.negative_diagonal_fails [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.TreeGeometry PhysCompress.RootedTree.path_unique [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-DIRECT PhysCompress.RootedTree.path_unique PhysCompress.RootedTree.path_root, PhysCompress.RootedTree.decreases, PhysCompress.RootedTree.path_step
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.OptimalityWitnesses PhysCompress.OptimalityWitnesses.activeCaps.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.ChartParticle.Admits.eq_1 [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.MasslessExtrema PhysCompress.null_bounds [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:47:0: PHYS-THEOREM PhysCompress.Perturbations PhysCompress.reference_angular_formula [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:76:0: 'PhysCompress.minkowski_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:77:0: 'PhysCompress.lightCone_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:78:0: 'PhysCompress.mass_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:79:0: 'PhysCompress.massless_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:80:0: 'PhysCompress.exact_mass_preservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:81:0: 'PhysCompress.momentum_futureCausal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:82:0: 'PhysCompress.lightCone_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:83:0: 'PhysCompress.future_shell_parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:84:0: 'PhysCompress.boundaryRay_future_massless' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:85:0: 'PhysCompress.minkowski_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:86:0: 'PhysCompress.massive_pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:87:0: 'PhysCompress.massless_pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:88:0: 'PhysCompress.invariantMassSq_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:89:0: 'PhysCompress.gram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:90:0: 'PhysCompress.invariantMassSq_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:91:0: 'PhysCompress.invariantMassSq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:92:0: 'PhysCompress.finite_sum_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:93:0: 'PhysCompress.relative_error_all_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:94:0: 'PhysCompress.massless_pair_constraints_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:95:0: 'PhysCompress.massless_pair_constraints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:96:0: 'PhysCompress.mixed_error_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:97:0: 'PhysCompress.massive_cross_constraints_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:99:0: 'PhysCompress.NonVacuity.event_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:100:0: 'PhysCompress.NonVacuity.original_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:101:0: 'PhysCompress.NonVacuity.original_cross_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:102:0: 'PhysCompress.NonVacuity.accepted_event_differs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:103:0: 'PhysCompress.NonVacuity.accepted_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:104:0: 'PhysCompress.NonVacuity.accepted_all_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:105:0: 'PhysCompress.NonVacuity.rejected_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:106:0: 'PhysCompress.NonVacuity.rejected_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:107:0: 'PhysCompress.NonVacuity.collinear_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:108:0: 'PhysCompress.NonVacuity.collinear_zero_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:109:0: 'PhysCompress.NonVacuity.collinear_changed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:110:0: 'PhysCompress.NonVacuity.collinear_zero_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:111:0: 'PhysCompress.NonVacuity.massive_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:112:0: 'PhysCompress.NonVacuity.massive_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:113:0: 'PhysCompress.NonVacuity.massive_identity_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:114:0: 'PhysCompress.NonVacuity.naive_individual_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:115:0: 'PhysCompress.NonVacuity.naive_pair_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:116:0: 'PhysCompress.NonVacuity.naive_every_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:117:0: 'PhysCompress.NonVacuity.naive_cross_exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:118:0: 'PhysCompress.NonVacuity.naive_triple_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:119:0: 'PhysCompress.NonVacuity.naive_triple_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:120:0: 'PhysCompress.NonVacuity.ordered_allowances' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:121:0: 'PhysCompress.NonVacuity.ordered_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:122:0: 'PhysCompress.NonVacuity.mixed_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:123:0: 'PhysCompress.NonVacuity.mixed_triple_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:124:0: 'PhysCompress.NonVacuity.mixed_zero_budget_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:125:0: 'PhysCompress.NonVacuity.missing_shell_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:126:0: 'PhysCompress.NonVacuity.signed_budget_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:127:0: 'PhysCompress.NonVacuity.negative_diagonal_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:128:0: 'PhysCompress.NonVacuity.negative_tolerance_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:129:0: 'PhysCompress.NonVacuity.massive_chart_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:130:0: 'PhysCompress.NonVacuity.empty_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:131:0: 'PhysCompress.NonVacuity.singleton_massless' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:132:0: 'PhysCompress.NonVacuity.chart_boundaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:133:0: 'PhysCompress.NonVacuity.chart_inverse_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysCompress/Audit.lean:134:0: 'PhysCompress.NonVacuity.zero_chart_nonzero_mass_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6642/6644] Built PhysCompress (2.0s)
+Build completed successfully (6644 jobs).

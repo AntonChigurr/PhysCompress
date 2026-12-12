@@ -104,7 +104,7 @@ def midpoint(k, center, s, w):
     return center+s*(Fraction(2*k+1, 1<<w)-1)
 
 
-def _field(axis, widths, values, escapes, exponents, local, domains):
+def _field(axis, widths, values, escapes, exponents, local, domains, shared_scale=False):
     width_data = _widths_encode(widths)
     exps, codes, code_widths = [], [], []
     lossless = bytearray()
@@ -117,15 +117,23 @@ def _field(axis, widths, values, escapes, exponents, local, domains):
         center = Fraction(domains.centers[axis]) if e == GLOBAL else Fraction(0)
         codes.append(code(v, center, scale(axis,e,domains), w))
         code_widths.append(w)
+    if shared_scale:
+        exps = exps[:1]
     scales = struct.pack(f"<{len(exps)}b", *exps)
     packed = pack(codes, code_widths)
     return width_data+scales+packed+lossless, (len(width_data),len(scales),len(packed),len(lossless))
 
 
-def _field_read(reader, n, axis, local, domains):
+def _field_read(reader, n, axis, local, domains, shared_scale=False):
     widths = _widths_decode(reader, n)
     quant = [w for w in widths if w != ESC]
-    exponents = iter(struct.unpack(f"<{len(quant)}b",reader.take(len(quant)))) if local else iter([GLOBAL]*len(quant))
+    if shared_scale:
+        if not local or len(quant) < 2:
+            raise ValueError("invalid shared scale metadata")
+        exponent, = reader.fields(struct.Struct("<b"))
+        exponents = iter([exponent] * len(quant))
+    else:
+        exponents = iter(struct.unpack(f"<{len(quant)}b",reader.take(len(quant)))) if local else iter([GLOBAL]*len(quant))
     values = iter(unpack(reader.take(_bytes(quant)),quant))
     out = []
     for w in widths:
@@ -146,12 +154,18 @@ def raw_record(event):
     return Record(EVENT.pack(RAW,len(event))+data,Accounting(events=EVENT.size,raw=len(data)),len(event),RAW)
 
 
-def record(event, vertices, groups, parents, residuals, exponents, widths, local, domains=DEFAULT):
+def record(event, vertices, groups, parents, residuals, exponents, widths, local, domains=DEFAULT,
+           compact=False):
     n, m = len(event), len(vertices)
     kind = SCALAR if parents is None else TREE
     shared = m != n
     out = bytearray(EVENT.pack(kind,n))
-    out.append(int(local)+2*shared)
+    common = [False, False, False]
+    if compact and local:
+        for axis in (1, 2):
+            active = [e for e, w in zip(exponents[axis], widths[axis], strict=True) if w != ESC]
+            common[axis] = len(active) >= 2 and len(set(active)) == 1
+    out.append(int(local)+2*shared+4*common[1]+8*common[2])
     size = Accounting(events=EVENT.size+1)
     if shared:
         mapping = COUNT.pack(m) + pack(groups, [max(0,(m-1).bit_length())]*n)
@@ -167,7 +181,7 @@ def record(event, vertices, groups, parents, residuals, exponents, widths, local
         (tuple(v[1] for v in residuals),tuple(v[1] for v in vertices)),
     )
     for i,(values,lossless) in enumerate(fields):
-        data, (wm,sc,p,esc) = _field(i,widths[i],values,lossless,exponents[i],i>0 and local,domains)
+        data, (wm,sc,p,esc) = _field(i,widths[i],values,lossless,exponents[i],i>0 and local,domains,common[i])
         out.extend(data)
         size.widths += wm
         size.scales += sc
@@ -212,7 +226,7 @@ def read_record(reader, domains):
     if kind not in (SCALAR,TREE):
         raise ValueError("invalid geometric record type")
     flags, = reader.take(1)
-    if flags & ~3:
+    if flags & ~15 or flags & 12 and not flags & 1:
         raise ValueError("invalid geometric flags")
     local = bool(flags&1)
     m, groups = n, range(n)
@@ -230,8 +244,8 @@ def read_record(reader, domains):
         parents = (-1,*unpack(reader.take(_bytes(sizes)),sizes)) if m else ()
         root_paths(parents)
     energy = _field_read(reader,n,0,False,domains)
-    x = _angular_values(_field_read(reader,m,1,local,domains),parents)
-    y = _angular_values(_field_read(reader,m,2,local,domains),parents)
+    x = _angular_values(_field_read(reader,m,1,local,domains,bool(flags&4)),parents)
+    y = _angular_values(_field_read(reader,m,2,local,domains,bool(flags&8)),parents)
     return canonical_event([(float(q) if escaped else math.exp(float(q)),x[g],y[g])
                             for (q,escaped),g in zip(energy,groups,strict=True)])
 
