@@ -1,0 +1,11 @@
+# Sequential cache and completion
+
+The [driver](../scripts/a3_run.py) consumes registered local copies. XRootD acquisition was exercised separately on the historical file. Reuse of both A2 files avoids any independent transfer. Keep the A2 cache and historical data untouched.
+
+1. Verify exact plan SHA-256, reviewed policy digests, two runs, disjoint windows and published registration against origin/main. Recheck 153 accepted hashes, native executable and tracked implementation before entry. The registration was separately confirmed on GitHub before execution.
+2. Count ROOT bytes under tmp including the incomplete A2 transfer. Check 12 GiB source limit and free reserve before one exclusive temporary copy. Check its digest against the source-specific metadata review. The worker repeats the digest and schema checks. Use only that copy for the assigned windows.
+3. Publish each MW42 file and record atomically. After readback, recompute six digests and commit a per-window completion including record hash and timings via a same-directory temporary file and hard link. A restart walks the same order and verifies completed digests. A partially completed window requires identical existing outputs. Conflicts stop the run. Preserve logs and pending outputs.
+4. Publish verification and timing records before relinquishing a file. Unlink only the exact temporary file created by this context after checking filesystem identity. Never clean by glob. A hard process kill may leave a temporary copy, counted on subsequent preflight. Stop for review if the budget would be exceeded.
+5. Recheck all output hashes and the entire event inventory during reporting. Preserve the six outputs per window under benchmarks/outputs keyed by SHA-256 of the canonical window.
+
+The historical replay reproduced the accepted record exactly. A second pass validated completion and skipped the worker. Synthetic tests cover failed checksums, changed file identity, cache ownership, record tampering and admission failures. The implementation runs one orchestrator at a time. No concurrent restart support or OS hard memory containment is claimed. This phase tested staging from validated local files and did not deploy an unattended network campaign.

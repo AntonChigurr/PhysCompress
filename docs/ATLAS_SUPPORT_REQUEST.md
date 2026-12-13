@@ -1,18 +1,20 @@
-# Draft for review only
+# Draft for owner review
 
-Subject - Public production provenance for Run 2 DAOD_PHYSLITE records 80000 and 80001
+To atlas-outreach-opendata-support@cern.ch or the [CERN Open Data forum](https://opendata-forum.cern.ch/)
+
+Subject - Run 2 PHYSLITE provenance, schema and public access
 
 Dear ATLAS Open Data team,
 
-I am working on PhysCompress (https://github.com/AntonChigurr/PhysCompress), an independent project studying mathematically certified error-bounded storage of selected reconstructed particle records. I am preparing a blinded sampling frame and would appreciate guidance on the public 2015 and 2016 research release.
+I work on [PhysCompress](https://github.com/AntonChigurr/PhysCompress), an independent study of mathematically certified error-bounded storage for selected reconstructed particle records.
 
-The records describe Release 22 reprocessing. A development file from run 296939 reports Athena-24.0.21 in FileMetaDataAux.productionRelease. Does that field identify the final derivation release, and how can we identify any subsequent rewriting? Is there a public mapping from file GUIDs or dataset names to production tags, derivation configurations and releases?
+In records 80000 and 80001, files from runs 283608, 266904 and 300487 report Athena-24.0.21, ROOT 6.28/10 and r13286_p4910_p6026. How does this relate to Release 22 reprocessing, derivation, any later rewriting and the original acquisition stream?
 
-Are file-level entry counts, stream, run and luminosity ranges, fill groupings and duplicate lineage available through recommended public metadata services? Is (runNumber,eventNumber) the correct collision key across these files?
+In 80000, UUID fe9bec44-a939-4844-a708-025e2d4b7772 has electron and muon container headers but lacks their AuxDyn momentum coordinates. Is this a documented persistence convention? Which tagged accessors define muon mass, signed jet mass and negative-mass guards for this release?
 
-Which versioned xAOD sources define the muon mass and four-vector construction for these files? Can you confirm momentum units, the signed negative jet mass convention and the intended treatment of the negative-mass constructor guard? Is there a documented production group over which the same conventions apply?
+Could you point us to public file-level entry and luminosity inventories, run-to-fill and Good Runs List mappings, overlap information, and recommended XRootD or HTTP range access for repeated small reads?
 
-Thank you for any public references or guidance.
+Thank you for any guidance.
 
 Kind regards,
 PhysCompress project

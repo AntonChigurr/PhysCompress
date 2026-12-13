@@ -1,0 +1,9 @@
+# Interpretation limits
+
+Only two compatible previously unseen files were evaluated. The ten windows per file share run conditions and cover only three luminosity blocks across both files. Neither run is an independent replicate of the other year within a stratum. Available files are conditioned on access and schema. The results describe the fixed draw only. Both files are now exposed and their runs must be reviewed as exclusions for future unseen confirmatory draws.
+
+Track A remains conditional on file availability, acceptable policy evidence across the target, acquisition lineage, fill and run dependence closure, overlap review and a preregistered independent schedule. The two B admissions confer no population-level approval. No calibration fidelity or exact historical executable reproduction is claimed. Unknown schema is outside the experiment. Escapes preserve source records. This comparison measures six ways to store selected reconstructed data, without benchmarking the official ROOT production format.
+
+The single historical transfer probe per route has limited predictive value. Application bytes exclude wire overhead and speculative reads. Memory was sampled. Runtime includes repeated full hashes. Extrapolating the measured sequential wall time linearly gives about 18.5 hours per million plus acquisition. Replacing staging by XRootD could change CPU, network and caching behavior. A full campaign would need a separate authorization and budget.
+
+The descriptive maxima and diagnostics are distinct from certificate scope. The verifier handles exact zero through structural equality and zero-slack tests but does not count every zero-reference subset separately. The universal signed proof can cover subsets without individual enumeration. Scientific interpretation is conditional on the declared versioned accessor model.
