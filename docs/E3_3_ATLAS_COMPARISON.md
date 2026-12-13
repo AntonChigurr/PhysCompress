@@ -1,0 +1,11 @@
+# Athena FloatCompressor-based comparison
+
+The tagged [header](https://gitlab.cern.ch/atlas/athena/-/blob/release/24.0.21/Control/CxxUtils/CxxUtils/FloatCompressor.h) and [source](https://gitlab.cern.ch/atlas/athena/-/blob/release/24.0.21/Control/CxxUtils/Root/FloatCompressor.cxx) compile into the bridge. The source clamps the retained mantissa to 5 through 23 bits. At 23 it returns the input. Nonfinite inputs bypass rounding. For ordinary finite values with sufficient exponent headroom it adds a half-step in the bit representation before masking. A carry can change the exponent. The maximum-magnitude guard suppresses that addition near overflow. Tiny subnormals can round to zero. The sign bit survives, including negative zero. See the edge-word replay in [stress controls](../results/e3_3/verification/stress.json).
+
+We inspected [PHYSLITE.py](https://gitlab.cern.ch/atlas/athena/-/blob/release/24.0.21/PhysicsAnalysis/DerivationFramework/DerivationFrameworkPhys/python/PHYSLITE.py) (SHA-256 afdb8f90b0bf1ef2e601cf872e1c26f3dbdbfcf15ef9111e055a29ed234705da). No deployment-specific retained-bit map for these selected data coordinates was established. A truth-particle compression flag in PhysCommon does not define that map. The 2024 ATLAS paper studies ROOT settings. Applying the official binary32 function with one precision for all three coordinates, byte-plane shuffling and Zstandard 3 is our wrapper.
+
+The frozen 14-bit candidate used 2,008,414 bytes and failed the 1% contract in 3,020 events. One candidate was outside the checked coordinate domain. After repair the full size was 2,031,391 bytes with 3,948 restored objects beyond fixed jets, 17 nonempty whole copies and zero failed events. The mask and exact triples cost 50,742 bytes. Omitting patched entries from the reduced stream offset part of this cost. The maximum verified pair change was 0.994006%. All four cut counters recorded zero transitions.
+
+MXB1 was smaller at 1%. At 0.01% the 16-bit verified variant used 2,148,067 bytes against MXB1's 2,278,076. At 0.1% Athena also won (2,043,543 versus 2,100,204). At 5% the coarse 8-bit candidate demanded many repairs under unchanged coordinate limits. The registered sweep is not an optimized production curve.
+
+[Per-window candidate and final logs](../results/e3_3/benchmarks/athena-1.json) and [complete comparisons](E3_3_TABLES.md).

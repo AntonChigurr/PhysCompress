@@ -37,3 +37,7 @@
 ## 2026-12-13 | E2.4.2-A
 
 [Development results](E2_4_2_A_RESULTS.md) preserve the prior outcomes. Matched strict median improved 2.350 times with unchanged bytes and independent readback. MW42 split storage saved 17.952% against the minimum control. One pt selection migrated. The two related file fixtures share one cluster. The [metadata review](E2_4_2_A_SAMPLING_FRAME.md) admits no independent source. [Conditional preregistration](E2_4_2_VALIDATION_PROTOCOL.md) retains 40 components and one million events. Stop before selection.
+
+## 2026-12-14 | E3.3
+
+[Registration](E3_3_BENCHMARK_PROTOCOL.md) af58838 preceded the external campaign on the exposed A3 windows. [Measurements](E3_3_RESULTS.md) reproduce all A3 strict bytes. Shuffle with Zstandard 19 narrows the common lossless gap to 16.16%. Verified MXB1 wins the principal size comparison, while verified Athena wins at 0.01% and 0.1%. MXB1 had more selection changes and whole copies. Keep runs 283608 and 300487 outside future unseen validation. No Track A launch.

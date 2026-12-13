@@ -1,0 +1,27 @@
+# E3.3 source and software audit
+
+Reviewed 14 December 2026. Versions are the builds actually exercised. Year or month denotes publication precision established in the cited source. Repository dates are checkout dates from Git history. Publication results are background only. No paper's ratio is a measurement on our selected records.
+
+## ATLAS and ROOT
+
+Caterina Marcon, Alaettin Serhan Mete, Peter Van Gemmeren and Leonardo Carminati, [EPJ Web of Conferences 295, 03027 (2024)](https://doi.org/10.1051/epjconf/202429503027), [full paper](https://inspirehep.net/files/db7059c291c55b7873ddfc5d290af6d4). They examined PHYS and PHYSLITE ROOT storage, TTree parameters, whole-program writes and Athena reads, including 20,000-event read subsets on a dual EPYC 7302 host with 256 GB. Their lossless study cannot supply per-branch mantissa policies. This comparison uses an existing reconstruction as input, different branches and a laptop.
+
+The [Athena implementation](https://gitlab.cern.ch/atlas/athena/-/blob/release/24.0.21/Control/CxxUtils/Root/FloatCompressor.cxx) is CERN collaboration software under [Apache 2.0 with exceptions](https://gitlab.cern.ch/atlas/athena/-/blob/release/24.0.21/LICENSE). CxxUtils binary32 rounding code, source revision comment 2016-12-13, release 24.0.21. The [current Doxygen page](https://atlas-sw-doxygen.web.cern.ch/atlas-sw-doxygen/atlas_main--Doxygen/docs/html/dc/dc2/FloatCompressor_8cxx_source.html) is a different revision. We compile tagged files without modifying their rounding semantics.
+
+ROOT team, [I/O manual](https://root.cern.ch/manual/io/), [source](https://github.com/root-project/root), LGPL library. ROOT 6.42.00 from the 6.42.0a1 Python package. Typed integers, floats and vectors including strings with lossless byte codecs. The wheel warns that its distribution is alpha. We used CPU execution and separate Uproot 5.7.9 reads. No actual Athena POOL writer or original production basket configuration is inferred.
+
+## Scientific arrays
+
+Xin Liang, Kai Zhao, Sheng Di, Sihuan Li, Robert Underwood, Ali M. Gok, Jiannan Tian, Junjing Deng, Jon C. Calhoun, Dingwen Tao, Zizhong Chen and Franck Cappello, [SZ3 framework](https://doi.org/10.1109/TBDATA.2022.3201176), online 2022, IEEE Transactions on Big Data 2023. Predictors, quantization and backends can be composed for scientific arrays. [SZ3 3.4.0](https://github.com/szcompressor/SZ3/tree/28387bee81d54f00d4644b1e3f52424b1dcafcc1) 2026-11-17, BSD-style license. C++ float/double arrays, here one-dimensional float, CPU, interpolation/Lorenzo, direct SZ_compress and SZ_decompress. ABS is an absolute bound. REL scales by the array range. The installed pysz wheel was inspected only. The measured bridge uses the pinned headers.
+
+Peter Lindstrom, [Fixed-Rate Compressed Floating-Point Arrays](https://doi.org/10.1109/TVCG.2014.2346458), December 2014. The study concerns random-access fixed-size blocks. [ZFP 1.0.1](https://github.com/LLNL/zfp/tree/1.0.1), BSD-3-Clause, zfpy 1.0.1.post0. The library supports integer and floating arrays with [distinct guarantees](https://zfp.readthedocs.io/en/latest/modes.html). Our CPU arrays are float32. The fixed rate includes block coding effects. Precision limits transform bit planes, accuracy controls absolute error and reversible mode permits exact recovery. Ragged event layout can disrupt spatial correlations.
+
+Jinyang Liu, Pu Jiao, Kai Zhao, Xin Liang, Sheng Di and Franck Cappello, [QPET, PVLDB 18(8), 2440-2453 (2025)](https://doi.org/10.14778/3742728.3742739). The six-dataset evaluation covers scalar and multivariate quantities. The [official rewrite](https://github.com/JLiu-1/QPET/tree/a80e6861fc15e7a66eb1f36b6172911a541b9d3c) dated 2026-10-11 is BSD-3-Clause. C++17, OpenMP, Zstandard, CMake and NumPy. It accepts float32/64 arrays of dimension one to four. The [submission artifact](https://github.com/JLiu-1/QPET-Artifact/tree/3e0c72331684a42870c9756ddb4a2989e350fd15), 2025-04-04, separates revision branches. Its [vector revision](https://github.com/JLiu-1/QPET-Artifact/tree/f422a40b38284c4e29f0d64229d20cf5edd61be4) describes three snapshots with SymEngine and GMP. We used the rewrite and SZ3. No artifact-branch license or paper speedup is transferred to the rewrite.
+
+## Learned lossless storage
+
+Akshat Gupta, Caterina Doglioni and Thomas J. Elliott, [BOA Constrictor](https://doi.org/10.1088/2632-2153/ae64a9), 2026. [Archived V1.2.1](https://doi.org/10.5281/zenodo.18481928), 4 February 2026, AGPL-3.0-or-later. Bytewise Mamba probabilities drive a range coder. Archived experiments include CMS float32 data and an ATLAS FTAG jets conversion. The release includes a CMS checkpoint. The supplied training path requires CUDA. CPU inference uses mambapy and constriction. Neither model transfer to PHYSLITE nor hardware-independent bitwise model arithmetic is guaranteed.
+
+## Lossless system dependencies
+
+CPU wrappers use python-zstandard 0.26.0 (Zstandard 1.6.0, BSD/GPL options), python-lz4 4.4.5 (LZ4 1.9.4, BSD), Python zlib 1.3.1 (zlib license) and liblzma 5.8.3 (XZ Utils). [Zstandard](https://github.com/facebook/zstd), [LZ4](https://github.com/lz4/lz4), [zlib](https://zlib.net/) and [XZ](https://tukaani.org/xz/) encode arbitrary bytes. We require reconstructed source-word equality. SZ3 and QPET link against the system libzstd 1.5.7. See [environment pins](../results/e3_3/manifests/) and [build script](../benchmarks/e33/build.sh).

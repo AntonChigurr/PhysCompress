@@ -1,0 +1,6605 @@
+{
+ "283608/A/boa": {
+  "observable_max": {},
+  "parts": {
+   "frame": 3888,
+   "streams": 2207606,
+   "weights": 46547850
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/col-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1291064,
+   "frame": 3708
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/col-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1129792,
+   "frame": 3718
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/col-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1176487,
+   "frame": 3698
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/col-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1151302,
+   "frame": 3708
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/col-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1180152,
+   "frame": 3698
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/col-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1178705,
+   "frame": 3698
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/col-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1165910,
+   "frame": 3698
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/col-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1172785,
+   "frame": 3718
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/row-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1310573,
+   "frame": 3708
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/row-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1155816,
+   "frame": 3718
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/row-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1188358,
+   "frame": 3698
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/row-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1154458,
+   "frame": 3708
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/row-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1190825,
+   "frame": 3698
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/row-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1190546,
+   "frame": 3698
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/row-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1175200,
+   "frame": 3698
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/row-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1205582,
+   "frame": 3718
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/shuffle-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1183998,
+   "frame": 3748
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/shuffle-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1068860,
+   "frame": 3758
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/shuffle-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1139230,
+   "frame": 3738
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/shuffle-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1065951,
+   "frame": 3748
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/shuffle-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1116892,
+   "frame": 3738
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/shuffle-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1114747,
+   "frame": 3738
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/shuffle-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1095720,
+   "frame": 3738
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/shuffle-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1125186,
+   "frame": 3758
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/A/zfpExact": {
+  "observable_max": {},
+  "parts": {
+   "frame": 3898,
+   "lengths": 80,
+   "numeric": 719112,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/B/athena-0.01": {
+  "observable_max": {
+   "collection": 0.057730125238776964,
+   "collection_M2": 621.6493064425886,
+   "deltaR": 4.1722174469072115e-05,
+   "dijet": 0.040299637601947325,
+   "dijet_M2": 298.1205176804215,
+   "dilepton": 0.0012599142304665634,
+   "dilepton_M2": 0.20149748426410952,
+   "diphoton": 0.0011013427548789423,
+   "diphoton_M2": 0.39260212125373073,
+   "energy": 0.10660283904144308,
+   "eta": 3.0517578125e-05,
+   "fourlepton": 0.00034202385792525547,
+   "fourlepton_M2": 0.07275398472665984,
+   "mass": 0.0,
+   "pair": 0.051024529094320314,
+   "pair_M2": 318.2056210208684,
+   "phi": 1.52587890625e-05,
+   "pt": 0.0038124999999809006
+  },
+  "parts": {
+   "frame": 3928,
+   "lengths": 80,
+   "numeric": 466179,
+   "patch": 48924,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/athena-0.1": {
+  "observable_max": {
+   "collection": 0.21865508108339782,
+   "collection_M2": 1647.9054682068527,
+   "deltaR": 0.0001736648541879049,
+   "dijet": 0.11560305777038593,
+   "dijet_M2": 855.1669237092137,
+   "dilepton": 0.0038210814861372455,
+   "dilepton_M2": 0.9835637517280702,
+   "diphoton": 0.007569200886962335,
+   "diphoton_M2": 2.0917307749477914,
+   "energy": 0.3575972734493007,
+   "eta": 0.00012111663818359375,
+   "fourlepton": 0.001282372271877108,
+   "fourlepton_M2": 0.14857249583110388,
+   "mass": 0.0,
+   "pair": 0.209386188606004,
+   "pair_M2": 1424.587072763592,
+   "phi": 6.103515625e-05,
+   "pt": 0.015687500000012733
+  },
+  "parts": {
+   "frame": 3918,
+   "lengths": 80,
+   "numeric": 431233,
+   "patch": 35759,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/athena-0.5": {
+  "observable_max": {
+   "collection": 1.1953606985580336,
+   "collection_M2": 15973.19482485205,
+   "deltaR": 0.0007015092435933568,
+   "dijet": 0.5387344210848823,
+   "dijet_M2": 3789.8415353894234,
+   "dilepton": 0.014790219975850505,
+   "dilepton_M2": 3.8073451487434795,
+   "diphoton": 0.02283245079564722,
+   "diphoton_M2": 12.395151250413619,
+   "energy": 1.808872413910649,
+   "eta": 0.00048732757568359375,
+   "fourlepton": 0.004839780498528512,
+   "fourlepton_M2": 0.648622912843166,
+   "mass": 0.0,
+   "pair": 1.202089169329156,
+   "pair_M2": 11906.8249030523,
+   "phi": 0.000244140625,
+   "pt": 0.062437500000100954
+  },
+  "parts": {
+   "frame": 3918,
+   "lengths": 80,
+   "numeric": 375534,
+   "patch": 84431,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/athena-1": {
+  "observable_max": {
+   "collection": 0.21865508108339782,
+   "collection_M2": 1647.9054682068527,
+   "deltaR": 0.0001736648541879049,
+   "dijet": 0.11560305777038593,
+   "dijet_M2": 855.1669237092137,
+   "dilepton": 0.0038210814861372455,
+   "dilepton_M2": 0.9835637517280702,
+   "diphoton": 0.007569200886962335,
+   "diphoton_M2": 2.0917307749477914,
+   "energy": 0.3575972734493007,
+   "eta": 0.00012111663818359375,
+   "fourlepton": 0.0018436843030409378,
+   "fourlepton_M2": 0.34092662508555804,
+   "mass": 0.0,
+   "pair": 0.209386188606004,
+   "pair_M2": 1424.587072763592,
+   "phi": 6.103515625e-05,
+   "pt": 0.015687500000012733
+  },
+  "parts": {
+   "frame": 3898,
+   "lengths": 80,
+   "numeric": 441486,
+   "patch": 21241,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/athena-5": {
+  "observable_max": {
+   "collection": 14.9896826449135,
+   "collection_M2": 169009.25615213066,
+   "deltaR": 0.011129664086574342,
+   "dijet": 6.271300907679688,
+   "dijet_M2": 70595.61846487224,
+   "dilepton": 0.2118573123352121,
+   "dilepton_M2": 40.44312374898436,
+   "diphoton": 0.259614175063291,
+   "diphoton_M2": 140.8763974353642,
+   "energy": 26.45863150353307,
+   "eta": 0.007802009582519531,
+   "fourlepton": 0.08328788644008966,
+   "fourlepton_M2": 12.440354334777112,
+   "mass": 0.0,
+   "pair": 12.844040492244403,
+   "pair_M2": 111388.76755962893,
+   "phi": 0.0039060115814208984,
+   "pt": 0.8739375000000109
+  },
+  "parts": {
+   "frame": 3868,
+   "lengths": 80,
+   "numeric": 159389,
+   "patch": 338867,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 1,
+   "eta25": 6,
+   "mass90": 1,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/mx-0.01": {
+  "observable_max": {
+   "collection": 0.06532445973562062,
+   "collection_M2": 697.7316833883524,
+   "deltaR": 0.012922065584265674,
+   "dijet": 0.07816664561232756,
+   "dijet_M2": 578.4105426222086,
+   "dilepton": 0.0032263972828019405,
+   "dilepton_M2": 0.5624481004560948,
+   "diphoton": 0.002951379462288628,
+   "diphoton_M2": 1.0848394837448723,
+   "energy": 3.4735911883702784,
+   "eta": 0.017923802794274746,
+   "fourlepton": 0.0012400424732277315,
+   "fourlepton_M2": 0.2402347916704457,
+   "mass": 0.0,
+   "pair": 0.07816664561232756,
+   "pair_M2": 578.4105426222086,
+   "phi": 0.04630271991225676,
+   "pt": 0.5680118687218538
+  },
+  "parts": {
+   "frame": 3358,
+   "numeric": 1062305
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/mx-0.1": {
+  "observable_max": {
+   "collection": 0.7266401852780291,
+   "collection_M2": 7771.571024224162,
+   "deltaR": 0.04866684373810859,
+   "dijet": 0.6629335808847827,
+   "dijet_M2": 4622.441334068775,
+   "dilepton": 0.04333073094474571,
+   "dilepton_M2": 11.607551186625642,
+   "diphoton": 0.047408892188542495,
+   "diphoton_M2": 24.069273171728128,
+   "energy": 3.4735911883702784,
+   "eta": 0.038934942406456674,
+   "fourlepton": 0.018162297145266848,
+   "fourlepton_M2": 3.410207477525546,
+   "mass": 0.0,
+   "pair": 0.6629335808847827,
+   "pair_M2": 4622.441334068775,
+   "phi": 0.08882484585046768,
+   "pt": 1.7742562385699898
+  },
+  "parts": {
+   "frame": 3358,
+   "numeric": 982416
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/mx-0.5": {
+  "observable_max": {
+   "collection": 4.905733486035842,
+   "collection_M2": 36997.45618516393,
+   "deltaR": 0.1093158121412916,
+   "dijet": 4.284990810679801,
+   "dijet_M2": 15138.252780215349,
+   "dilepton": 0.14755452673004754,
+   "dilepton_M2": 28.60694906066783,
+   "diphoton": 0.184544959336705,
+   "diphoton_M2": 75.85691851352749,
+   "energy": 9.935395726536171,
+   "eta": 0.1083171122521227,
+   "fourlepton": 0.08504886281190238,
+   "fourlepton_M2": 15.960252004606446,
+   "mass": 0.0,
+   "pair": 4.284990810679801,
+   "pair_M2": 29002.621176831424,
+   "phi": 0.10081655875173201,
+   "pt": 4.091690313684239
+  },
+  "parts": {
+   "frame": 3358,
+   "numeric": 928413
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 6,
+   "mass90": 1,
+   "pt25": 3
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/mx-1": {
+  "observable_max": {
+   "collection": 8.24342336235577,
+   "collection_M2": 87554.20361302048,
+   "deltaR": 0.12811218381182066,
+   "dijet": 9.476355401330693,
+   "dijet_M2": 87902.27582715824,
+   "dilepton": 0.4494672126451462,
+   "dilepton_M2": 87.75142403254358,
+   "diphoton": 0.45921031489274355,
+   "diphoton_M2": 161.7625645923872,
+   "energy": 11.90296626219515,
+   "eta": 0.12503952142519736,
+   "fourlepton": 0.2883636781541128,
+   "fourlepton_M2": 54.22194681385918,
+   "mass": 0.0,
+   "pair": 9.476355401330693,
+   "pair_M2": 87902.27582715824,
+   "phi": 0.10081655875173201,
+   "pt": 4.171465928833598
+  },
+  "parts": {
+   "frame": 3358,
+   "numeric": 902693
+  },
+  "transitions": {
+   "close04": 1,
+   "eta25": 6,
+   "mass90": 2,
+   "pt25": 5
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/mx-5": {
+  "observable_max": {
+   "collection": 23.166161065259075,
+   "collection_M2": 311635.661225684,
+   "deltaR": 0.13435609359342404,
+   "dijet": 22.37273528298101,
+   "dijet_M2": 251207.5520949401,
+   "dilepton": 0.4494672126451462,
+   "dilepton_M2": 87.75142403254358,
+   "diphoton": 0.6720626717530251,
+   "diphoton_M2": 253.51284720905096,
+   "energy": 14.79809393805408,
+   "eta": 0.1260682334436085,
+   "fourlepton": 0.48886822830057497,
+   "fourlepton_M2": 104.93363665055404,
+   "mass": 0.0,
+   "pair": 22.37273528298101,
+   "pair_M2": 251207.5520949401,
+   "phi": 0.13839785154255413,
+   "pt": 8.995392144522498
+  },
+  "parts": {
+   "frame": 3358,
+   "numeric": 864559
+  },
+  "transitions": {
+   "close04": 3,
+   "eta25": 8,
+   "mass90": 6,
+   "pt25": 11
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/qpet-0.01": {
+  "observable_max": {
+   "collection": 0.007284442192485585,
+   "collection_M2": 62.71982689201832,
+   "deltaR": 0.0,
+   "dijet": 0.0021997801212592094,
+   "dijet_M2": 4.883824157528579,
+   "dilepton": 0.0005857856285871321,
+   "dilepton_M2": 0.07075764080855151,
+   "diphoton": 0.0018283860576957522,
+   "diphoton_M2": 0.47287957989101415,
+   "energy": 0.005913993963190478,
+   "eta": 0.0,
+   "fourlepton": 0.0005591287308135406,
+   "fourlepton_M2": 0.06909049899877573,
+   "mass": 0.0,
+   "pair": 0.008575518512316194,
+   "pair_M2": 36.5144320698455,
+   "phi": 0.0,
+   "pt": 0.0001220703125
+  },
+  "parts": {
+   "frame": 3998,
+   "lengths": 80,
+   "numeric": 656874,
+   "patch": 288,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/qpet-0.1": {
+  "observable_max": {
+   "collection": 0.04236800039871014,
+   "collection_M2": 449.33164617419243,
+   "deltaR": 2.092503771913834e-05,
+   "dijet": 0.023213856958818724,
+   "dijet_M2": 54.185670849634334,
+   "dilepton": 0.005565014021620129,
+   "dilepton_M2": 0.878921464076484,
+   "diphoton": 0.014612718262327462,
+   "diphoton_M2": 5.15443622433304,
+   "energy": 0.032504336140505075,
+   "eta": 9.745359420776367e-06,
+   "fourlepton": 0.002160333586672891,
+   "fourlepton_M2": 0.40558682092705567,
+   "mass": 0.0,
+   "pair": 0.04580586271140419,
+   "pair_M2": 189.0011995304376,
+   "phi": 8.881092071533203e-06,
+   "pt": 0.0006103515625
+  },
+  "parts": {
+   "frame": 3998,
+   "lengths": 80,
+   "numeric": 621258,
+   "patch": 1962,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/qpet-0.5": {
+  "observable_max": {
+   "collection": 0.183326944649707,
+   "collection_M2": 1739.0431369133294,
+   "deltaR": 9.329019649217951e-05,
+   "dijet": 0.0902739751415993,
+   "dijet_M2": 280.46064037270844,
+   "dilepton": 0.027944032338027114,
+   "dilepton_M2": 5.1822410986424075,
+   "diphoton": 0.035640172981160845,
+   "diphoton_M2": 10.98957329427867,
+   "energy": 0.13089484878958046,
+   "eta": 3.904104232788086e-05,
+   "fourlepton": 0.017201269292897337,
+   "fourlepton_M2": 3.6586853313092433,
+   "mass": 0.0,
+   "pair": 0.18322956405108926,
+   "pair_M2": 959.4337922111154,
+   "phi": 3.552436828613281e-05,
+   "pt": 0.002439453124999602
+  },
+  "parts": {
+   "frame": 4018,
+   "lengths": 80,
+   "numeric": 523380,
+   "patch": 7878,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/qpet-1": {
+  "observable_max": {
+   "collection": 0.37276495707442336,
+   "collection_M2": 2606.5025095622987,
+   "deltaR": 0.00023720894199730225,
+   "dijet": 0.1677112360780484,
+   "dijet_M2": 650.6996672572568,
+   "dilepton": 0.05459261340887167,
+   "dilepton_M2": 12.92209330086007,
+   "diphoton": 0.11830644010044011,
+   "diphoton_M2": 41.73758343812733,
+   "energy": 0.3449374978265496,
+   "eta": 9.763240814208984e-05,
+   "fourlepton": 0.02987606602570736,
+   "fourlepton_M2": 6.35600292054005,
+   "mass": 0.0,
+   "pair": 0.34957487159405787,
+   "pair_M2": 1511.7894758051261,
+   "phi": 8.887052536010742e-05,
+   "pt": 0.006099121093749993
+  },
+  "parts": {
+   "frame": 4028,
+   "lengths": 80,
+   "numeric": 433237,
+   "patch": 33225,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/qpet-5": {
+  "observable_max": {
+   "collection": 0.7537813008689227,
+   "collection_M2": 6627.805314019322,
+   "deltaR": 0.0004588653946062671,
+   "dijet": 0.3473536877598917,
+   "dijet_M2": 1605.1888022962958,
+   "dilepton": 0.0813968745873268,
+   "dilepton_M2": 18.758258877942353,
+   "diphoton": 0.2040760994351558,
+   "diphoton_M2": 52.738638342514605,
+   "energy": 0.6266957887622766,
+   "eta": 0.0001952648162841797,
+   "fourlepton": 0.054565665614440206,
+   "fourlepton_M2": 9.771261311787384,
+   "mass": 0.0,
+   "pair": 0.7770400267461355,
+   "pair_M2": 5100.6839129664,
+   "phi": 0.00017762184143066406,
+   "pt": 0.012195312499997613
+  },
+  "parts": {
+   "frame": 4008,
+   "lengths": 80,
+   "numeric": 394572,
+   "patch": 70197,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/sz-0.01": {
+  "observable_max": {
+   "collection": 0.10293106483004522,
+   "collection_M2": 717.1400965973735,
+   "deltaR": 1.9419321637403897e-05,
+   "dijet": 0.02443000418088559,
+   "dijet_M2": 104.59595082048327,
+   "dilepton": 0.0036130849211417626,
+   "dilepton_M2": 0.8114472143934108,
+   "diphoton": 0.003611182979170735,
+   "diphoton_M2": 0.606016343117517,
+   "energy": 0.05016951700486061,
+   "eta": 9.98564064502716e-06,
+   "fourlepton": 0.0009529742056173518,
+   "fourlepton_M2": 0.14765131930835196,
+   "mass": 0.0,
+   "pair": 0.07112639036949986,
+   "pair_M2": 371.51308747567236,
+   "phi": 9.98377799987793e-06,
+   "pt": 0.0010000000000047748
+  },
+  "parts": {
+   "frame": 3938,
+   "lengths": 80,
+   "numeric": 605091,
+   "patch": 452891,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/sz-0.1": {
+  "observable_max": {
+   "collection": 0.416852404177007,
+   "collection_M2": 2533.9702851120383,
+   "deltaR": 0.00013312553590605347,
+   "dijet": 0.14913086226556516,
+   "dijet_M2": 463.26533285714686,
+   "dilepton": 0.04797412643266341,
+   "dilepton_M2": 11.178620473638148,
+   "diphoton": 0.049734534785216056,
+   "diphoton_M2": 12.865336677994492,
+   "energy": 0.2908672543344437,
+   "eta": 4.997849464416504e-05,
+   "fourlepton": 0.012863669098194919,
+   "fourlepton_M2": 2.415252996783238,
+   "mass": 0.0,
+   "pair": 0.41475184261321374,
+   "pair_M2": 1375.397725279443,
+   "phi": 4.997849464416504e-05,
+   "pt": 0.005000000000023874
+  },
+  "parts": {
+   "frame": 3928,
+   "lengths": 80,
+   "numeric": 465202,
+   "patch": 308968,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/sz-0.5": {
+  "observable_max": {
+   "collection": 1.7181777661608066,
+   "collection_M2": 12946.56025853008,
+   "deltaR": 0.00048369179563056974,
+   "dijet": 0.7216790134659732,
+   "dijet_M2": 2620.179106064141,
+   "dilepton": 0.17050424699601763,
+   "dilepton_M2": 31.76356123626647,
+   "diphoton": 0.2015207258432099,
+   "diphoton_M2": 42.814270210456016,
+   "energy": 1.205740231067466,
+   "eta": 0.00019997358322143555,
+   "fourlepton": 0.04898655667899732,
+   "fourlepton_M2": 7.907619365360006,
+   "mass": 0.0,
+   "pair": 1.692230693590318,
+   "pair_M2": 11510.809621065855,
+   "phi": 0.00019991397857666016,
+   "pt": 0.01999609375000233
+  },
+  "parts": {
+   "frame": 3958,
+   "lengths": 80,
+   "numeric": 366425,
+   "patch": 294481,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 1,
+   "pt25": 1
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/sz-1": {
+  "observable_max": {
+   "collection": 0.416852404177007,
+   "collection_M2": 2533.9702851120383,
+   "deltaR": 0.00013312553590605347,
+   "dijet": 0.14913086226556516,
+   "dijet_M2": 477.9327704310417,
+   "dilepton": 0.04797412643266341,
+   "dilepton_M2": 11.178620473638148,
+   "diphoton": 0.09143839840113799,
+   "diphoton_M2": 14.455303918668506,
+   "energy": 0.2908672543344437,
+   "eta": 4.999618977308273e-05,
+   "fourlepton": 0.03129539094101119,
+   "fourlepton_M2": 6.658002532672981,
+   "mass": 0.0,
+   "pair": 0.41475184261321374,
+   "pair_M2": 1375.397725279443,
+   "phi": 4.999712109565735e-05,
+   "pt": 0.005000000000023874
+  },
+  "parts": {
+   "frame": 3908,
+   "lengths": 80,
+   "numeric": 465202,
+   "patch": 14998,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/sz-5": {
+  "observable_max": {
+   "collection": 7.198852323834217,
+   "collection_M2": 51601.892575543374,
+   "deltaR": 0.0023997092107972406,
+   "dijet": 3.11276580024105,
+   "dijet_M2": 9345.352005984168,
+   "dilepton": 0.34110090140836746,
+   "dilepton_M2": 76.72396774058325,
+   "diphoton": 0.36624579575656924,
+   "diphoton_M2": 83.57945449376712,
+   "energy": 5.341367087680965,
+   "eta": 0.0009999275207519531,
+   "fourlepton": 0.13545256171023823,
+   "fourlepton_M2": 28.385635368938892,
+   "mass": 0.0,
+   "pair": 7.406373112999745,
+   "pair_M2": 26588.250289663672,
+   "phi": 0.0009998083114624023,
+   "pt": 0.09999023437499943
+  },
+  "parts": {
+   "frame": 3928,
+   "lengths": 80,
+   "numeric": 288243,
+   "patch": 342673,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 4,
+   "pt25": 4
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/szRel-1": {
+  "observable_max": {
+   "collection": 0.6532175148827264,
+   "collection_M2": 4059.91187087819,
+   "deltaR": 0.00020985531538197932,
+   "dijet": 0.21083845070415919,
+   "dijet_M2": 951.908157158643,
+   "dilepton": 0.04748603873026269,
+   "dilepton_M2": 8.646081057959236,
+   "diphoton": 0.12275061188768177,
+   "diphoton_M2": 28.79470830403625,
+   "energy": 0.5313067814304304,
+   "eta": 9.544938802719116e-05,
+   "fourlepton": 0.05124047105089602,
+   "fourlepton_M2": 4.513132552880052,
+   "mass": 0.0,
+   "pair": 0.5458609963991421,
+   "pair_M2": 3469.3315061796457,
+   "phi": 6.276369094848633e-05,
+   "pt": 0.008146484374999874
+  },
+  "parts": {
+   "frame": 3978,
+   "lengths": 80,
+   "numeric": 431221,
+   "patch": 28803,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/zfp-0.01": {
+  "observable_max": {
+   "collection": 0.037581583262181084,
+   "collection_M2": 283.2451999504119,
+   "deltaR": 8.07850488626638e-06,
+   "dijet": 0.011156584645505063,
+   "dijet_M2": 43.061518501490355,
+   "dilepton": 0.002659185283334864,
+   "dilepton_M2": 0.4932150798049406,
+   "diphoton": 0.0028623102984113302,
+   "diphoton_M2": 0.6854027977060468,
+   "energy": 0.022727302408156902,
+   "eta": 4.5299530029296875e-06,
+   "fourlepton": 0.0013814975557266962,
+   "fourlepton_M2": 0.2676392357425357,
+   "mass": 0.0,
+   "pair": 0.036202644521381444,
+   "pair_M2": 246.3184480983764,
+   "phi": 4.351139068603516e-06,
+   "pt": 0.0005820312499977831
+  },
+  "parts": {
+   "frame": 3948,
+   "lengths": 80,
+   "numeric": 517360,
+   "patch": 161863,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/zfp-0.1": {
+  "observable_max": {
+   "collection": 0.11311033478250465,
+   "collection_M2": 911.4832404181361,
+   "deltaR": 3.2897403767107036e-05,
+   "dijet": 0.045877463526949214,
+   "dijet_M2": 241.6849457230419,
+   "dilepton": 0.010498245400029305,
+   "dilepton_M2": 1.941129331366028,
+   "diphoton": 0.04074928095749897,
+   "diphoton_M2": 10.540663770854735,
+   "energy": 0.10703585245323666,
+   "eta": 1.7881393432617188e-05,
+   "fourlepton": 0.006264293553357447,
+   "fourlepton_M2": 0.9637134911226894,
+   "mass": 0.0,
+   "pair": 0.09699645236787546,
+   "pair_M2": 638.5102900210768,
+   "phi": 1.800060272216797e-05,
+   "pt": 0.002289062500000938
+  },
+  "parts": {
+   "frame": 3938,
+   "lengths": 80,
+   "numeric": 471880,
+   "patch": 10930,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/zfp-0.5": {
+  "observable_max": {
+   "collection": 0.46995718822654453,
+   "collection_M2": 3542.1805761177093,
+   "deltaR": 0.00012827938823356533,
+   "dijet": 0.1716705175641664,
+   "dijet_M2": 642.007403511554,
+   "dilepton": 0.10330272194424595,
+   "dilepton_M2": 24.456827245976456,
+   "diphoton": 0.07808485480373406,
+   "diphoton_M2": 27.53612476836497,
+   "energy": 0.3458368392319926,
+   "eta": 7.230043411254883e-05,
+   "fourlepton": 0.03438662720202501,
+   "fourlepton_M2": 6.118697911208983,
+   "mass": 0.0,
+   "pair": 0.44897459325466116,
+   "pair_M2": 3054.9545683991164,
+   "phi": 7.233023643493652e-05,
+   "pt": 0.009292968750003183
+  },
+  "parts": {
+   "frame": 3968,
+   "lengths": 80,
+   "numeric": 426440,
+   "patch": 16130,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/zfp-1": {
+  "observable_max": {
+   "collection": 0.11311033478250465,
+   "collection_M2": 911.4832404181361,
+   "deltaR": 3.2897403767107036e-05,
+   "dijet": 0.045877463526949214,
+   "dijet_M2": 241.6849457230419,
+   "dilepton": 0.010498245400029305,
+   "dilepton_M2": 1.941129331366028,
+   "diphoton": 0.04074928095749897,
+   "diphoton_M2": 10.540663770854735,
+   "energy": 0.10703585245323666,
+   "eta": 1.7881393432617188e-05,
+   "fourlepton": 0.007299459067724001,
+   "fourlepton_M2": 1.0065010768130378,
+   "mass": 0.0,
+   "pair": 0.09699645236787546,
+   "pair_M2": 638.5102900210768,
+   "phi": 1.800060272216797e-05,
+   "pt": 0.002289062500000938
+  },
+  "parts": {
+   "frame": 3918,
+   "lengths": 80,
+   "numeric": 471880,
+   "patch": 1479,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/zfp-5": {
+  "observable_max": {
+   "collection": 1.4658474758882676,
+   "collection_M2": 12116.944373764098,
+   "deltaR": 0.0009026681904279465,
+   "dijet": 0.5926824557295731,
+   "dijet_M2": 5738.144153479487,
+   "dilepton": 0.3172233818082475,
+   "dilepton_M2": 75.17021322811343,
+   "diphoton": 0.3043465156100069,
+   "diphoton_M2": 107.25699077608806,
+   "energy": 1.5526697625830366,
+   "eta": 0.0005641914904117584,
+   "fourlepton": 0.08227890688189632,
+   "fourlepton_M2": 17.50879071843883,
+   "mass": 0.0,
+   "pair": 1.3258888876648598,
+   "pair_M2": 5738.144153479487,
+   "phi": 0.0005741119384765625,
+   "pt": 0.03649511718750098
+  },
+  "parts": {
+   "frame": 3938,
+   "lengths": 80,
+   "numeric": 365776,
+   "patch": 117483,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/zfpPrecision-1": {
+  "observable_max": {
+   "collection": 0.09415168462714973,
+   "collection_M2": 710.496337339282,
+   "deltaR": 8.63991863671032e-05,
+   "dijet": 0.04018902307598182,
+   "dijet_M2": 182.3952093506232,
+   "dilepton": 0.0027587477198949273,
+   "dilepton_M2": 0.5116812487522111,
+   "diphoton": 0.047484076225487115,
+   "diphoton_M2": 12.788560514014534,
+   "energy": 0.21992420684637182,
+   "eta": 6.341934204101562e-05,
+   "fourlepton": 0.0011112729051063752,
+   "fourlepton_M2": 0.23638403497716354,
+   "mass": 0.0,
+   "pair": 0.09517372936511492,
+   "pair_M2": 545.6466085501015,
+   "phi": 3.504753112792969e-05,
+   "pt": 0.007537109375000739
+  },
+  "parts": {
+   "frame": 3958,
+   "lengths": 80,
+   "numeric": 477368,
+   "patch": 7247,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/B/zfpRate-1": {
+  "observable_max": {
+   "collection": 0.2309082969291012,
+   "collection_M2": 1899.910474166274,
+   "deltaR": 0.0002280594478181186,
+   "dijet": 0.14959086696080703,
+   "dijet_M2": 1156.3104498200119,
+   "dilepton": 0.008268448664679795,
+   "dilepton_M2": 1.9541084853226494,
+   "diphoton": 0.034202932831476573,
+   "diphoton_M2": 8.847088403606904,
+   "energy": 0.2473259279922786,
+   "eta": 0.00015592575073242188,
+   "fourlepton": 0.0028732217093789814,
+   "fourlepton_M2": 0.6111713082718779,
+   "mass": 0.0,
+   "pair": 0.23022542860712747,
+   "pair_M2": 1156.3104498200119,
+   "phi": 0.00011444091796875,
+   "pt": 0.01234570312499983
+  },
+  "parts": {
+   "frame": 3908,
+   "lengths": 80,
+   "numeric": 455328,
+   "patch": 17731,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/athena-0.01": {
+  "observable_max": {
+   "collection": 0.06725985782532007,
+   "collection_M2": 607.7017230801284,
+   "deltaR": 5.791870055027459e-05,
+   "dijet": 0.040299637601947325,
+   "dijet_M2": 298.1205176804215,
+   "dilepton": 0.0012599142304665634,
+   "dilepton_M2": 0.20149748426410952,
+   "diphoton": 0.0011013427548789423,
+   "diphoton_M2": 0.39260212125373073,
+   "energy": 0.10738517213394516,
+   "eta": 3.0517578125e-05,
+   "fourlepton": 0.0004825300515562958,
+   "fourlepton_M2": 0.10264198352524545,
+   "mass": 0.0,
+   "pair": 0.06533858652755953,
+   "pair_M2": 534.5430274922401,
+   "phi": 1.52587890625e-05,
+   "pt": 0.0038124999999809006
+  },
+  "parts": {
+   "frame": 3938,
+   "lengths": 80,
+   "numeric": 499325,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/athena-0.1": {
+  "observable_max": {
+   "collection": 0.39876769106604115,
+   "collection_M2": 3005.26176164113,
+   "deltaR": 0.00022228958271774957,
+   "dijet": 0.23431124470243958,
+   "dijet_M2": 1733.2760458681732,
+   "dilepton": 0.0038210814861372455,
+   "dilepton_M2": 0.9835637517280702,
+   "diphoton": 0.007569200886962335,
+   "diphoton_M2": 2.0917307749477914,
+   "energy": 0.36283303512482235,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.0018436843030409378,
+   "fourlepton_M2": 0.34955481383076403,
+   "mass": 0.0,
+   "pair": 0.4065012671126169,
+   "pair_M2": 2765.6058713737875,
+   "phi": 6.103515625e-05,
+   "pt": 0.015687500000012733
+  },
+  "parts": {
+   "frame": 3928,
+   "lengths": 80,
+   "numeric": 453998,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/athena-0.5": {
+  "observable_max": {
+   "collection": 1.2205739948358314,
+   "collection_M2": 15973.19482485205,
+   "deltaR": 0.0008794748871867597,
+   "dijet": 0.6012392396560244,
+   "dijet_M2": 6763.978211548179,
+   "dilepton": 0.018773312435314438,
+   "dilepton_M2": 4.442978071108882,
+   "diphoton": 0.02283245079564722,
+   "diphoton_M2": 12.395151250413619,
+   "energy": 1.808872413910649,
+   "eta": 0.0004878044128417969,
+   "fourlepton": 0.006892134047078002,
+   "fourlepton_M2": 1.2260901017489232,
+   "mass": 0.0,
+   "pair": 1.202089169329156,
+   "pair_M2": 11906.8249030523,
+   "phi": 0.000244140625,
+   "pt": 0.062437500000100954
+  },
+  "parts": {
+   "frame": 3928,
+   "lengths": 80,
+   "numeric": 424402,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/athena-1": {
+  "observable_max": {
+   "collection": 0.39876769106604115,
+   "collection_M2": 3005.26176164113,
+   "deltaR": 0.00022228958271774957,
+   "dijet": 0.23431124470243958,
+   "dijet_M2": 1733.2760458681732,
+   "dilepton": 0.0038210814861372455,
+   "dilepton_M2": 0.9835637517280702,
+   "diphoton": 0.007569200886962335,
+   "diphoton_M2": 2.0917307749477914,
+   "energy": 0.36283303512482235,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.0018436843030409378,
+   "fourlepton_M2": 0.34955481383076403,
+   "mass": 0.0,
+   "pair": 0.4065012671126169,
+   "pair_M2": 2765.6058713737875,
+   "phi": 6.103515625e-05,
+   "pt": 0.015687500000012733
+  },
+  "parts": {
+   "frame": 3908,
+   "lengths": 80,
+   "numeric": 453998,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/athena-5": {
+  "observable_max": {
+   "collection": 18.135654768162112,
+   "collection_M2": 169511.94137694687,
+   "deltaR": 0.014091916079273403,
+   "dijet": 11.035894302650377,
+   "dijet_M2": 124282.91191876307,
+   "dilepton": 0.23840543756693933,
+   "dilepton_M2": 61.31071764395165,
+   "diphoton": 0.3336289758310329,
+   "diphoton_M2": 140.8763974353642,
+   "energy": 26.45863150353307,
+   "eta": 0.007811546325683594,
+   "fourlepton": 0.15181915647889976,
+   "fourlepton_M2": 20.3054811703405,
+   "mass": 0.0,
+   "pair": 16.98547825175774,
+   "pair_M2": 124282.91191876307,
+   "phi": 0.00390625,
+   "pt": 1.02243749999991
+  },
+  "parts": {
+   "frame": 3878,
+   "lengths": 80,
+   "numeric": 309018,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 4,
+   "eta25": 9,
+   "mass90": 3,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2,
+   "pair_changed": 1
+  }
+ },
+ "283608/C/qpet-0.01": {
+  "observable_max": {
+   "collection": 0.007284442192485585,
+   "collection_M2": 62.71982689201832,
+   "deltaR": 0.0,
+   "dijet": 0.0021997801212592094,
+   "dijet_M2": 4.883824157528579,
+   "dilepton": 0.0005857856285871321,
+   "dilepton_M2": 0.07075764080855151,
+   "diphoton": 0.0018283860576957522,
+   "diphoton_M2": 0.47287957989101415,
+   "energy": 0.005913993963190478,
+   "eta": 0.0,
+   "fourlepton": 0.0005591287308135406,
+   "fourlepton_M2": 0.06909049899877573,
+   "mass": 0.0,
+   "pair": 0.008575518512316194,
+   "pair_M2": 36.5144320698455,
+   "phi": 0.0,
+   "pt": 0.0001220703125
+  },
+  "parts": {
+   "frame": 4008,
+   "lengths": 80,
+   "numeric": 656874,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/qpet-0.1": {
+  "observable_max": {
+   "collection": 0.04236800039871014,
+   "collection_M2": 449.33164617419243,
+   "deltaR": 2.092503771913834e-05,
+   "dijet": 0.023213856958818724,
+   "dijet_M2": 54.185670849634334,
+   "dilepton": 0.005565014021620129,
+   "dilepton_M2": 0.878921464076484,
+   "diphoton": 0.014612718262327462,
+   "diphoton_M2": 5.15443622433304,
+   "energy": 0.032504336140505075,
+   "eta": 9.745359420776367e-06,
+   "fourlepton": 0.002160333586672891,
+   "fourlepton_M2": 0.40558682092705567,
+   "mass": 0.0,
+   "pair": 0.04580586271140419,
+   "pair_M2": 189.0011995304376,
+   "phi": 8.881092071533203e-06,
+   "pt": 0.0006103515625
+  },
+  "parts": {
+   "frame": 4008,
+   "lengths": 80,
+   "numeric": 621258,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/qpet-0.5": {
+  "observable_max": {
+   "collection": 0.183326944649707,
+   "collection_M2": 1750.9064322635531,
+   "deltaR": 9.329019649217951e-05,
+   "dijet": 0.0902739751415993,
+   "dijet_M2": 280.46064037270844,
+   "dilepton": 0.027944032338027114,
+   "dilepton_M2": 5.1822410986424075,
+   "diphoton": 0.035640172981160845,
+   "diphoton_M2": 10.98957329427867,
+   "energy": 0.13089484878958046,
+   "eta": 3.904104232788086e-05,
+   "fourlepton": 0.017201269292897337,
+   "fourlepton_M2": 3.6586853313092433,
+   "mass": 0.0,
+   "pair": 0.18322956405108926,
+   "pair_M2": 962.6537317447364,
+   "phi": 3.552436828613281e-05,
+   "pt": 0.002439453124999602
+  },
+  "parts": {
+   "frame": 4028,
+   "lengths": 80,
+   "numeric": 523380,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/qpet-1": {
+  "observable_max": {
+   "collection": 0.41344468255351785,
+   "collection_M2": 2606.5025095622987,
+   "deltaR": 0.00023720894199730225,
+   "dijet": 0.34414945113894646,
+   "dijet_M2": 907.8787033259869,
+   "dilepton": 0.05459261340887167,
+   "dilepton_M2": 12.92209330086007,
+   "diphoton": 0.11830644010044011,
+   "diphoton_M2": 41.73758343812733,
+   "energy": 0.3449374978265496,
+   "eta": 9.763240814208984e-05,
+   "fourlepton": 0.02987606602570736,
+   "fourlepton_M2": 6.35600292054005,
+   "mass": 0.0,
+   "pair": 0.39122674042914696,
+   "pair_M2": 2170.0080964732915,
+   "phi": 8.887052536010742e-05,
+   "pt": 0.006099121093749993
+  },
+  "parts": {
+   "frame": 4038,
+   "lengths": 80,
+   "numeric": 433237,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/qpet-5": {
+  "observable_max": {
+   "collection": 0.8351587656084121,
+   "collection_M2": 6627.805314019322,
+   "deltaR": 0.0004588653946062671,
+   "dijet": 0.40948324809050973,
+   "dijet_M2": 3149.7958645932376,
+   "dilepton": 0.08839238412081585,
+   "dilepton_M2": 20.665806316079397,
+   "diphoton": 0.2006571177550427,
+   "diphoton_M2": 55.899842578048265,
+   "energy": 0.7368241066878909,
+   "eta": 0.0001952648162841797,
+   "fourlepton": 0.054565665614440206,
+   "fourlepton_M2": 9.771261311787384,
+   "mass": 0.0,
+   "pair": 0.8754349642649686,
+   "pair_M2": 5442.055145666003,
+   "phi": 0.00017762184143066406,
+   "pt": 0.012195312499997613
+  },
+  "parts": {
+   "frame": 4018,
+   "lengths": 80,
+   "numeric": 394572,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/sz-0.01": {
+  "observable_max": {
+   "collection": 0.10293106483004522,
+   "collection_M2": 717.1400965973735,
+   "deltaR": 2.1536024104484852e-05,
+   "dijet": 0.03630875562998881,
+   "dijet_M2": 108.89421612583101,
+   "dilepton": 0.016008654166626002,
+   "dilepton_M2": 3.78812457528511,
+   "diphoton": 0.01590941515854638,
+   "diphoton_M2": 2.564401895957417,
+   "energy": 0.05549220990644699,
+   "eta": 9.995885193347931e-06,
+   "fourlepton": 0.004290063707692582,
+   "fourlepton_M2": 0.7278713087234792,
+   "mass": 0.0,
+   "pair": 0.08558876365486867,
+   "pair_M2": 438.22565561998636,
+   "phi": 9.98377799987793e-06,
+   "pt": 0.0010000000000047748
+  },
+  "parts": {
+   "frame": 3948,
+   "lengths": 80,
+   "numeric": 605091,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/sz-0.1": {
+  "observable_max": {
+   "collection": 0.5214866091569093,
+   "collection_M2": 4177.510431051254,
+   "deltaR": 0.00013312553590605347,
+   "dijet": 0.24640087042212144,
+   "dijet_M2": 602.1861096741632,
+   "dilepton": 0.04797412643266341,
+   "dilepton_M2": 11.178620473638148,
+   "diphoton": 0.09143839840113799,
+   "diphoton_M2": 14.455303918668506,
+   "energy": 0.3676232156185506,
+   "eta": 4.999618977308273e-05,
+   "fourlepton": 0.03129539094101119,
+   "fourlepton_M2": 6.658002532672981,
+   "mass": 0.0,
+   "pair": 0.41475184261321374,
+   "pair_M2": 1728.3588861692697,
+   "phi": 4.999712109565735e-05,
+   "pt": 0.005000000000023874
+  },
+  "parts": {
+   "frame": 3938,
+   "lengths": 80,
+   "numeric": 465202,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/sz-0.5": {
+  "observable_max": {
+   "collection": 1.7200892358910096,
+   "collection_M2": 13106.074669156224,
+   "deltaR": 0.0005159035671375989,
+   "dijet": 0.7216790134659732,
+   "dijet_M2": 2164.947017807979,
+   "dilepton": 0.2089210531819674,
+   "dilepton_M2": 38.79404719849481,
+   "diphoton": 0.4088479402544465,
+   "diphoton_M2": 144.37669340838693,
+   "energy": 1.2062829347551087,
+   "eta": 0.00019997358322143555,
+   "fourlepton": 0.13629127593671342,
+   "fourlepton_M2": 29.009878798040518,
+   "mass": 0.0,
+   "pair": 1.8626390585229728,
+   "pair_M2": 10481.577727722004,
+   "phi": 0.00019997358322143555,
+   "pt": 0.019998046874999176
+  },
+  "parts": {
+   "frame": 3968,
+   "lengths": 80,
+   "numeric": 366425,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 1,
+   "pt25": 3
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/sz-1": {
+  "observable_max": {
+   "collection": 0.5214866091569093,
+   "collection_M2": 4177.510431051254,
+   "deltaR": 0.00013312553590605347,
+   "dijet": 0.24640087042212144,
+   "dijet_M2": 602.1861096741632,
+   "dilepton": 0.04797412643266341,
+   "dilepton_M2": 11.178620473638148,
+   "diphoton": 0.09143839840113799,
+   "diphoton_M2": 14.455303918668506,
+   "energy": 0.3676232156185506,
+   "eta": 4.999618977308273e-05,
+   "fourlepton": 0.03129539094101119,
+   "fourlepton_M2": 6.658002532672981,
+   "mass": 0.0,
+   "pair": 0.41475184261321374,
+   "pair_M2": 1728.3588861692697,
+   "phi": 4.999712109565735e-05,
+   "pt": 0.005000000000023874
+  },
+  "parts": {
+   "frame": 3918,
+   "lengths": 80,
+   "numeric": 465202,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/sz-5": {
+  "observable_max": {
+   "collection": 9.583854836711907,
+   "collection_M2": 78423.68542313576,
+   "deltaR": 0.0026049248153965365,
+   "dijet": 5.08185134242899,
+   "dijet_M2": 21706.643612945452,
+   "dilepton": 1.0022355452468474,
+   "dilepton_M2": 238.17931349685932,
+   "diphoton": 2.249941903029736,
+   "diphoton_M2": 703.9267262804424,
+   "energy": 5.7631725466435455,
+   "eta": 0.0009999275207519531,
+   "fourlepton": 0.46920192211638323,
+   "fourlepton_M2": 83.69300751524315,
+   "mass": 0.0,
+   "pair": 10.091055033740304,
+   "pair_M2": 36253.12158910744,
+   "phi": 0.0009999722242355347,
+   "pt": 0.09999023437499943
+  },
+  "parts": {
+   "frame": 3938,
+   "lengths": 80,
+   "numeric": 288243,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 1,
+   "mass90": 5,
+   "pt25": 7
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/szRel-1": {
+  "observable_max": {
+   "collection": 0.6532175148827264,
+   "collection_M2": 4471.093607835472,
+   "deltaR": 0.00020985531538197932,
+   "dijet": 0.27795824061854546,
+   "dijet_M2": 951.908157158643,
+   "dilepton": 0.04748603873026269,
+   "dilepton_M2": 8.646081057959236,
+   "diphoton": 0.12275061188768177,
+   "diphoton_M2": 28.79470830403625,
+   "energy": 0.5313067814304304,
+   "eta": 9.544938802719116e-05,
+   "fourlepton": 0.05124047105089602,
+   "fourlepton_M2": 4.513132552880052,
+   "mass": 0.0,
+   "pair": 0.5458609963991421,
+   "pair_M2": 3469.3315061796457,
+   "phi": 6.282329559326172e-05,
+   "pt": 0.008146484374999874
+  },
+  "parts": {
+   "frame": 3988,
+   "lengths": 80,
+   "numeric": 431221,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/zfp-0.01": {
+  "observable_max": {
+   "collection": 0.037581583262181084,
+   "collection_M2": 283.2451999504119,
+   "deltaR": 8.07850488626638e-06,
+   "dijet": 0.013936989149669898,
+   "dijet_M2": 43.061518501490355,
+   "dilepton": 0.003895789128364413,
+   "dilepton_M2": 0.7251049125570717,
+   "diphoton": 0.005165308696803095,
+   "diphoton_M2": 0.8278671021735136,
+   "energy": 0.023199339012649034,
+   "eta": 4.5299530029296875e-06,
+   "fourlepton": 0.0025062560735307216,
+   "fourlepton_M2": 0.5331264677915897,
+   "mass": 0.0,
+   "pair": 0.036202644521381444,
+   "pair_M2": 246.3184480983764,
+   "phi": 4.410743713378906e-06,
+   "pt": 0.000600585937500675
+  },
+  "parts": {
+   "frame": 3958,
+   "lengths": 80,
+   "numeric": 517360,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/zfp-0.1": {
+  "observable_max": {
+   "collection": 0.11311033478250465,
+   "collection_M2": 911.4832404181361,
+   "deltaR": 3.2897403767107036e-05,
+   "dijet": 0.045877463526949214,
+   "dijet_M2": 241.6849457230419,
+   "dilepton": 0.010498245400029305,
+   "dilepton_M2": 1.941129331366028,
+   "diphoton": 0.04074928095749897,
+   "diphoton_M2": 10.540663770854735,
+   "energy": 0.10703585245323666,
+   "eta": 1.7881393432617188e-05,
+   "fourlepton": 0.007299459067724001,
+   "fourlepton_M2": 1.0065010768130378,
+   "mass": 0.0,
+   "pair": 0.13535967073448774,
+   "pair_M2": 638.5102900210768,
+   "phi": 1.800060272216797e-05,
+   "pt": 0.002289062500000938
+  },
+  "parts": {
+   "frame": 3948,
+   "lengths": 80,
+   "numeric": 471880,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/zfp-0.5": {
+  "observable_max": {
+   "collection": 0.4757469732394384,
+   "collection_M2": 3921.0728748850524,
+   "deltaR": 0.00012827938823356533,
+   "dijet": 0.19820837817655956,
+   "dijet_M2": 642.007403511554,
+   "dilepton": 0.10474371084359291,
+   "dilepton_M2": 24.79813101666514,
+   "diphoton": 0.07808485480373406,
+   "diphoton_M2": 27.53612476836497,
+   "energy": 0.4179462880788378,
+   "eta": 7.230043411254883e-05,
+   "fourlepton": 0.03568618695656767,
+   "fourlepton_M2": 6.349985738144824,
+   "mass": 0.0,
+   "pair": 0.39826975597634373,
+   "pair_M2": 2709.923817673698,
+   "phi": 7.233023643493652e-05,
+   "pt": 0.009292968750003183
+  },
+  "parts": {
+   "frame": 3978,
+   "lengths": 80,
+   "numeric": 426440,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/zfp-1": {
+  "observable_max": {
+   "collection": 0.11311033478250465,
+   "collection_M2": 911.4832404181361,
+   "deltaR": 3.2897403767107036e-05,
+   "dijet": 0.045877463526949214,
+   "dijet_M2": 241.6849457230419,
+   "dilepton": 0.010498245400029305,
+   "dilepton_M2": 1.941129331366028,
+   "diphoton": 0.04074928095749897,
+   "diphoton_M2": 10.540663770854735,
+   "energy": 0.10703585245323666,
+   "eta": 1.7881393432617188e-05,
+   "fourlepton": 0.007299459067724001,
+   "fourlepton_M2": 1.0065010768130378,
+   "mass": 0.0,
+   "pair": 0.13535967073448774,
+   "pair_M2": 638.5102900210768,
+   "phi": 1.800060272216797e-05,
+   "pt": 0.002289062500000938
+  },
+  "parts": {
+   "frame": 3928,
+   "lengths": 80,
+   "numeric": 471880,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/zfp-5": {
+  "observable_max": {
+   "collection": 1.9528574368837326,
+   "collection_M2": 15178.22101212293,
+   "deltaR": 0.00097920816692465,
+   "dijet": 0.9648931584299589,
+   "dijet_M2": 4363.916489129886,
+   "dilepton": 0.3280375897804646,
+   "dilepton_M2": 77.73632816552345,
+   "diphoton": 0.41649308598661605,
+   "diphoton_M2": 114.36160857402137,
+   "energy": 1.5526697625830366,
+   "eta": 0.0005641914904117584,
+   "fourlepton": 0.1067592803391193,
+   "fourlepton_M2": 22.72077989436184,
+   "mass": 0.0,
+   "pair": 1.944737726359108,
+   "pair_M2": 11423.665762687102,
+   "phi": 0.0005813837051391602,
+   "pt": 0.03753125000000068
+  },
+  "parts": {
+   "frame": 3948,
+   "lengths": 80,
+   "numeric": 365776,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/zfpPrecision-1": {
+  "observable_max": {
+   "collection": 0.19279131537132344,
+   "collection_M2": 1135.0368809681386,
+   "deltaR": 8.63991863671032e-05,
+   "dijet": 0.04018902307598182,
+   "dijet_M2": 182.3952093506232,
+   "dilepton": 0.0027587477198949273,
+   "dilepton_M2": 0.5116812487522111,
+   "diphoton": 0.047484076225487115,
+   "diphoton_M2": 12.788560514014534,
+   "energy": 0.21992420684637182,
+   "eta": 6.341934204101562e-05,
+   "fourlepton": 0.0011112729051063752,
+   "fourlepton_M2": 0.23638403497716354,
+   "mass": 0.0,
+   "pair": 0.23013422813733087,
+   "pair_M2": 619.1735619730316,
+   "phi": 3.504753112792969e-05,
+   "pt": 0.007537109375000739
+  },
+  "parts": {
+   "frame": 3968,
+   "lengths": 80,
+   "numeric": 477368,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/C/zfpRate-1": {
+  "observable_max": {
+   "collection": 0.31352724633916296,
+   "collection_M2": 1899.910474166274,
+   "deltaR": 0.0002715092507585837,
+   "dijet": 0.16592669229476087,
+   "dijet_M2": 1156.3104498200119,
+   "dilepton": 0.008268448664679795,
+   "dilepton_M2": 1.9541084853226494,
+   "diphoton": 0.034202932831476573,
+   "diphoton_M2": 8.847088403606904,
+   "energy": 0.2473259279922786,
+   "eta": 0.0002071857452392578,
+   "fourlepton": 0.0028732217093789814,
+   "fourlepton_M2": 0.6111713082718779,
+   "mass": 0.0,
+   "pair": 0.29551447834751343,
+   "pair_M2": 1458.0180920027196,
+   "phi": 0.00011444091796875,
+   "pt": 0.01234570312499983
+  },
+  "parts": {
+   "frame": 3918,
+   "lengths": 80,
+   "numeric": 455328,
+   "patch": 0,
+   "side_mass_fixed": 484974
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "283608/D/ntuple-lz4": {
+  "observable_max": {},
+  "parts": {
+   "file": 1071175,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/D/ntuple-lzma": {
+  "observable_max": {},
+  "parts": {
+   "file": 992655,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/D/ntuple-zlib": {
+  "observable_max": {},
+  "parts": {
+   "file": 1012301,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/D/ntuple-zstd": {
+  "observable_max": {},
+  "parts": {
+   "file": 1029301,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/D/tree-lz4": {
+  "observable_max": {},
+  "parts": {
+   "file": 2281562,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/D/tree-lzma": {
+  "observable_max": {},
+  "parts": {
+   "file": 1370120,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/D/tree-zlib": {
+  "observable_max": {},
+  "parts": {
+   "file": 1822064,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "283608/D/tree-zstd": {
+  "observable_max": {},
+  "parts": {
+   "file": 1839522,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/boa": {
+  "observable_max": {},
+  "parts": {
+   "frame": 3889,
+   "streams": 2462379,
+   "weights": 46547850
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/col-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1475630,
+   "frame": 3709
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/col-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1295728,
+   "frame": 3719
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/col-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1349439,
+   "frame": 3699
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/col-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1324585,
+   "frame": 3709
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/col-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1353683,
+   "frame": 3699
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/col-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1352533,
+   "frame": 3699
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/col-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1338521,
+   "frame": 3699
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/col-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1344372,
+   "frame": 3719
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/row-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1500996,
+   "frame": 3709
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/row-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1325524,
+   "frame": 3719
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/row-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1363516,
+   "frame": 3699
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/row-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1329497,
+   "frame": 3709
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/row-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1368163,
+   "frame": 3699
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/row-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1368720,
+   "frame": 3699
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/row-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1350694,
+   "frame": 3699
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/row-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1385010,
+   "frame": 3719
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/shuffle-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1345078,
+   "frame": 3749
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/shuffle-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1221900,
+   "frame": 3759
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/shuffle-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1299769,
+   "frame": 3739
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/shuffle-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1221349,
+   "frame": 3749
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/shuffle-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1276177,
+   "frame": 3739
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/shuffle-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1279795,
+   "frame": 3739
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/shuffle-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1259803,
+   "frame": 3739
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/shuffle-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 1283647,
+   "frame": 3759
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/A/zfpExact": {
+  "observable_max": {},
+  "parts": {
+   "frame": 3899,
+   "lengths": 80,
+   "numeric": 868352,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/B/athena-0.01": {
+  "observable_max": {
+   "collection": 0.05315209857781156,
+   "collection_M2": 631.0134197100997,
+   "deltaR": 4.581569576345146e-05,
+   "dijet": 0.03819827782808716,
+   "dijet_M2": 319.06929310783744,
+   "dilepton": 0.0012840443453114858,
+   "dilepton_M2": 0.23332693429620122,
+   "diphoton": 0.001776241354150443,
+   "diphoton_M2": 0.7584574272914324,
+   "energy": 0.09257009453904175,
+   "eta": 3.0517578125e-05,
+   "fourlepton": 0.0006790636825257934,
+   "fourlepton_M2": 0.4476022714661667,
+   "mass": 0.0,
+   "pair": 0.052456311016158,
+   "pair_M2": 319.06929310783744,
+   "phi": 1.52587890625e-05,
+   "pt": 0.004000000000019099
+  },
+  "parts": {
+   "frame": 3929,
+   "lengths": 80,
+   "numeric": 563543,
+   "patch": 59896,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/athena-0.1": {
+  "observable_max": {
+   "collection": 0.19496216868719785,
+   "collection_M2": 1944.5341399237514,
+   "deltaR": 0.00017722711364154264,
+   "dijet": 0.14731933978146117,
+   "dijet_M2": 1138.7257727310061,
+   "dilepton": 0.0036763119431668656,
+   "dilepton_M2": 0.8208498780659284,
+   "diphoton": 0.007474296286858362,
+   "diphoton_M2": 9.093497026246041,
+   "energy": 0.30216213738458464,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.003582707884731917,
+   "fourlepton_M2": 2.3615180199267343,
+   "mass": 0.0,
+   "pair": 0.17833767834235914,
+   "pair_M2": 1275.2531804293394,
+   "phi": 6.103515625e-05,
+   "pt": 0.0158125000000382
+  },
+  "parts": {
+   "frame": 3919,
+   "lengths": 80,
+   "numeric": 520468,
+   "patch": 46578,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/athena-0.5": {
+  "observable_max": {
+   "collection": 1.1171202103796531,
+   "collection_M2": 13260.969471745193,
+   "deltaR": 0.000722621484656627,
+   "dijet": 0.48903405640112396,
+   "dijet_M2": 2608.337310488336,
+   "dilepton": 0.022157813787998748,
+   "dilepton_M2": 6.335723515661812,
+   "diphoton": 0.019613904711377472,
+   "diphoton_M2": 40.21304655726999,
+   "energy": 1.292014497701075,
+   "eta": 0.00048732757568359375,
+   "fourlepton": 0.010129456326325226,
+   "fourlepton_M2": 3.8603344393341104,
+   "mass": 0.0,
+   "pair": 0.716810795697711,
+   "pair_M2": 5923.930754948407,
+   "phi": 0.000244140625,
+   "pt": 0.06218750000005002
+  },
+  "parts": {
+   "frame": 3919,
+   "lengths": 80,
+   "numeric": 450826,
+   "patch": 103743,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/athena-1": {
+  "observable_max": {
+   "collection": 0.19496216868719785,
+   "collection_M2": 1944.5341399237514,
+   "deltaR": 0.00017722711364154264,
+   "dijet": 0.14731933978146117,
+   "dijet_M2": 1138.7257727310061,
+   "dilepton": 0.0036763119431668656,
+   "dilepton_M2": 0.8255397072207415,
+   "diphoton": 0.007474296286858362,
+   "diphoton_M2": 9.093497026246041,
+   "energy": 0.30216213738458464,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.003582707884731917,
+   "fourlepton_M2": 2.3615180199267343,
+   "mass": 0.0,
+   "pair": 0.17833767834235914,
+   "pair_M2": 1275.2531804293394,
+   "phi": 6.103515625e-05,
+   "pt": 0.0158125000000382
+  },
+  "parts": {
+   "frame": 3899,
+   "lengths": 80,
+   "numeric": 529698,
+   "patch": 29501,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/athena-5": {
+  "observable_max": {
+   "collection": 12.982012491640035,
+   "collection_M2": 147833.70440066606,
+   "deltaR": 0.01125196761093128,
+   "dijet": 7.636903466888725,
+   "dijet_M2": 36550.70594296791,
+   "dilepton": 0.18185347396290297,
+   "dilepton_M2": 40.53281233016605,
+   "diphoton": 0.7436269590216398,
+   "diphoton_M2": 1559.0811101433355,
+   "energy": 21.312614932684482,
+   "eta": 0.007805824279785156,
+   "fourlepton": 0.12564119612642344,
+   "fourlepton_M2": 37.337287527920125,
+   "mass": 0.0,
+   "pair": 10.322264276432634,
+   "pair_M2": 73215.95069041103,
+   "phi": 0.003905773162841797,
+   "pt": 1.011812500000019
+  },
+  "parts": {
+   "frame": 3869,
+   "lengths": 80,
+   "numeric": 190958,
+   "patch": 411977,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 4,
+   "mass90": 1,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/mx-0.01": {
+  "observable_max": {
+   "collection": 0.09640564890514725,
+   "collection_M2": 675.5489424541593,
+   "deltaR": 0.05269489304813124,
+   "dijet": 0.0669780874168282,
+   "dijet_M2": 559.4682758636773,
+   "dilepton": 0.002833456308664495,
+   "dilepton_M2": 0.7040607645831187,
+   "diphoton": 0.003614186137156139,
+   "diphoton_M2": 6.012816529488191,
+   "energy": 2.8800327980205793,
+   "eta": 0.048394263351378086,
+   "fourlepton": 0.0022640638007658254,
+   "fourlepton_M2": 0.6731000622203283,
+   "mass": 0.0,
+   "pair": 0.07754262119897248,
+   "pair_M2": 559.4682758636773,
+   "phi": 0.0563208107507811,
+   "pt": 0.9137923981238991
+  },
+  "parts": {
+   "frame": 3359,
+   "numeric": 1209054
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 1,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/mx-0.1": {
+  "observable_max": {
+   "collection": 0.8121627234932021,
+   "collection_M2": 13266.754618182778,
+   "deltaR": 0.10209212318750627,
+   "dijet": 0.5763429979749617,
+   "dijet_M2": 2286.097529827617,
+   "dilepton": 0.029762848903899908,
+   "dilepton_M2": 5.447995966933377,
+   "diphoton": 0.11498478128453371,
+   "diphoton_M2": 108.97537482134067,
+   "energy": 2.8800327980205793,
+   "eta": 0.09893896898910537,
+   "fourlepton": 0.025772896697191072,
+   "fourlepton_M2": 9.822450630897947,
+   "mass": 0.0,
+   "pair": 0.6366869035468881,
+   "pair_M2": 3870.799118867144,
+   "phi": 0.0663825551808169,
+   "pt": 3.9928102650412427
+  },
+  "parts": {
+   "frame": 3359,
+   "numeric": 1111071
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 1,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/mx-0.5": {
+  "observable_max": {
+   "collection": 4.079381280876987,
+   "collection_M2": 52580.13253172487,
+   "deltaR": 0.10207648783041368,
+   "dijet": 2.7583650139845304,
+   "dijet_M2": 14306.683801726438,
+   "dilepton": 0.1641274221123723,
+   "dilepton_M2": 29.457118045791503,
+   "diphoton": 0.3431675891340831,
+   "diphoton_M2": 149.96542803486227,
+   "energy": 5.415585449080936,
+   "eta": 0.09893896236278632,
+   "fourlepton": 0.12083571627354672,
+   "fourlepton_M2": 35.9390074276962,
+   "mass": 0.0,
+   "pair": 4.199651208235991,
+   "pair_M2": 47912.014817900956,
+   "phi": 0.08804908783288568,
+   "pt": 7.486540644707247
+  },
+  "parts": {
+   "frame": 3359,
+   "numeric": 1047980
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 6,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {}
+ },
+ "300487/B/mx-1": {
+  "observable_max": {
+   "collection": 7.8968641094952545,
+   "collection_M2": 59202.27429045364,
+   "deltaR": 0.1093290743291373,
+   "dijet": 9.243405068088123,
+   "dijet_M2": 48468.74177447427,
+   "dilepton": 0.44901653206774483,
+   "dilepton_M2": 89.68855085746691,
+   "diphoton": 1.364833373463398,
+   "diphoton_M2": 2864.374184272019,
+   "energy": 20.566485500093677,
+   "eta": 0.10872830760178243,
+   "fourlepton": 0.35475692665727365,
+   "fourlepton_M2": 135.06837091490888,
+   "mass": 0.0,
+   "pair": 9.243405068088123,
+   "pair_M2": 73524.80478699878,
+   "phi": 0.12313389181893175,
+   "pt": 8.564031206524703
+  },
+  "parts": {
+   "frame": 3359,
+   "numeric": 1014561
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 6,
+   "mass90": 2,
+   "pt25": 5
+  },
+  "undefined": {}
+ },
+ "300487/B/mx-5": {
+  "observable_max": {
+   "collection": 20.047983212303734,
+   "collection_M2": 238407.38416772336,
+   "deltaR": 0.13109862559966068,
+   "dijet": 13.166664051652333,
+   "dijet_M2": 65123.6684880862,
+   "dilepton": 0.45904580493177605,
+   "dilepton_M2": 164.35137719310296,
+   "diphoton": 1.5957137928143652,
+   "diphoton_M2": 2651.5544015869964,
+   "energy": 21.89686224259276,
+   "eta": 0.1120586393245242,
+   "fourlepton": 0.36989223637561963,
+   "fourlepton_M2": 140.82531430458766,
+   "mass": 0.0,
+   "pair": 18.628171778555043,
+   "pair_M2": 149071.67480046116,
+   "phi": 0.12313389181893175,
+   "pt": 8.859507803638166
+  },
+  "parts": {
+   "frame": 3359,
+   "numeric": 967900
+  },
+  "transitions": {
+   "close04": 2,
+   "eta25": 6,
+   "mass90": 4,
+   "pt25": 12
+  },
+  "undefined": {}
+ },
+ "300487/B/qpet-0.01": {
+  "observable_max": {
+   "collection": 0.011241448113196384,
+   "collection_M2": 138.17523142695427,
+   "deltaR": 0.0,
+   "dijet": 0.007069899847920169,
+   "dijet_M2": 26.74824715871364,
+   "dilepton": 0.00128539070340139,
+   "dilepton_M2": 0.358562038938544,
+   "diphoton": 0.0018746167108361078,
+   "diphoton_M2": 0.3990514626384538,
+   "energy": 0.00591817072415779,
+   "eta": 0.0,
+   "fourlepton": 0.0005498142014346286,
+   "fourlepton_M2": 0.19560190158154,
+   "mass": 0.0,
+   "pair": 0.009440254387754976,
+   "pair_M2": 38.237816580571234,
+   "phi": 0.0,
+   "pt": 0.0001188964843747975
+  },
+  "parts": {
+   "frame": 3999,
+   "lengths": 80,
+   "numeric": 787773,
+   "patch": 347,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/qpet-0.1": {
+  "observable_max": {
+   "collection": 0.07188211241282261,
+   "collection_M2": 1057.8307150378823,
+   "deltaR": 1.8693433827543515e-05,
+   "dijet": 0.036299499812457725,
+   "dijet_M2": 139.40981593355536,
+   "dilepton": 0.0043903131868603396,
+   "dilepton_M2": 0.8525871687706967,
+   "diphoton": 0.008993524430664479,
+   "diphoton_M2": 2.0139735078137164,
+   "energy": 0.029842967213426164,
+   "eta": 9.015202522277832e-06,
+   "fourlepton": 0.004157410351474766,
+   "fourlepton_M2": 0.5367451647398411,
+   "mass": 0.0,
+   "pair": 0.0519684215162215,
+   "pair_M2": 241.1143737565726,
+   "phi": 8.91461968421936e-06,
+   "pt": 0.0005949707031249751
+  },
+  "parts": {
+   "frame": 3999,
+   "lengths": 80,
+   "numeric": 747940,
+   "patch": 1666,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/qpet-0.5": {
+  "observable_max": {
+   "collection": 0.2688635253553002,
+   "collection_M2": 3956.5547020435333,
+   "deltaR": 9.090041682591199e-05,
+   "dijet": 0.08940489232077198,
+   "dijet_M2": 387.04618060495704,
+   "dilepton": 0.03365699909781483,
+   "dilepton_M2": 4.049085330174876,
+   "diphoton": 0.040100673095253114,
+   "diphoton_M2": 10.952664231230301,
+   "energy": 0.11972523879398977,
+   "eta": 3.600120544433594e-05,
+   "fourlepton": 0.010788185679558637,
+   "fourlepton_M2": 5.298093306089868,
+   "mass": 0.0,
+   "pair": 0.18698316632207934,
+   "pair_M2": 1024.5104106310755,
+   "phi": 3.5643577575683594e-05,
+   "pt": 0.0023818359375002984
+  },
+  "parts": {
+   "frame": 4019,
+   "lengths": 80,
+   "numeric": 626322,
+   "patch": 9709,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/qpet-1": {
+  "observable_max": {
+   "collection": 0.6390899264861218,
+   "collection_M2": 6847.386860072613,
+   "deltaR": 0.0002334780930279834,
+   "dijet": 0.24061360189284642,
+   "dijet_M2": 956.9442752748728,
+   "dilepton": 0.08008196067723361,
+   "dilepton_M2": 22.34552242043719,
+   "diphoton": 0.11907548834460613,
+   "diphoton_M2": 25.333311563095776,
+   "energy": 0.30071616515624555,
+   "eta": 9.012222290039062e-05,
+   "fourlepton": 0.043884739702974684,
+   "fourlepton_M2": 14.207772847359593,
+   "mass": 0.0,
+   "pair": 0.5191612180487937,
+   "pair_M2": 2840.4699179735035,
+   "phi": 8.922815322875977e-05,
+   "pt": 0.005945312499989086
+  },
+  "parts": {
+   "frame": 4029,
+   "lengths": 80,
+   "numeric": 517286,
+   "patch": 44369,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/qpet-5": {
+  "observable_max": {
+   "collection": 1.0126603306621291,
+   "collection_M2": 12821.866958379745,
+   "deltaR": 0.0004633472784751902,
+   "dijet": 0.43402949938990787,
+   "dijet_M2": 2702.4342763759196,
+   "dilepton": 0.17064810297702593,
+   "dilepton_M2": 47.57369254277364,
+   "diphoton": 0.30500398009004925,
+   "diphoton_M2": 79.97306610456508,
+   "energy": 0.6125351050314976,
+   "eta": 0.00018024444580078125,
+   "fourlepton": 0.08117989865058917,
+   "fourlepton_M2": 26.2720029213815,
+   "mass": 0.0,
+   "pair": 0.926501429455584,
+   "pair_M2": 3911.4628735426813,
+   "phi": 0.00017845630645751953,
+   "pt": 0.011910644531250014
+  },
+  "parts": {
+   "frame": 4009,
+   "lengths": 80,
+   "numeric": 474489,
+   "patch": 88966,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {}
+ },
+ "300487/B/sz-0.01": {
+  "observable_max": {
+   "collection": 0.0942209555955742,
+   "collection_M2": 1352.574264332652,
+   "deltaR": 1.6795819139048263e-05,
+   "dijet": 0.03574957914099741,
+   "dijet_M2": 68.83438619971275,
+   "dilepton": 0.003145171269864022,
+   "dilepton_M2": 0.6931440303960699,
+   "diphoton": 0.003326100488749262,
+   "diphoton_M2": 4.188579259905964,
+   "energy": 0.05206544319071327,
+   "eta": 9.98377799987793e-06,
+   "fourlepton": 0.0012459592155025234,
+   "fourlepton_M2": 0.20458066738865455,
+   "mass": 0.0,
+   "pair": 0.08441686917331026,
+   "pair_M2": 481.8982507158071,
+   "phi": 9.98377799987793e-06,
+   "pt": 0.0010000000000047748
+  },
+  "parts": {
+   "frame": 3939,
+   "lengths": 80,
+   "numeric": 723439,
+   "patch": 656569,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/sz-0.1": {
+  "observable_max": {
+   "collection": 0.5093839334949735,
+   "collection_M2": 7679.71954228729,
+   "deltaR": 0.00012981307475801174,
+   "dijet": 0.1396403918448641,
+   "dijet_M2": 544.7825255552307,
+   "dilepton": 0.020039722161456552,
+   "dilepton_M2": 3.292770826514243,
+   "diphoton": 0.05796985476899863,
+   "diphoton_M2": 16.702657971614826,
+   "energy": 0.31096140700515207,
+   "eta": 4.997849464416504e-05,
+   "fourlepton": 0.014179887127852453,
+   "fourlepton_M2": 5.977879278492765,
+   "mass": 0.0,
+   "pair": 0.3325720389873368,
+   "pair_M2": 1168.3264730195515,
+   "phi": 4.997849464416504e-05,
+   "pt": 0.005000000000052296
+  },
+  "parts": {
+   "frame": 3929,
+   "lengths": 80,
+   "numeric": 552387,
+   "patch": 501566,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/sz-0.5": {
+  "observable_max": {
+   "collection": 2.2707392901538697,
+   "collection_M2": 27447.441413275898,
+   "deltaR": 0.0005146628663961206,
+   "dijet": 1.068193402283896,
+   "dijet_M2": 3037.643957070075,
+   "dilepton": 0.11742760894169635,
+   "dilepton_M2": 19.176929118608314,
+   "diphoton": 0.2566899994648395,
+   "diphoton_M2": 161.5967603418976,
+   "energy": 1.156144797453635,
+   "eta": 0.00019997358322143555,
+   "fourlepton": 0.049117892348647274,
+   "fourlepton_M2": 23.336977526545525,
+   "mass": 0.0,
+   "pair": 1.4371046903720526,
+   "pair_M2": 5529.247967235744,
+   "phi": 0.00019997358322143555,
+   "pt": 0.020000000000038654
+  },
+  "parts": {
+   "frame": 3959,
+   "lengths": 80,
+   "numeric": 437970,
+   "patch": 440914,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/sz-1": {
+  "observable_max": {
+   "collection": 0.5089744734887063,
+   "collection_M2": 7019.969157956541,
+   "deltaR": 0.00012981307475801174,
+   "dijet": 0.16503226773352253,
+   "dijet_M2": 544.7825255552307,
+   "dilepton": 0.08512323868055205,
+   "dilepton_M2": 23.75263527410425,
+   "diphoton": 0.08893797623223065,
+   "diphoton_M2": 22.33262925967574,
+   "energy": 0.31096140700515207,
+   "eta": 4.999339580535889e-05,
+   "fourlepton": 0.029966795631580112,
+   "fourlepton_M2": 6.452525633731057,
+   "mass": 0.0,
+   "pair": 0.4343161244964904,
+   "pair_M2": 2068.262654421851,
+   "phi": 4.997849464416504e-05,
+   "pt": 0.005000000000052296
+  },
+  "parts": {
+   "frame": 3909,
+   "lengths": 80,
+   "numeric": 552387,
+   "patch": 20712,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 1,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/sz-5": {
+  "observable_max": {
+   "collection": 8.734718682282619,
+   "collection_M2": 142599.06342238188,
+   "deltaR": 0.00257018198701342,
+   "dijet": 3.838302412883422,
+   "dijet_M2": 13367.578427984845,
+   "dilepton": 0.40888961780648003,
+   "dilepton_M2": 89.91300507770757,
+   "diphoton": 0.5117015864356347,
+   "diphoton_M2": 392.37021599453874,
+   "energy": 5.622682048371871,
+   "eta": 0.0009999275207519531,
+   "fourlepton": 0.3165100423263141,
+   "fourlepton_M2": 102.35669497593699,
+   "mass": 0.0,
+   "pair": 7.423107411152614,
+   "pair_M2": 36068.62254437525,
+   "phi": 0.0009998977184295654,
+   "pt": 0.10000000000000142
+  },
+  "parts": {
+   "frame": 3929,
+   "lengths": 80,
+   "numeric": 350313,
+   "patch": 430225,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 2,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/szRel-1": {
+  "observable_max": {
+   "collection": 1.104392623242802,
+   "collection_M2": 6257.785914383829,
+   "deltaR": 0.00021197826831675926,
+   "dijet": 0.3243056550218171,
+   "dijet_M2": 1743.5585508309305,
+   "dilepton": 0.14805158827292075,
+   "dilepton_M2": 41.27752675100783,
+   "diphoton": 0.14455294560039533,
+   "diphoton_M2": 38.23428783053532,
+   "energy": 0.5408379300624802,
+   "eta": 9.584426879882812e-05,
+   "fourlepton": 0.0481149688243363,
+   "fourlepton_M2": 7.566408153210432,
+   "mass": 0.0,
+   "pair": 0.6466072217342571,
+   "pair_M2": 3049.5305105233565,
+   "phi": 6.282329559326172e-05,
+   "pt": 0.00965039062499784
+  },
+  "parts": {
+   "frame": 3979,
+   "lengths": 80,
+   "numeric": 507819,
+   "patch": 40517,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/zfp-0.01": {
+  "observable_max": {
+   "collection": 0.046121758590288664,
+   "collection_M2": 485.7378927692771,
+   "deltaR": 7.438371018242407e-06,
+   "dijet": 0.025856163710614055,
+   "dijet_M2": 84.13751729298383,
+   "dilepton": 0.0021470083177348442,
+   "dilepton_M2": 0.33574568432777596,
+   "diphoton": 0.0038651920553007812,
+   "diphoton_M2": 2.299603153485805,
+   "energy": 0.02401330338864227,
+   "eta": 4.291534423828125e-06,
+   "fourlepton": 0.002244436302703434,
+   "fourlepton_M2": 0.47459008267105673,
+   "mass": 0.0,
+   "pair": 0.025856163710614055,
+   "pair_M2": 114.1529940860346,
+   "phi": 4.5299530029296875e-06,
+   "pt": 0.0005703125000025011
+  },
+  "parts": {
+   "frame": 3949,
+   "lengths": 80,
+   "numeric": 623096,
+   "patch": 257732,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/zfp-0.1": {
+  "observable_max": {
+   "collection": 0.1390157989699219,
+   "collection_M2": 1476.1790838763118,
+   "deltaR": 3.152073623580165e-05,
+   "dijet": 0.06504853007072597,
+   "dijet_M2": 203.52196057327092,
+   "dilepton": 0.010642621396421248,
+   "dilepton_M2": 1.6370573114272702,
+   "diphoton": 0.03273157045222774,
+   "diphoton_M2": 5.493812265631277,
+   "energy": 0.08984019462047854,
+   "eta": 1.7523765563964844e-05,
+   "fourlepton": 0.010493699269304102,
+   "fourlepton_M2": 1.8816989882889175,
+   "mass": 0.0,
+   "pair": 0.11009909178002886,
+   "pair_M2": 497.7990503832698,
+   "phi": 1.7404556274414062e-05,
+   "pt": 0.0022812500000100044
+  },
+  "parts": {
+   "frame": 3939,
+   "lengths": 80,
+   "numeric": 568136,
+   "patch": 11689,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/zfp-0.5": {
+  "observable_max": {
+   "collection": 0.6163568905094507,
+   "collection_M2": 7184.013269342482,
+   "deltaR": 0.00012306162917585795,
+   "dijet": 0.2604541682967465,
+   "dijet_M2": 956.2923857755959,
+   "dilepton": 0.046508053922707404,
+   "dilepton_M2": 12.97572772107742,
+   "diphoton": 0.11325801268584712,
+   "diphoton_M2": 25.10362299954795,
+   "energy": 0.43611660451347234,
+   "eta": 7.295608520507812e-05,
+   "fourlepton": 0.03561009848723984,
+   "fourlepton_M2": 9.786891591502354,
+   "mass": 0.0,
+   "pair": 0.45741092951834617,
+   "pair_M2": 2881.1684103943408,
+   "phi": 7.081031799316406e-05,
+   "pt": 0.009421875000001023
+  },
+  "parts": {
+   "frame": 3969,
+   "lengths": 80,
+   "numeric": 513168,
+   "patch": 22904,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/zfp-1": {
+  "observable_max": {
+   "collection": 0.1390157989699219,
+   "collection_M2": 1476.1790838763118,
+   "deltaR": 3.152073623580165e-05,
+   "dijet": 0.06504853007072597,
+   "dijet_M2": 203.52196057327092,
+   "dilepton": 0.010642621396421248,
+   "dilepton_M2": 1.6370573114272702,
+   "diphoton": 0.04181791820134606,
+   "diphoton_M2": 7.607360471140055,
+   "energy": 0.08984019462047854,
+   "eta": 1.7523765563964844e-05,
+   "fourlepton": 0.010493699269304102,
+   "fourlepton_M2": 1.8286815248138737,
+   "mass": 0.0,
+   "pair": 0.11009909178002886,
+   "pair_M2": 497.7990503832698,
+   "phi": 1.7404556274414062e-05,
+   "pt": 0.0022812500000100044
+  },
+  "parts": {
+   "frame": 3919,
+   "lengths": 80,
+   "numeric": 568136,
+   "patch": 1483,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/zfp-5": {
+  "observable_max": {
+   "collection": 2.8022586526330997,
+   "collection_M2": 33870.66422072798,
+   "deltaR": 0.0010572326017848077,
+   "dijet": 1.3269144020839576,
+   "dijet_M2": 3820.137178509496,
+   "dilepton": 0.3018042013042077,
+   "dilepton_M2": 49.05961876623314,
+   "diphoton": 0.4048211344088628,
+   "diphoton_M2": 90.3280539594125,
+   "energy": 1.5260633008817877,
+   "eta": 0.0005633831024169922,
+   "fourlepton": 0.1618907968680645,
+   "fourlepton_M2": 26.734052181840525,
+   "mass": 0.0,
+   "pair": 1.6317073302693643,
+   "pair_M2": 7913.63475711178,
+   "phi": 0.0005543231964111328,
+   "pt": 0.03807812499999841
+  },
+  "parts": {
+   "frame": 3939,
+   "lengths": 80,
+   "numeric": 439872,
+   "patch": 145284,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 1,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 2
+  },
+  "undefined": {}
+ },
+ "300487/B/zfpPrecision-1": {
+  "observable_max": {
+   "collection": 0.12800465200120925,
+   "collection_M2": 1075.4473046772182,
+   "deltaR": 8.997533719856676e-05,
+   "dijet": 0.07815428573303507,
+   "dijet_M2": 652.8239858709276,
+   "dilepton": 0.011637835125441143,
+   "dilepton_M2": 3.2465453508084465,
+   "diphoton": 0.031594154519623885,
+   "diphoton_M2": 5.471045523338944,
+   "energy": 0.1428691875221375,
+   "eta": 6.961822509765625e-05,
+   "fourlepton": 0.0030264594440154724,
+   "fourlepton_M2": 1.8735138428601203,
+   "mass": 0.0,
+   "pair": 0.10946499831970868,
+   "pair_M2": 652.8239858709276,
+   "phi": 3.6269426345825195e-05,
+   "pt": 0.007156249999979991
+  },
+  "parts": {
+   "frame": 3959,
+   "lengths": 80,
+   "numeric": 576352,
+   "patch": 11137,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/B/zfpRate-1": {
+  "observable_max": {
+   "collection": 0.24804925027092395,
+   "collection_M2": 2664.5939173549414,
+   "deltaR": 0.00022035866233593993,
+   "dijet": 0.12805148608867967,
+   "dijet_M2": 788.2289849556983,
+   "dilepton": 0.005375298225246183,
+   "dilepton_M2": 0.9889809332125878,
+   "diphoton": 0.04290937096557457,
+   "diphoton_M2": 14.376599119976163,
+   "energy": 0.30642191874107993,
+   "eta": 0.0001671314239501953,
+   "fourlepton": 0.004676165314435821,
+   "fourlepton_M2": 3.0823018155933823,
+   "mass": 0.0,
+   "pair": 0.2845447013278317,
+   "pair_M2": 1147.830572128296,
+   "phi": 0.00015115737915039062,
+   "pt": 0.023374999999987267
+  },
+  "parts": {
+   "frame": 3909,
+   "lengths": 80,
+   "numeric": 550248,
+   "patch": 25080,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/athena-0.01": {
+  "observable_max": {
+   "collection": 0.06845382870869798,
+   "collection_M2": 928.5997156947851,
+   "deltaR": 5.709465388292756e-05,
+   "dijet": 0.0592279333359329,
+   "dijet_M2": 319.06929310783744,
+   "dilepton": 0.0012840443453114858,
+   "dilepton_M2": 0.23332693429620122,
+   "diphoton": 0.0020394239921870394,
+   "diphoton_M2": 0.9833312688351725,
+   "energy": 0.09257009453904175,
+   "eta": 3.0517578125e-05,
+   "fourlepton": 0.0010747903588992358,
+   "fourlepton_M2": 0.4476022714661667,
+   "mass": 0.0,
+   "pair": 0.0592279333359329,
+   "pair_M2": 332.7709871828556,
+   "phi": 1.52587890625e-05,
+   "pt": 0.004000000000019099
+  },
+  "parts": {
+   "frame": 3939,
+   "lengths": 80,
+   "numeric": 602130,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/athena-0.1": {
+  "observable_max": {
+   "collection": 0.2812640519177876,
+   "collection_M2": 3624.212156690657,
+   "deltaR": 0.000219869021544028,
+   "dijet": 0.13632415716892865,
+   "dijet_M2": 1138.7257727310061,
+   "dilepton": 0.0036763119431668656,
+   "dilepton_M2": 0.8255397072207415,
+   "diphoton": 0.007474296286858362,
+   "diphoton_M2": 9.093497026246041,
+   "energy": 0.38303280666332284,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.003582707884731917,
+   "fourlepton_M2": 2.3615180199267343,
+   "mass": 0.0,
+   "pair": 0.2931828543141819,
+   "pair_M2": 3343.65180901438,
+   "phi": 6.103515625e-05,
+   "pt": 0.0158125000000382
+  },
+  "parts": {
+   "frame": 3929,
+   "lengths": 80,
+   "numeric": 544931,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/athena-0.5": {
+  "observable_max": {
+   "collection": 1.4864242626736086,
+   "collection_M2": 14482.802746180445,
+   "deltaR": 0.0009634838352905462,
+   "dijet": 1.0745620503348619,
+   "dijet_M2": 5730.710485657677,
+   "dilepton": 0.022157813787998748,
+   "dilepton_M2": 6.335723515661812,
+   "diphoton": 0.019613904711377472,
+   "diphoton_M2": 40.21304655726999,
+   "energy": 1.292014497701075,
+   "eta": 0.00048828125,
+   "fourlepton": 0.013251698997862604,
+   "fourlepton_M2": 3.8603344393341104,
+   "mass": 0.0,
+   "pair": 1.3616600501836729,
+   "pair_M2": 10869.445470463485,
+   "phi": 0.000244140625,
+   "pt": 0.06218750000005002
+  },
+  "parts": {
+   "frame": 3929,
+   "lengths": 80,
+   "numeric": 509430,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/athena-1": {
+  "observable_max": {
+   "collection": 0.2812640519177876,
+   "collection_M2": 3624.212156690657,
+   "deltaR": 0.000219869021544028,
+   "dijet": 0.13632415716892865,
+   "dijet_M2": 1138.7257727310061,
+   "dilepton": 0.0036763119431668656,
+   "dilepton_M2": 0.8255397072207415,
+   "diphoton": 0.007474296286858362,
+   "diphoton_M2": 9.093497026246041,
+   "energy": 0.38303280666332284,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.003582707884731917,
+   "fourlepton_M2": 2.3615180199267343,
+   "mass": 0.0,
+   "pair": 0.2931828543141819,
+   "pair_M2": 3343.65180901438,
+   "phi": 6.103515625e-05,
+   "pt": 0.0158125000000382
+  },
+  "parts": {
+   "frame": 3909,
+   "lengths": 80,
+   "numeric": 544931,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/athena-5": {
+  "observable_max": {
+   "collection": 20.66770509652497,
+   "collection_M2": 181233.61902251095,
+   "deltaR": 0.01540632191414204,
+   "dijet": 11.61168732792612,
+   "dijet_M2": 61803.5427094046,
+   "dilepton": 0.3331805522083755,
+   "dilepton_M2": 93.05274933616965,
+   "diphoton": 0.8831127714020113,
+   "diphoton_M2": 1851.4025373633485,
+   "energy": 27.052724888203556,
+   "eta": 0.007805824279785156,
+   "fourlepton": 0.18346541530607396,
+   "fourlepton_M2": 76.25586989489966,
+   "mass": 0.0,
+   "pair": 18.917631069314666,
+   "pair_M2": 132639.53573451936,
+   "phi": 0.00390625,
+   "pt": 1.0165624999999636
+  },
+  "parts": {
+   "frame": 3879,
+   "lengths": 80,
+   "numeric": 371901,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 3,
+   "eta25": 7,
+   "mass90": 2,
+   "pt25": 0
+  },
+  "undefined": {
+   "diphoton_changed": 1,
+   "pair_changed": 1
+  }
+ },
+ "300487/C/qpet-0.01": {
+  "observable_max": {
+   "collection": 0.011241448113196384,
+   "collection_M2": 138.17523142695427,
+   "deltaR": 0.0,
+   "dijet": 0.007069899847920169,
+   "dijet_M2": 26.74824715871364,
+   "dilepton": 0.00128539070340139,
+   "dilepton_M2": 0.358562038938544,
+   "diphoton": 0.0018746167108361078,
+   "diphoton_M2": 0.3990514626384538,
+   "energy": 0.00591817072415779,
+   "eta": 0.0,
+   "fourlepton": 0.0005498142014346286,
+   "fourlepton_M2": 0.19560190158154,
+   "mass": 0.0,
+   "pair": 0.009440254387754976,
+   "pair_M2": 38.237816580571234,
+   "phi": 0.0,
+   "pt": 0.0001188964843747975
+  },
+  "parts": {
+   "frame": 4009,
+   "lengths": 80,
+   "numeric": 787773,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/qpet-0.1": {
+  "observable_max": {
+   "collection": 0.07188211241282261,
+   "collection_M2": 1057.8307150378823,
+   "deltaR": 1.8693433827543515e-05,
+   "dijet": 0.036299499812457725,
+   "dijet_M2": 139.40981593355536,
+   "dilepton": 0.0043903131868603396,
+   "dilepton_M2": 0.8525871687706967,
+   "diphoton": 0.008993524430664479,
+   "diphoton_M2": 2.0139735078137164,
+   "energy": 0.029842967213426164,
+   "eta": 9.015202522277832e-06,
+   "fourlepton": 0.004157410351474766,
+   "fourlepton_M2": 0.5367451647398411,
+   "mass": 0.0,
+   "pair": 0.0519684215162215,
+   "pair_M2": 241.1143737565726,
+   "phi": 8.91461968421936e-06,
+   "pt": 0.0005949707031249751
+  },
+  "parts": {
+   "frame": 4009,
+   "lengths": 80,
+   "numeric": 747940,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/qpet-0.5": {
+  "observable_max": {
+   "collection": 0.22803360578677712,
+   "collection_M2": 3130.5008969455957,
+   "deltaR": 9.090041682591199e-05,
+   "dijet": 0.08940489232077198,
+   "dijet_M2": 387.04618060495704,
+   "dilepton": 0.03349381289279307,
+   "dilepton_M2": 4.029447844761307,
+   "diphoton": 0.040100673095253114,
+   "diphoton_M2": 10.952664231230301,
+   "energy": 0.11972523879398977,
+   "eta": 3.600120544433594e-05,
+   "fourlepton": 0.011593608103375175,
+   "fourlepton_M2": 5.298093306089868,
+   "mass": 0.0,
+   "pair": 0.18698316632207934,
+   "pair_M2": 1024.5104106310755,
+   "phi": 3.5643577575683594e-05,
+   "pt": 0.0023818359375002984
+  },
+  "parts": {
+   "frame": 4029,
+   "lengths": 80,
+   "numeric": 626322,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/qpet-1": {
+  "observable_max": {
+   "collection": 0.6613688233674111,
+   "collection_M2": 7301.550270803273,
+   "deltaR": 0.00023483603217150373,
+   "dijet": 0.26400191699622155,
+   "dijet_M2": 1312.142970038578,
+   "dilepton": 0.08008196067723361,
+   "dilepton_M2": 22.34552242043719,
+   "diphoton": 0.11907548834460613,
+   "diphoton_M2": 27.22491165217434,
+   "energy": 0.32902155892543306,
+   "eta": 9.012222290039062e-05,
+   "fourlepton": 0.043884739702974684,
+   "fourlepton_M2": 14.207772847359593,
+   "mass": 0.0,
+   "pair": 0.473808620703835,
+   "pair_M2": 2528.050611730665,
+   "phi": 8.922815322875977e-05,
+   "pt": 0.005945312499989086
+  },
+  "parts": {
+   "frame": 4039,
+   "lengths": 80,
+   "numeric": 517286,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/qpet-5": {
+  "observable_max": {
+   "collection": 1.3420487937837606,
+   "collection_M2": 16984.19796537608,
+   "deltaR": 0.0004633472784751902,
+   "dijet": 0.6865991312133701,
+   "dijet_M2": 3662.8877899637446,
+   "dilepton": 0.16582127093724353,
+   "dilepton_M2": 46.22885697687161,
+   "diphoton": 0.30500398009004925,
+   "diphoton_M2": 79.97306610456508,
+   "energy": 0.7297402518220224,
+   "eta": 0.00018024444580078125,
+   "fourlepton": 0.15145842101907192,
+   "fourlepton_M2": 49.005382422525145,
+   "mass": 0.0,
+   "pair": 0.9666776165440751,
+   "pair_M2": 5868.55877430737,
+   "phi": 0.00017845630645751953,
+   "pt": 0.011910644531250014
+  },
+  "parts": {
+   "frame": 4019,
+   "lengths": 80,
+   "numeric": 474489,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {}
+ },
+ "300487/C/sz-0.01": {
+  "observable_max": {
+   "collection": 0.12000735791752959,
+   "collection_M2": 1088.8729902543128,
+   "deltaR": 2.1021577104818334e-05,
+   "dijet": 0.07002811377628859,
+   "dijet_M2": 264.9398386864923,
+   "dilepton": 0.008817012194668905,
+   "dilepton_M2": 2.322628452198842,
+   "diphoton": 0.019602376052958448,
+   "diphoton_M2": 4.695745199898738,
+   "energy": 0.05647067272889217,
+   "eta": 9.998679161071777e-06,
+   "fourlepton": 0.005876940854363966,
+   "fourlepton_M2": 1.5527421734477684,
+   "mass": 0.0,
+   "pair": 0.09995277479856668,
+   "pair_M2": 604.0224183090031,
+   "phi": 9.998679161071777e-06,
+   "pt": 0.0010000000000047748
+  },
+  "parts": {
+   "frame": 3949,
+   "lengths": 80,
+   "numeric": 723439,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/sz-0.1": {
+  "observable_max": {
+   "collection": 0.5716786250550285,
+   "collection_M2": 5710.668857809156,
+   "deltaR": 0.00012981307475801174,
+   "dijet": 0.22187237168918728,
+   "dijet_M2": 919.5411594538018,
+   "dilepton": 0.08512323868055205,
+   "dilepton_M2": 23.75263527410425,
+   "diphoton": 0.08893797623223065,
+   "diphoton_M2": 22.33262925967574,
+   "energy": 0.31096140700515207,
+   "eta": 4.999339580535889e-05,
+   "fourlepton": 0.029966795631580112,
+   "fourlepton_M2": 6.452525633731057,
+   "mass": 0.0,
+   "pair": 0.4718121933724433,
+   "pair_M2": 2211.5934451501817,
+   "phi": 4.997849464416504e-05,
+   "pt": 0.005000000000052296
+  },
+  "parts": {
+   "frame": 3939,
+   "lengths": 80,
+   "numeric": 552387,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/sz-0.5": {
+  "observable_max": {
+   "collection": 3.1182364952601347,
+   "collection_M2": 37688.87648715824,
+   "deltaR": 0.0005266071983234255,
+   "dijet": 1.1472382090842075,
+   "dijet_M2": 5835.368081053719,
+   "dilepton": 0.2886910653582717,
+   "dilepton_M2": 35.943572454343666,
+   "diphoton": 0.36516748809100363,
+   "diphoton_M2": 161.5967603418976,
+   "energy": 1.1920846888206142,
+   "eta": 0.0001999884843826294,
+   "fourlepton": 0.11044156665079896,
+   "fourlepton_M2": 30.709679417599546,
+   "mass": 0.0,
+   "pair": 1.651575225457691,
+   "pair_M2": 7646.4173420947045,
+   "phi": 0.00019997358322143555,
+   "pt": 0.020000000000038654
+  },
+  "parts": {
+   "frame": 3969,
+   "lengths": 80,
+   "numeric": 437970,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/sz-1": {
+  "observable_max": {
+   "collection": 0.5716786250550285,
+   "collection_M2": 5710.668857809156,
+   "deltaR": 0.00012981307475801174,
+   "dijet": 0.22187237168918728,
+   "dijet_M2": 919.5411594538018,
+   "dilepton": 0.08512323868055205,
+   "dilepton_M2": 23.75263527410425,
+   "diphoton": 0.08893797623223065,
+   "diphoton_M2": 22.33262925967574,
+   "energy": 0.31096140700515207,
+   "eta": 4.999339580535889e-05,
+   "fourlepton": 0.029966795631580112,
+   "fourlepton_M2": 6.452525633731057,
+   "mass": 0.0,
+   "pair": 0.4718121933724433,
+   "pair_M2": 2211.5934451501817,
+   "phi": 4.997849464416504e-05,
+   "pt": 0.005000000000052296
+  },
+  "parts": {
+   "frame": 3919,
+   "lengths": 80,
+   "numeric": 552387,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/sz-5": {
+  "observable_max": {
+   "collection": 10.65871942739841,
+   "collection_M2": 156682.92911776155,
+   "deltaR": 0.002685335665203681,
+   "dijet": 6.054233936283481,
+   "dijet_M2": 19737.339848143514,
+   "dilepton": 0.9792758843392733,
+   "dilepton_M2": 274.1310018990298,
+   "diphoton": 1.603570826546303,
+   "diphoton_M2": 392.37021599453874,
+   "energy": 6.141467651899347,
+   "eta": 0.0009999275207519531,
+   "fourlepton": 0.8935695682521185,
+   "fourlepton_M2": 218.13445095763018,
+   "mass": 0.0,
+   "pair": 10.379675449808701,
+   "pair_M2": 39994.73458158504,
+   "phi": 0.0009999275207519531,
+   "pt": 0.10000000000000142
+  },
+  "parts": {
+   "frame": 3939,
+   "lengths": 80,
+   "numeric": 350313,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 3,
+   "pt25": 3
+  },
+  "undefined": {}
+ },
+ "300487/C/szRel-1": {
+  "observable_max": {
+   "collection": 1.0822507879174736,
+   "collection_M2": 9826.599320486188,
+   "deltaR": 0.00021479429777082615,
+   "dijet": 0.39695778712120955,
+   "dijet_M2": 1743.5585508309305,
+   "dilepton": 0.14805158827292075,
+   "dilepton_M2": 41.27752675100783,
+   "diphoton": 0.14455294560039533,
+   "diphoton_M2": 38.23428783053532,
+   "energy": 0.5408379300624802,
+   "eta": 9.584426879882812e-05,
+   "fourlepton": 0.0481149688243363,
+   "fourlepton_M2": 7.2303730678922875,
+   "mass": 0.0,
+   "pair": 0.6466072217342571,
+   "pair_M2": 3820.043751280755,
+   "phi": 6.282329559326172e-05,
+   "pt": 0.00965039062499784
+  },
+  "parts": {
+   "frame": 3989,
+   "lengths": 80,
+   "numeric": 507819,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 1,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/zfp-0.01": {
+  "observable_max": {
+   "collection": 0.046121758590288664,
+   "collection_M2": 381.6855662763119,
+   "deltaR": 8.18084111919859e-06,
+   "dijet": 0.025856163710614055,
+   "dijet_M2": 84.13751729298383,
+   "dilepton": 0.0026739181388464317,
+   "dilepton_M2": 0.584114343229885,
+   "diphoton": 0.010679604405794407,
+   "diphoton_M2": 2.797084810645174,
+   "energy": 0.02401330338864227,
+   "eta": 4.5299530029296875e-06,
+   "fourlepton": 0.002362926731265702,
+   "fourlepton_M2": 0.49964537634150474,
+   "mass": 0.0,
+   "pair": 0.025856163710614055,
+   "pair_M2": 114.1529940860346,
+   "phi": 4.5299530029296875e-06,
+   "pt": 0.0005703125000025011
+  },
+  "parts": {
+   "frame": 3959,
+   "lengths": 80,
+   "numeric": 623096,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/zfp-0.1": {
+  "observable_max": {
+   "collection": 0.1390157989699219,
+   "collection_M2": 1198.3640965670347,
+   "deltaR": 3.152073623580165e-05,
+   "dijet": 0.06504853007072597,
+   "dijet_M2": 203.52196057327092,
+   "dilepton": 0.010642621396421248,
+   "dilepton_M2": 1.6370573114272702,
+   "diphoton": 0.04181791820134606,
+   "diphoton_M2": 7.607360471140055,
+   "energy": 0.08984019462047854,
+   "eta": 1.7523765563964844e-05,
+   "fourlepton": 0.010493699269304102,
+   "fourlepton_M2": 1.8286815248138737,
+   "mass": 0.0,
+   "pair": 0.11009909178002886,
+   "pair_M2": 497.7990503832698,
+   "phi": 1.7404556274414062e-05,
+   "pt": 0.0022812500000100044
+  },
+  "parts": {
+   "frame": 3949,
+   "lengths": 80,
+   "numeric": 568136,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/zfp-0.5": {
+  "observable_max": {
+   "collection": 0.6458687002736951,
+   "collection_M2": 5044.390990108252,
+   "deltaR": 0.00012306162917585795,
+   "dijet": 0.35514348325182254,
+   "dijet_M2": 956.2923857755959,
+   "dilepton": 0.046508053922707404,
+   "dilepton_M2": 12.97572772107742,
+   "diphoton": 0.11325801268584712,
+   "diphoton_M2": 25.10362299954795,
+   "energy": 0.43611660451347234,
+   "eta": 7.295608520507812e-05,
+   "fourlepton": 0.03561009848723984,
+   "fourlepton_M2": 9.786891591502354,
+   "mass": 0.0,
+   "pair": 0.5311117610860947,
+   "pair_M2": 2881.1684103943408,
+   "phi": 7.081031799316406e-05,
+   "pt": 0.009421875000001023
+  },
+  "parts": {
+   "frame": 3979,
+   "lengths": 80,
+   "numeric": 513168,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/zfp-1": {
+  "observable_max": {
+   "collection": 0.1390157989699219,
+   "collection_M2": 1198.3640965670347,
+   "deltaR": 3.152073623580165e-05,
+   "dijet": 0.06504853007072597,
+   "dijet_M2": 203.52196057327092,
+   "dilepton": 0.010642621396421248,
+   "dilepton_M2": 1.6370573114272702,
+   "diphoton": 0.04181791820134606,
+   "diphoton_M2": 7.607360471140055,
+   "energy": 0.08984019462047854,
+   "eta": 1.7523765563964844e-05,
+   "fourlepton": 0.010493699269304102,
+   "fourlepton_M2": 1.8286815248138737,
+   "mass": 0.0,
+   "pair": 0.11009909178002886,
+   "pair_M2": 497.7990503832698,
+   "phi": 1.7404556274414062e-05,
+   "pt": 0.0022812500000100044
+  },
+  "parts": {
+   "frame": 3929,
+   "lengths": 80,
+   "numeric": 568136,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/zfp-5": {
+  "observable_max": {
+   "collection": 2.6953359604030993,
+   "collection_M2": 41967.333883836865,
+   "deltaR": 0.0010572326017848077,
+   "dijet": 1.228218850976873,
+   "dijet_M2": 5076.866716326214,
+   "dilepton": 0.3018042013042077,
+   "dilepton_M2": 49.05961876623314,
+   "diphoton": 0.40222671425823364,
+   "diphoton_M2": 90.3280539594125,
+   "energy": 1.7752159905523968,
+   "eta": 0.0005633831024169922,
+   "fourlepton": 0.1618907968680645,
+   "fourlepton_M2": 50.69703111236959,
+   "mass": 0.0,
+   "pair": 2.2485251077366684,
+   "pair_M2": 14292.632990635931,
+   "phi": 0.0005543231964111328,
+   "pt": 0.03807812499999841
+  },
+  "parts": {
+   "frame": 3949,
+   "lengths": 80,
+   "numeric": 439872,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 1,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 2
+  },
+  "undefined": {}
+ },
+ "300487/C/zfpPrecision-1": {
+  "observable_max": {
+   "collection": 0.12800465200120925,
+   "collection_M2": 1179.9317400828004,
+   "deltaR": 0.00010048046705191105,
+   "dijet": 0.07815428573303507,
+   "dijet_M2": 652.8239858709276,
+   "dilepton": 0.011637835125441143,
+   "dilepton_M2": 3.2465453508084465,
+   "diphoton": 0.031594154519623885,
+   "diphoton_M2": 5.471045523338944,
+   "energy": 0.15589452476615406,
+   "eta": 6.961822509765625e-05,
+   "fourlepton": 0.0030264594440154724,
+   "fourlepton_M2": 1.8735138428601203,
+   "mass": 0.0,
+   "pair": 0.10946499831970868,
+   "pair_M2": 652.8239858709276,
+   "phi": 3.6269426345825195e-05,
+   "pt": 0.007156249999979991
+  },
+  "parts": {
+   "frame": 3969,
+   "lengths": 80,
+   "numeric": 576352,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/C/zfpRate-1": {
+  "observable_max": {
+   "collection": 0.2858285266158873,
+   "collection_M2": 2515.1279477477074,
+   "deltaR": 0.00034397794529361647,
+   "dijet": 0.21958390922509352,
+   "dijet_M2": 1351.6826776526868,
+   "dilepton": 0.005375298225246183,
+   "dilepton_M2": 0.9889809332125878,
+   "diphoton": 0.04290937096557457,
+   "diphoton_M2": 14.376599119976163,
+   "energy": 0.30642191874107993,
+   "eta": 0.00018548965454101562,
+   "fourlepton": 0.004676165314435821,
+   "fourlepton_M2": 3.0823018155933823,
+   "mass": 0.0,
+   "pair": 0.24613094271035152,
+   "pair_M2": 2532.355128776282,
+   "phi": 0.00015115737915039062,
+   "pt": 0.023374999999987267
+  },
+  "parts": {
+   "frame": 3919,
+   "lengths": 80,
+   "numeric": 550248,
+   "patch": 0,
+   "side_mass_fixed": 516534
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {}
+ },
+ "300487/D/ntuple-lz4": {
+  "observable_max": {},
+  "parts": {
+   "file": 1229113,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/D/ntuple-lzma": {
+  "observable_max": {},
+  "parts": {
+   "file": 1141227,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/D/ntuple-zlib": {
+  "observable_max": {},
+  "parts": {
+   "file": 1159758,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/D/ntuple-zstd": {
+  "observable_max": {},
+  "parts": {
+   "file": 1172508,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/D/tree-lz4": {
+  "observable_max": {},
+  "parts": {
+   "file": 2478984,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/D/tree-lzma": {
+  "observable_max": {},
+  "parts": {
+   "file": 1543972,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/D/tree-zlib": {
+  "observable_max": {},
+  "parts": {
+   "file": 1998517,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "300487/D/tree-zstd": {
+  "observable_max": {},
+  "parts": {
+   "file": 2023986,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/boa": {
+  "observable_max": {},
+  "parts": {
+   "frame": 7777,
+   "streams": 4669985,
+   "weights": 93095700
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/col-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2766694,
+   "frame": 7417
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/col-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2425520,
+   "frame": 7437
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/col-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2525926,
+   "frame": 7397
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/col-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2475887,
+   "frame": 7417
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/col-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2533835,
+   "frame": 7397
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/col-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2531238,
+   "frame": 7397
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/col-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2504431,
+   "frame": 7397
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/col-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2517157,
+   "frame": 7437
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/row-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2811569,
+   "frame": 7417
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/row-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2481340,
+   "frame": 7437
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/row-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2551874,
+   "frame": 7397
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/row-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2483955,
+   "frame": 7417
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/row-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2558988,
+   "frame": 7397
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/row-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2559266,
+   "frame": 7397
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/row-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2525894,
+   "frame": 7397
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/row-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2590592,
+   "frame": 7437
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/shuffle-lz4": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2529076,
+   "frame": 7497
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/shuffle-lzma": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2290760,
+   "frame": 7517
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/shuffle-z1": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2438999,
+   "frame": 7477
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/shuffle-z19": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2287300,
+   "frame": 7497
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/shuffle-z3": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2393069,
+   "frame": 7477
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/shuffle-z5": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2394542,
+   "frame": 7477
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/shuffle-z9": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2355523,
+   "frame": 7477
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/shuffle-zlib": {
+  "observable_max": {},
+  "parts": {
+   "combined": 2408833,
+   "frame": 7517
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/A/zfpExact": {
+  "observable_max": {},
+  "parts": {
+   "frame": 7797,
+   "lengths": 160,
+   "numeric": 1587464,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/B/athena-0.01": {
+  "observable_max": {
+   "collection": 0.057730125238776964,
+   "collection_M2": 631.0134197100997,
+   "deltaR": 4.581569576345146e-05,
+   "dijet": 0.040299637601947325,
+   "dijet_M2": 319.06929310783744,
+   "dilepton": 0.0012840443453114858,
+   "dilepton_M2": 0.23332693429620122,
+   "diphoton": 0.001776241354150443,
+   "diphoton_M2": 0.7584574272914324,
+   "energy": 0.10660283904144308,
+   "eta": 3.0517578125e-05,
+   "fourlepton": 0.0006790636825257934,
+   "fourlepton_M2": 0.4476022714661667,
+   "mass": 0.0,
+   "pair": 0.052456311016158,
+   "pair_M2": 319.06929310783744,
+   "phi": 1.52587890625e-05,
+   "pt": 0.004000000000019099
+  },
+  "parts": {
+   "frame": 7857,
+   "lengths": 160,
+   "numeric": 1029722,
+   "patch": 108820,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/athena-0.1": {
+  "observable_max": {
+   "collection": 0.21865508108339782,
+   "collection_M2": 1944.5341399237514,
+   "deltaR": 0.00017722711364154264,
+   "dijet": 0.14731933978146117,
+   "dijet_M2": 1138.7257727310061,
+   "dilepton": 0.0038210814861372455,
+   "dilepton_M2": 0.9835637517280702,
+   "diphoton": 0.007569200886962335,
+   "diphoton_M2": 9.093497026246041,
+   "energy": 0.3575972734493007,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.003582707884731917,
+   "fourlepton_M2": 2.3615180199267343,
+   "mass": 0.0,
+   "pair": 0.209386188606004,
+   "pair_M2": 1424.587072763592,
+   "phi": 6.103515625e-05,
+   "pt": 0.0158125000000382
+  },
+  "parts": {
+   "frame": 7837,
+   "lengths": 160,
+   "numeric": 951701,
+   "patch": 82337,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/athena-0.5": {
+  "observable_max": {
+   "collection": 1.1953606985580336,
+   "collection_M2": 15973.19482485205,
+   "deltaR": 0.000722621484656627,
+   "dijet": 0.5387344210848823,
+   "dijet_M2": 3789.8415353894234,
+   "dilepton": 0.022157813787998748,
+   "dilepton_M2": 6.335723515661812,
+   "diphoton": 0.02283245079564722,
+   "diphoton_M2": 40.21304655726999,
+   "energy": 1.808872413910649,
+   "eta": 0.00048732757568359375,
+   "fourlepton": 0.010129456326325226,
+   "fourlepton_M2": 3.8603344393341104,
+   "mass": 0.0,
+   "pair": 1.202089169329156,
+   "pair_M2": 11906.8249030523,
+   "phi": 0.000244140625,
+   "pt": 0.062437500000100954
+  },
+  "parts": {
+   "frame": 7837,
+   "lengths": 160,
+   "numeric": 826360,
+   "patch": 188174,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/athena-1": {
+  "observable_max": {
+   "collection": 0.21865508108339782,
+   "collection_M2": 1944.5341399237514,
+   "deltaR": 0.00017722711364154264,
+   "dijet": 0.14731933978146117,
+   "dijet_M2": 1138.7257727310061,
+   "dilepton": 0.0038210814861372455,
+   "dilepton_M2": 0.9835637517280702,
+   "diphoton": 0.007569200886962335,
+   "diphoton_M2": 9.093497026246041,
+   "energy": 0.3575972734493007,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.003582707884731917,
+   "fourlepton_M2": 2.3615180199267343,
+   "mass": 0.0,
+   "pair": 0.209386188606004,
+   "pair_M2": 1424.587072763592,
+   "phi": 6.103515625e-05,
+   "pt": 0.0158125000000382
+  },
+  "parts": {
+   "frame": 7797,
+   "lengths": 160,
+   "numeric": 971184,
+   "patch": 50742,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/athena-5": {
+  "observable_max": {
+   "collection": 14.9896826449135,
+   "collection_M2": 169009.25615213066,
+   "deltaR": 0.01125196761093128,
+   "dijet": 7.636903466888725,
+   "dijet_M2": 70595.61846487224,
+   "dilepton": 0.2118573123352121,
+   "dilepton_M2": 40.53281233016605,
+   "diphoton": 0.7436269590216398,
+   "diphoton_M2": 1559.0811101433355,
+   "energy": 26.45863150353307,
+   "eta": 0.007805824279785156,
+   "fourlepton": 0.12564119612642344,
+   "fourlepton_M2": 37.337287527920125,
+   "mass": 0.0,
+   "pair": 12.844040492244403,
+   "pair_M2": 111388.76755962893,
+   "phi": 0.0039060115814208984,
+   "pt": 1.011812500000019
+  },
+  "parts": {
+   "frame": 7737,
+   "lengths": 160,
+   "numeric": 350347,
+   "patch": 750844,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 1,
+   "eta25": 10,
+   "mass90": 2,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/mx-0.01": {
+  "observable_max": {
+   "collection": 0.09640564890514725,
+   "collection_M2": 697.7316833883524,
+   "deltaR": 0.05269489304813124,
+   "dijet": 0.07816664561232756,
+   "dijet_M2": 578.4105426222086,
+   "dilepton": 0.0032263972828019405,
+   "dilepton_M2": 0.7040607645831187,
+   "diphoton": 0.003614186137156139,
+   "diphoton_M2": 6.012816529488191,
+   "energy": 3.4735911883702784,
+   "eta": 0.048394263351378086,
+   "fourlepton": 0.0022640638007658254,
+   "fourlepton_M2": 0.6731000622203283,
+   "mass": 0.0,
+   "pair": 0.07816664561232756,
+   "pair_M2": 578.4105426222086,
+   "phi": 0.0563208107507811,
+   "pt": 0.9137923981238991
+  },
+  "parts": {
+   "frame": 6717,
+   "numeric": 2271359
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 1,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/mx-0.1": {
+  "observable_max": {
+   "collection": 0.8121627234932021,
+   "collection_M2": 13266.754618182778,
+   "deltaR": 0.10209212318750627,
+   "dijet": 0.6629335808847827,
+   "dijet_M2": 4622.441334068775,
+   "dilepton": 0.04333073094474571,
+   "dilepton_M2": 11.607551186625642,
+   "diphoton": 0.11498478128453371,
+   "diphoton_M2": 108.97537482134067,
+   "energy": 3.4735911883702784,
+   "eta": 0.09893896898910537,
+   "fourlepton": 0.025772896697191072,
+   "fourlepton_M2": 9.822450630897947,
+   "mass": 0.0,
+   "pair": 0.6629335808847827,
+   "pair_M2": 4622.441334068775,
+   "phi": 0.08882484585046768,
+   "pt": 3.9928102650412427
+  },
+  "parts": {
+   "frame": 6717,
+   "numeric": 2093487
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 1,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/mx-0.5": {
+  "observable_max": {
+   "collection": 4.905733486035842,
+   "collection_M2": 52580.13253172487,
+   "deltaR": 0.1093158121412916,
+   "dijet": 4.284990810679801,
+   "dijet_M2": 15138.252780215349,
+   "dilepton": 0.1641274221123723,
+   "dilepton_M2": 29.457118045791503,
+   "diphoton": 0.3431675891340831,
+   "diphoton_M2": 149.96542803486227,
+   "energy": 9.935395726536171,
+   "eta": 0.1083171122521227,
+   "fourlepton": 0.12083571627354672,
+   "fourlepton_M2": 35.9390074276962,
+   "mass": 0.0,
+   "pair": 4.284990810679801,
+   "pair_M2": 47912.014817900956,
+   "phi": 0.10081655875173201,
+   "pt": 7.486540644707247
+  },
+  "parts": {
+   "frame": 6717,
+   "numeric": 1976393
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 12,
+   "mass90": 1,
+   "pt25": 4
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/mx-1": {
+  "observable_max": {
+   "collection": 8.24342336235577,
+   "collection_M2": 87554.20361302048,
+   "deltaR": 0.12811218381182066,
+   "dijet": 9.476355401330693,
+   "dijet_M2": 87902.27582715824,
+   "dilepton": 0.4494672126451462,
+   "dilepton_M2": 89.68855085746691,
+   "diphoton": 1.364833373463398,
+   "diphoton_M2": 2864.374184272019,
+   "energy": 20.566485500093677,
+   "eta": 0.12503952142519736,
+   "fourlepton": 0.35475692665727365,
+   "fourlepton_M2": 135.06837091490888,
+   "mass": 0.0,
+   "pair": 9.476355401330693,
+   "pair_M2": 87902.27582715824,
+   "phi": 0.12313389181893175,
+   "pt": 8.564031206524703
+  },
+  "parts": {
+   "frame": 6717,
+   "numeric": 1917254
+  },
+  "transitions": {
+   "close04": 1,
+   "eta25": 12,
+   "mass90": 4,
+   "pt25": 10
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/mx-5": {
+  "observable_max": {
+   "collection": 23.166161065259075,
+   "collection_M2": 311635.661225684,
+   "deltaR": 0.13435609359342404,
+   "dijet": 22.37273528298101,
+   "dijet_M2": 251207.5520949401,
+   "dilepton": 0.45904580493177605,
+   "dilepton_M2": 164.35137719310296,
+   "diphoton": 1.5957137928143652,
+   "diphoton_M2": 2651.5544015869964,
+   "energy": 21.89686224259276,
+   "eta": 0.1260682334436085,
+   "fourlepton": 0.48886822830057497,
+   "fourlepton_M2": 140.82531430458766,
+   "mass": 0.0,
+   "pair": 22.37273528298101,
+   "pair_M2": 251207.5520949401,
+   "phi": 0.13839785154255413,
+   "pt": 8.995392144522498
+  },
+  "parts": {
+   "frame": 6717,
+   "numeric": 1832459
+  },
+  "transitions": {
+   "close04": 5,
+   "eta25": 14,
+   "mass90": 10,
+   "pt25": 23
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/qpet-0.01": {
+  "observable_max": {
+   "collection": 0.011241448113196384,
+   "collection_M2": 138.17523142695427,
+   "deltaR": 0.0,
+   "dijet": 0.007069899847920169,
+   "dijet_M2": 26.74824715871364,
+   "dilepton": 0.00128539070340139,
+   "dilepton_M2": 0.358562038938544,
+   "diphoton": 0.0018746167108361078,
+   "diphoton_M2": 0.47287957989101415,
+   "energy": 0.00591817072415779,
+   "eta": 0.0,
+   "fourlepton": 0.0005591287308135406,
+   "fourlepton_M2": 0.19560190158154,
+   "mass": 0.0,
+   "pair": 0.009440254387754976,
+   "pair_M2": 38.237816580571234,
+   "phi": 0.0,
+   "pt": 0.0001220703125
+  },
+  "parts": {
+   "frame": 7997,
+   "lengths": 160,
+   "numeric": 1444647,
+   "patch": 635,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/qpet-0.1": {
+  "observable_max": {
+   "collection": 0.07188211241282261,
+   "collection_M2": 1057.8307150378823,
+   "deltaR": 2.092503771913834e-05,
+   "dijet": 0.036299499812457725,
+   "dijet_M2": 139.40981593355536,
+   "dilepton": 0.005565014021620129,
+   "dilepton_M2": 0.878921464076484,
+   "diphoton": 0.014612718262327462,
+   "diphoton_M2": 5.15443622433304,
+   "energy": 0.032504336140505075,
+   "eta": 9.745359420776367e-06,
+   "fourlepton": 0.004157410351474766,
+   "fourlepton_M2": 0.5367451647398411,
+   "mass": 0.0,
+   "pair": 0.0519684215162215,
+   "pair_M2": 241.1143737565726,
+   "phi": 8.91461968421936e-06,
+   "pt": 0.0006103515625
+  },
+  "parts": {
+   "frame": 7997,
+   "lengths": 160,
+   "numeric": 1369198,
+   "patch": 3628,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/qpet-0.5": {
+  "observable_max": {
+   "collection": 0.2688635253553002,
+   "collection_M2": 3956.5547020435333,
+   "deltaR": 9.329019649217951e-05,
+   "dijet": 0.0902739751415993,
+   "dijet_M2": 387.04618060495704,
+   "dilepton": 0.03365699909781483,
+   "dilepton_M2": 5.1822410986424075,
+   "diphoton": 0.040100673095253114,
+   "diphoton_M2": 10.98957329427867,
+   "energy": 0.13089484878958046,
+   "eta": 3.904104232788086e-05,
+   "fourlepton": 0.017201269292897337,
+   "fourlepton_M2": 5.298093306089868,
+   "mass": 0.0,
+   "pair": 0.18698316632207934,
+   "pair_M2": 1024.5104106310755,
+   "phi": 3.5643577575683594e-05,
+   "pt": 0.002439453124999602
+  },
+  "parts": {
+   "frame": 8037,
+   "lengths": 160,
+   "numeric": 1149702,
+   "patch": 17587,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/qpet-1": {
+  "observable_max": {
+   "collection": 0.6390899264861218,
+   "collection_M2": 6847.386860072613,
+   "deltaR": 0.00023720894199730225,
+   "dijet": 0.24061360189284642,
+   "dijet_M2": 956.9442752748728,
+   "dilepton": 0.08008196067723361,
+   "dilepton_M2": 22.34552242043719,
+   "diphoton": 0.11907548834460613,
+   "diphoton_M2": 41.73758343812733,
+   "energy": 0.3449374978265496,
+   "eta": 9.763240814208984e-05,
+   "fourlepton": 0.043884739702974684,
+   "fourlepton_M2": 14.207772847359593,
+   "mass": 0.0,
+   "pair": 0.5191612180487937,
+   "pair_M2": 2840.4699179735035,
+   "phi": 8.922815322875977e-05,
+   "pt": 0.006099121093749993
+  },
+  "parts": {
+   "frame": 8057,
+   "lengths": 160,
+   "numeric": 950523,
+   "patch": 77594,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/qpet-5": {
+  "observable_max": {
+   "collection": 1.0126603306621291,
+   "collection_M2": 12821.866958379745,
+   "deltaR": 0.0004633472784751902,
+   "dijet": 0.43402949938990787,
+   "dijet_M2": 2702.4342763759196,
+   "dilepton": 0.17064810297702593,
+   "dilepton_M2": 47.57369254277364,
+   "diphoton": 0.30500398009004925,
+   "diphoton_M2": 79.97306610456508,
+   "energy": 0.6266957887622766,
+   "eta": 0.0001952648162841797,
+   "fourlepton": 0.08117989865058917,
+   "fourlepton_M2": 26.2720029213815,
+   "mass": 0.0,
+   "pair": 0.926501429455584,
+   "pair_M2": 5100.6839129664,
+   "phi": 0.00017845630645751953,
+   "pt": 0.012195312499997613
+  },
+  "parts": {
+   "frame": 8017,
+   "lengths": 160,
+   "numeric": 869061,
+   "patch": 159163,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 2
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/sz-0.01": {
+  "observable_max": {
+   "collection": 0.10293106483004522,
+   "collection_M2": 1352.574264332652,
+   "deltaR": 1.9419321637403897e-05,
+   "dijet": 0.03574957914099741,
+   "dijet_M2": 104.59595082048327,
+   "dilepton": 0.0036130849211417626,
+   "dilepton_M2": 0.8114472143934108,
+   "diphoton": 0.003611182979170735,
+   "diphoton_M2": 4.188579259905964,
+   "energy": 0.05206544319071327,
+   "eta": 9.98564064502716e-06,
+   "fourlepton": 0.0012459592155025234,
+   "fourlepton_M2": 0.20458066738865455,
+   "mass": 0.0,
+   "pair": 0.08441686917331026,
+   "pair_M2": 481.8982507158071,
+   "phi": 9.98377799987793e-06,
+   "pt": 0.0010000000000047748
+  },
+  "parts": {
+   "frame": 7877,
+   "lengths": 160,
+   "numeric": 1328530,
+   "patch": 1109460,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/sz-0.1": {
+  "observable_max": {
+   "collection": 0.5093839334949735,
+   "collection_M2": 7679.71954228729,
+   "deltaR": 0.00013312553590605347,
+   "dijet": 0.14913086226556516,
+   "dijet_M2": 544.7825255552307,
+   "dilepton": 0.04797412643266341,
+   "dilepton_M2": 11.178620473638148,
+   "diphoton": 0.05796985476899863,
+   "diphoton_M2": 16.702657971614826,
+   "energy": 0.31096140700515207,
+   "eta": 4.997849464416504e-05,
+   "fourlepton": 0.014179887127852453,
+   "fourlepton_M2": 5.977879278492765,
+   "mass": 0.0,
+   "pair": 0.41475184261321374,
+   "pair_M2": 1375.397725279443,
+   "phi": 4.997849464416504e-05,
+   "pt": 0.005000000000052296
+  },
+  "parts": {
+   "frame": 7857,
+   "lengths": 160,
+   "numeric": 1017589,
+   "patch": 810534,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/sz-0.5": {
+  "observable_max": {
+   "collection": 2.2707392901538697,
+   "collection_M2": 27447.441413275898,
+   "deltaR": 0.0005146628663961206,
+   "dijet": 1.068193402283896,
+   "dijet_M2": 3037.643957070075,
+   "dilepton": 0.17050424699601763,
+   "dilepton_M2": 31.76356123626647,
+   "diphoton": 0.2566899994648395,
+   "diphoton_M2": 161.5967603418976,
+   "energy": 1.205740231067466,
+   "eta": 0.00019997358322143555,
+   "fourlepton": 0.049117892348647274,
+   "fourlepton_M2": 23.336977526545525,
+   "mass": 0.0,
+   "pair": 1.692230693590318,
+   "pair_M2": 11510.809621065855,
+   "phi": 0.00019997358322143555,
+   "pt": 0.020000000000038654
+  },
+  "parts": {
+   "frame": 7917,
+   "lengths": 160,
+   "numeric": 804395,
+   "patch": 735395,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 1,
+   "pt25": 1
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/sz-1": {
+  "observable_max": {
+   "collection": 0.5089744734887063,
+   "collection_M2": 7019.969157956541,
+   "deltaR": 0.00013312553590605347,
+   "dijet": 0.16503226773352253,
+   "dijet_M2": 544.7825255552307,
+   "dilepton": 0.08512323868055205,
+   "dilepton_M2": 23.75263527410425,
+   "diphoton": 0.09143839840113799,
+   "diphoton_M2": 22.33262925967574,
+   "energy": 0.31096140700515207,
+   "eta": 4.999618977308273e-05,
+   "fourlepton": 0.03129539094101119,
+   "fourlepton_M2": 6.658002532672981,
+   "mass": 0.0,
+   "pair": 0.4343161244964904,
+   "pair_M2": 2068.262654421851,
+   "phi": 4.999712109565735e-05,
+   "pt": 0.005000000000052296
+  },
+  "parts": {
+   "frame": 7817,
+   "lengths": 160,
+   "numeric": 1017589,
+   "patch": 35710,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 1,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/sz-5": {
+  "observable_max": {
+   "collection": 8.734718682282619,
+   "collection_M2": 142599.06342238188,
+   "deltaR": 0.00257018198701342,
+   "dijet": 3.838302412883422,
+   "dijet_M2": 13367.578427984845,
+   "dilepton": 0.40888961780648003,
+   "dilepton_M2": 89.91300507770757,
+   "diphoton": 0.5117015864356347,
+   "diphoton_M2": 392.37021599453874,
+   "energy": 5.622682048371871,
+   "eta": 0.0009999275207519531,
+   "fourlepton": 0.3165100423263141,
+   "fourlepton_M2": 102.35669497593699,
+   "mass": 0.0,
+   "pair": 7.423107411152614,
+   "pair_M2": 36068.62254437525,
+   "phi": 0.0009998977184295654,
+   "pt": 0.10000000000000142
+  },
+  "parts": {
+   "frame": 7857,
+   "lengths": 160,
+   "numeric": 638556,
+   "patch": 772898,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 6,
+   "pt25": 4
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/szRel-1": {
+  "observable_max": {
+   "collection": 1.104392623242802,
+   "collection_M2": 6257.785914383829,
+   "deltaR": 0.00021197826831675926,
+   "dijet": 0.3243056550218171,
+   "dijet_M2": 1743.5585508309305,
+   "dilepton": 0.14805158827292075,
+   "dilepton_M2": 41.27752675100783,
+   "diphoton": 0.14455294560039533,
+   "diphoton_M2": 38.23428783053532,
+   "energy": 0.5408379300624802,
+   "eta": 9.584426879882812e-05,
+   "fourlepton": 0.05124047105089602,
+   "fourlepton_M2": 7.566408153210432,
+   "mass": 0.0,
+   "pair": 0.6466072217342571,
+   "pair_M2": 3469.3315061796457,
+   "phi": 6.282329559326172e-05,
+   "pt": 0.00965039062499784
+  },
+  "parts": {
+   "frame": 7957,
+   "lengths": 160,
+   "numeric": 939040,
+   "patch": 69320,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/zfp-0.01": {
+  "observable_max": {
+   "collection": 0.046121758590288664,
+   "collection_M2": 485.7378927692771,
+   "deltaR": 8.07850488626638e-06,
+   "dijet": 0.025856163710614055,
+   "dijet_M2": 84.13751729298383,
+   "dilepton": 0.002659185283334864,
+   "dilepton_M2": 0.4932150798049406,
+   "diphoton": 0.0038651920553007812,
+   "diphoton_M2": 2.299603153485805,
+   "energy": 0.02401330338864227,
+   "eta": 4.5299530029296875e-06,
+   "fourlepton": 0.002244436302703434,
+   "fourlepton_M2": 0.47459008267105673,
+   "mass": 0.0,
+   "pair": 0.036202644521381444,
+   "pair_M2": 246.3184480983764,
+   "phi": 4.5299530029296875e-06,
+   "pt": 0.0005820312499977831
+  },
+  "parts": {
+   "frame": 7897,
+   "lengths": 160,
+   "numeric": 1140456,
+   "patch": 419595,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/zfp-0.1": {
+  "observable_max": {
+   "collection": 0.1390157989699219,
+   "collection_M2": 1476.1790838763118,
+   "deltaR": 3.2897403767107036e-05,
+   "dijet": 0.06504853007072597,
+   "dijet_M2": 241.6849457230419,
+   "dilepton": 0.010642621396421248,
+   "dilepton_M2": 1.941129331366028,
+   "diphoton": 0.04074928095749897,
+   "diphoton_M2": 10.540663770854735,
+   "energy": 0.10703585245323666,
+   "eta": 1.7881393432617188e-05,
+   "fourlepton": 0.010493699269304102,
+   "fourlepton_M2": 1.8816989882889175,
+   "mass": 0.0,
+   "pair": 0.11009909178002886,
+   "pair_M2": 638.5102900210768,
+   "phi": 1.800060272216797e-05,
+   "pt": 0.002289062500000938
+  },
+  "parts": {
+   "frame": 7877,
+   "lengths": 160,
+   "numeric": 1040016,
+   "patch": 22619,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/zfp-0.5": {
+  "observable_max": {
+   "collection": 0.6163568905094507,
+   "collection_M2": 7184.013269342482,
+   "deltaR": 0.00012827938823356533,
+   "dijet": 0.2604541682967465,
+   "dijet_M2": 956.2923857755959,
+   "dilepton": 0.10330272194424595,
+   "dilepton_M2": 24.456827245976456,
+   "diphoton": 0.11325801268584712,
+   "diphoton_M2": 27.53612476836497,
+   "energy": 0.43611660451347234,
+   "eta": 7.295608520507812e-05,
+   "fourlepton": 0.03561009848723984,
+   "fourlepton_M2": 9.786891591502354,
+   "mass": 0.0,
+   "pair": 0.45741092951834617,
+   "pair_M2": 3054.9545683991164,
+   "phi": 7.233023643493652e-05,
+   "pt": 0.009421875000001023
+  },
+  "parts": {
+   "frame": 7937,
+   "lengths": 160,
+   "numeric": 939608,
+   "patch": 39034,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/zfp-1": {
+  "observable_max": {
+   "collection": 0.1390157989699219,
+   "collection_M2": 1476.1790838763118,
+   "deltaR": 3.2897403767107036e-05,
+   "dijet": 0.06504853007072597,
+   "dijet_M2": 241.6849457230419,
+   "dilepton": 0.010642621396421248,
+   "dilepton_M2": 1.941129331366028,
+   "diphoton": 0.04181791820134606,
+   "diphoton_M2": 10.540663770854735,
+   "energy": 0.10703585245323666,
+   "eta": 1.7881393432617188e-05,
+   "fourlepton": 0.010493699269304102,
+   "fourlepton_M2": 1.8286815248138737,
+   "mass": 0.0,
+   "pair": 0.11009909178002886,
+   "pair_M2": 638.5102900210768,
+   "phi": 1.800060272216797e-05,
+   "pt": 0.002289062500000938
+  },
+  "parts": {
+   "frame": 7837,
+   "lengths": 160,
+   "numeric": 1040016,
+   "patch": 2962,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/zfp-5": {
+  "observable_max": {
+   "collection": 2.8022586526330997,
+   "collection_M2": 33870.66422072798,
+   "deltaR": 0.0010572326017848077,
+   "dijet": 1.3269144020839576,
+   "dijet_M2": 5738.144153479487,
+   "dilepton": 0.3172233818082475,
+   "dilepton_M2": 75.17021322811343,
+   "diphoton": 0.4048211344088628,
+   "diphoton_M2": 107.25699077608806,
+   "energy": 1.5526697625830366,
+   "eta": 0.0005641914904117584,
+   "fourlepton": 0.1618907968680645,
+   "fourlepton_M2": 26.734052181840525,
+   "mass": 0.0,
+   "pair": 1.6317073302693643,
+   "pair_M2": 7913.63475711178,
+   "phi": 0.0005741119384765625,
+   "pt": 0.03807812499999841
+  },
+  "parts": {
+   "frame": 7877,
+   "lengths": 160,
+   "numeric": 805648,
+   "patch": 262767,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 1,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 2
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/zfpPrecision-1": {
+  "observable_max": {
+   "collection": 0.12800465200120925,
+   "collection_M2": 1075.4473046772182,
+   "deltaR": 8.997533719856676e-05,
+   "dijet": 0.07815428573303507,
+   "dijet_M2": 652.8239858709276,
+   "dilepton": 0.011637835125441143,
+   "dilepton_M2": 3.2465453508084465,
+   "diphoton": 0.047484076225487115,
+   "diphoton_M2": 12.788560514014534,
+   "energy": 0.21992420684637182,
+   "eta": 6.961822509765625e-05,
+   "fourlepton": 0.0030264594440154724,
+   "fourlepton_M2": 1.8735138428601203,
+   "mass": 0.0,
+   "pair": 0.10946499831970868,
+   "pair_M2": 652.8239858709276,
+   "phi": 3.6269426345825195e-05,
+   "pt": 0.007537109375000739
+  },
+  "parts": {
+   "frame": 7917,
+   "lengths": 160,
+   "numeric": 1053720,
+   "patch": 18384,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/B/zfpRate-1": {
+  "observable_max": {
+   "collection": 0.24804925027092395,
+   "collection_M2": 2664.5939173549414,
+   "deltaR": 0.0002280594478181186,
+   "dijet": 0.14959086696080703,
+   "dijet_M2": 1156.3104498200119,
+   "dilepton": 0.008268448664679795,
+   "dilepton_M2": 1.9541084853226494,
+   "diphoton": 0.04290937096557457,
+   "diphoton_M2": 14.376599119976163,
+   "energy": 0.30642191874107993,
+   "eta": 0.0001671314239501953,
+   "fourlepton": 0.004676165314435821,
+   "fourlepton_M2": 3.0823018155933823,
+   "mass": 0.0,
+   "pair": 0.2845447013278317,
+   "pair_M2": 1156.3104498200119,
+   "phi": 0.00015115737915039062,
+   "pt": 0.023374999999987267
+  },
+  "parts": {
+   "frame": 7817,
+   "lengths": 160,
+   "numeric": 1005576,
+   "patch": 42811,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/athena-0.01": {
+  "observable_max": {
+   "collection": 0.06845382870869798,
+   "collection_M2": 928.5997156947851,
+   "deltaR": 5.791870055027459e-05,
+   "dijet": 0.0592279333359329,
+   "dijet_M2": 319.06929310783744,
+   "dilepton": 0.0012840443453114858,
+   "dilepton_M2": 0.23332693429620122,
+   "diphoton": 0.0020394239921870394,
+   "diphoton_M2": 0.9833312688351725,
+   "energy": 0.10738517213394516,
+   "eta": 3.0517578125e-05,
+   "fourlepton": 0.0010747903588992358,
+   "fourlepton_M2": 0.4476022714661667,
+   "mass": 0.0,
+   "pair": 0.06533858652755953,
+   "pair_M2": 534.5430274922401,
+   "phi": 1.52587890625e-05,
+   "pt": 0.004000000000019099
+  },
+  "parts": {
+   "frame": 7877,
+   "lengths": 160,
+   "numeric": 1101455,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/athena-0.1": {
+  "observable_max": {
+   "collection": 0.39876769106604115,
+   "collection_M2": 3624.212156690657,
+   "deltaR": 0.00022228958271774957,
+   "dijet": 0.23431124470243958,
+   "dijet_M2": 1733.2760458681732,
+   "dilepton": 0.0038210814861372455,
+   "dilepton_M2": 0.9835637517280702,
+   "diphoton": 0.007569200886962335,
+   "diphoton_M2": 9.093497026246041,
+   "energy": 0.38303280666332284,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.003582707884731917,
+   "fourlepton_M2": 2.3615180199267343,
+   "mass": 0.0,
+   "pair": 0.4065012671126169,
+   "pair_M2": 3343.65180901438,
+   "phi": 6.103515625e-05,
+   "pt": 0.0158125000000382
+  },
+  "parts": {
+   "frame": 7857,
+   "lengths": 160,
+   "numeric": 998929,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/athena-0.5": {
+  "observable_max": {
+   "collection": 1.4864242626736086,
+   "collection_M2": 15973.19482485205,
+   "deltaR": 0.0009634838352905462,
+   "dijet": 1.0745620503348619,
+   "dijet_M2": 6763.978211548179,
+   "dilepton": 0.022157813787998748,
+   "dilepton_M2": 6.335723515661812,
+   "diphoton": 0.02283245079564722,
+   "diphoton_M2": 40.21304655726999,
+   "energy": 1.808872413910649,
+   "eta": 0.00048828125,
+   "fourlepton": 0.013251698997862604,
+   "fourlepton_M2": 3.8603344393341104,
+   "mass": 0.0,
+   "pair": 1.3616600501836729,
+   "pair_M2": 11906.8249030523,
+   "phi": 0.000244140625,
+   "pt": 0.062437500000100954
+  },
+  "parts": {
+   "frame": 7857,
+   "lengths": 160,
+   "numeric": 933832,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/athena-1": {
+  "observable_max": {
+   "collection": 0.39876769106604115,
+   "collection_M2": 3624.212156690657,
+   "deltaR": 0.00022228958271774957,
+   "dijet": 0.23431124470243958,
+   "dijet_M2": 1733.2760458681732,
+   "dilepton": 0.0038210814861372455,
+   "dilepton_M2": 0.9835637517280702,
+   "diphoton": 0.007569200886962335,
+   "diphoton_M2": 9.093497026246041,
+   "energy": 0.38303280666332284,
+   "eta": 0.0001220703125,
+   "fourlepton": 0.003582707884731917,
+   "fourlepton_M2": 2.3615180199267343,
+   "mass": 0.0,
+   "pair": 0.4065012671126169,
+   "pair_M2": 3343.65180901438,
+   "phi": 6.103515625e-05,
+   "pt": 0.0158125000000382
+  },
+  "parts": {
+   "frame": 7817,
+   "lengths": 160,
+   "numeric": 998929,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/athena-5": {
+  "observable_max": {
+   "collection": 20.66770509652497,
+   "collection_M2": 181233.61902251095,
+   "deltaR": 0.01540632191414204,
+   "dijet": 11.61168732792612,
+   "dijet_M2": 124282.91191876307,
+   "dilepton": 0.3331805522083755,
+   "dilepton_M2": 93.05274933616965,
+   "diphoton": 0.8831127714020113,
+   "diphoton_M2": 1851.4025373633485,
+   "energy": 27.052724888203556,
+   "eta": 0.007811546325683594,
+   "fourlepton": 0.18346541530607396,
+   "fourlepton_M2": 76.25586989489966,
+   "mass": 0.0,
+   "pair": 18.917631069314666,
+   "pair_M2": 132639.53573451936,
+   "phi": 0.00390625,
+   "pt": 1.02243749999991
+  },
+  "parts": {
+   "frame": 7757,
+   "lengths": 160,
+   "numeric": 680919,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 7,
+   "eta25": 16,
+   "mass90": 5,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2,
+   "diphoton_changed": 1,
+   "pair_changed": 2
+  }
+ },
+ "total/C/qpet-0.01": {
+  "observable_max": {
+   "collection": 0.011241448113196384,
+   "collection_M2": 138.17523142695427,
+   "deltaR": 0.0,
+   "dijet": 0.007069899847920169,
+   "dijet_M2": 26.74824715871364,
+   "dilepton": 0.00128539070340139,
+   "dilepton_M2": 0.358562038938544,
+   "diphoton": 0.0018746167108361078,
+   "diphoton_M2": 0.47287957989101415,
+   "energy": 0.00591817072415779,
+   "eta": 0.0,
+   "fourlepton": 0.0005591287308135406,
+   "fourlepton_M2": 0.19560190158154,
+   "mass": 0.0,
+   "pair": 0.009440254387754976,
+   "pair_M2": 38.237816580571234,
+   "phi": 0.0,
+   "pt": 0.0001220703125
+  },
+  "parts": {
+   "frame": 8017,
+   "lengths": 160,
+   "numeric": 1444647,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/qpet-0.1": {
+  "observable_max": {
+   "collection": 0.07188211241282261,
+   "collection_M2": 1057.8307150378823,
+   "deltaR": 2.092503771913834e-05,
+   "dijet": 0.036299499812457725,
+   "dijet_M2": 139.40981593355536,
+   "dilepton": 0.005565014021620129,
+   "dilepton_M2": 0.878921464076484,
+   "diphoton": 0.014612718262327462,
+   "diphoton_M2": 5.15443622433304,
+   "energy": 0.032504336140505075,
+   "eta": 9.745359420776367e-06,
+   "fourlepton": 0.004157410351474766,
+   "fourlepton_M2": 0.5367451647398411,
+   "mass": 0.0,
+   "pair": 0.0519684215162215,
+   "pair_M2": 241.1143737565726,
+   "phi": 8.91461968421936e-06,
+   "pt": 0.0006103515625
+  },
+  "parts": {
+   "frame": 8017,
+   "lengths": 160,
+   "numeric": 1369198,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/qpet-0.5": {
+  "observable_max": {
+   "collection": 0.22803360578677712,
+   "collection_M2": 3130.5008969455957,
+   "deltaR": 9.329019649217951e-05,
+   "dijet": 0.0902739751415993,
+   "dijet_M2": 387.04618060495704,
+   "dilepton": 0.03349381289279307,
+   "dilepton_M2": 5.1822410986424075,
+   "diphoton": 0.040100673095253114,
+   "diphoton_M2": 10.98957329427867,
+   "energy": 0.13089484878958046,
+   "eta": 3.904104232788086e-05,
+   "fourlepton": 0.017201269292897337,
+   "fourlepton_M2": 5.298093306089868,
+   "mass": 0.0,
+   "pair": 0.18698316632207934,
+   "pair_M2": 1024.5104106310755,
+   "phi": 3.5643577575683594e-05,
+   "pt": 0.002439453124999602
+  },
+  "parts": {
+   "frame": 8057,
+   "lengths": 160,
+   "numeric": 1149702,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/qpet-1": {
+  "observable_max": {
+   "collection": 0.6613688233674111,
+   "collection_M2": 7301.550270803273,
+   "deltaR": 0.00023720894199730225,
+   "dijet": 0.34414945113894646,
+   "dijet_M2": 1312.142970038578,
+   "dilepton": 0.08008196067723361,
+   "dilepton_M2": 22.34552242043719,
+   "diphoton": 0.11907548834460613,
+   "diphoton_M2": 41.73758343812733,
+   "energy": 0.3449374978265496,
+   "eta": 9.763240814208984e-05,
+   "fourlepton": 0.043884739702974684,
+   "fourlepton_M2": 14.207772847359593,
+   "mass": 0.0,
+   "pair": 0.473808620703835,
+   "pair_M2": 2528.050611730665,
+   "phi": 8.922815322875977e-05,
+   "pt": 0.006099121093749993
+  },
+  "parts": {
+   "frame": 8077,
+   "lengths": 160,
+   "numeric": 950523,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 1
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/qpet-5": {
+  "observable_max": {
+   "collection": 1.3420487937837606,
+   "collection_M2": 16984.19796537608,
+   "deltaR": 0.0004633472784751902,
+   "dijet": 0.6865991312133701,
+   "dijet_M2": 3662.8877899637446,
+   "dilepton": 0.16582127093724353,
+   "dilepton_M2": 46.22885697687161,
+   "diphoton": 0.30500398009004925,
+   "diphoton_M2": 79.97306610456508,
+   "energy": 0.7368241066878909,
+   "eta": 0.0001952648162841797,
+   "fourlepton": 0.15145842101907192,
+   "fourlepton_M2": 49.005382422525145,
+   "mass": 0.0,
+   "pair": 0.9666776165440751,
+   "pair_M2": 5868.55877430737,
+   "phi": 0.00017845630645751953,
+   "pt": 0.012195312499997613
+  },
+  "parts": {
+   "frame": 8037,
+   "lengths": 160,
+   "numeric": 869061,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 2
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/sz-0.01": {
+  "observable_max": {
+   "collection": 0.12000735791752959,
+   "collection_M2": 1088.8729902543128,
+   "deltaR": 2.1536024104484852e-05,
+   "dijet": 0.07002811377628859,
+   "dijet_M2": 264.9398386864923,
+   "dilepton": 0.016008654166626002,
+   "dilepton_M2": 3.78812457528511,
+   "diphoton": 0.019602376052958448,
+   "diphoton_M2": 4.695745199898738,
+   "energy": 0.05647067272889217,
+   "eta": 9.998679161071777e-06,
+   "fourlepton": 0.005876940854363966,
+   "fourlepton_M2": 1.5527421734477684,
+   "mass": 0.0,
+   "pair": 0.09995277479856668,
+   "pair_M2": 604.0224183090031,
+   "phi": 9.998679161071777e-06,
+   "pt": 0.0010000000000047748
+  },
+  "parts": {
+   "frame": 7897,
+   "lengths": 160,
+   "numeric": 1328530,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/sz-0.1": {
+  "observable_max": {
+   "collection": 0.5716786250550285,
+   "collection_M2": 5710.668857809156,
+   "deltaR": 0.00013312553590605347,
+   "dijet": 0.24640087042212144,
+   "dijet_M2": 919.5411594538018,
+   "dilepton": 0.08512323868055205,
+   "dilepton_M2": 23.75263527410425,
+   "diphoton": 0.09143839840113799,
+   "diphoton_M2": 22.33262925967574,
+   "energy": 0.3676232156185506,
+   "eta": 4.999618977308273e-05,
+   "fourlepton": 0.03129539094101119,
+   "fourlepton_M2": 6.658002532672981,
+   "mass": 0.0,
+   "pair": 0.4718121933724433,
+   "pair_M2": 2211.5934451501817,
+   "phi": 4.999712109565735e-05,
+   "pt": 0.005000000000052296
+  },
+  "parts": {
+   "frame": 7877,
+   "lengths": 160,
+   "numeric": 1017589,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/sz-0.5": {
+  "observable_max": {
+   "collection": 3.1182364952601347,
+   "collection_M2": 37688.87648715824,
+   "deltaR": 0.0005266071983234255,
+   "dijet": 1.1472382090842075,
+   "dijet_M2": 5835.368081053719,
+   "dilepton": 0.2886910653582717,
+   "dilepton_M2": 38.79404719849481,
+   "diphoton": 0.4088479402544465,
+   "diphoton_M2": 161.5967603418976,
+   "energy": 1.2062829347551087,
+   "eta": 0.0001999884843826294,
+   "fourlepton": 0.13629127593671342,
+   "fourlepton_M2": 30.709679417599546,
+   "mass": 0.0,
+   "pair": 1.8626390585229728,
+   "pair_M2": 10481.577727722004,
+   "phi": 0.00019997358322143555,
+   "pt": 0.020000000000038654
+  },
+  "parts": {
+   "frame": 7937,
+   "lengths": 160,
+   "numeric": 804395,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 1,
+   "pt25": 3
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/sz-1": {
+  "observable_max": {
+   "collection": 0.5716786250550285,
+   "collection_M2": 5710.668857809156,
+   "deltaR": 0.00013312553590605347,
+   "dijet": 0.24640087042212144,
+   "dijet_M2": 919.5411594538018,
+   "dilepton": 0.08512323868055205,
+   "dilepton_M2": 23.75263527410425,
+   "diphoton": 0.09143839840113799,
+   "diphoton_M2": 22.33262925967574,
+   "energy": 0.3676232156185506,
+   "eta": 4.999618977308273e-05,
+   "fourlepton": 0.03129539094101119,
+   "fourlepton_M2": 6.658002532672981,
+   "mass": 0.0,
+   "pair": 0.4718121933724433,
+   "pair_M2": 2211.5934451501817,
+   "phi": 4.999712109565735e-05,
+   "pt": 0.005000000000052296
+  },
+  "parts": {
+   "frame": 7837,
+   "lengths": 160,
+   "numeric": 1017589,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/sz-5": {
+  "observable_max": {
+   "collection": 10.65871942739841,
+   "collection_M2": 156682.92911776155,
+   "deltaR": 0.002685335665203681,
+   "dijet": 6.054233936283481,
+   "dijet_M2": 21706.643612945452,
+   "dilepton": 1.0022355452468474,
+   "dilepton_M2": 274.1310018990298,
+   "diphoton": 2.249941903029736,
+   "diphoton_M2": 703.9267262804424,
+   "energy": 6.141467651899347,
+   "eta": 0.0009999275207519531,
+   "fourlepton": 0.8935695682521185,
+   "fourlepton_M2": 218.13445095763018,
+   "mass": 0.0,
+   "pair": 10.379675449808701,
+   "pair_M2": 39994.73458158504,
+   "phi": 0.0009999722242355347,
+   "pt": 0.10000000000000142
+  },
+  "parts": {
+   "frame": 7877,
+   "lengths": 160,
+   "numeric": 638556,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 1,
+   "mass90": 8,
+   "pt25": 10
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/szRel-1": {
+  "observable_max": {
+   "collection": 1.0822507879174736,
+   "collection_M2": 9826.599320486188,
+   "deltaR": 0.00021479429777082615,
+   "dijet": 0.39695778712120955,
+   "dijet_M2": 1743.5585508309305,
+   "dilepton": 0.14805158827292075,
+   "dilepton_M2": 41.27752675100783,
+   "diphoton": 0.14455294560039533,
+   "diphoton_M2": 38.23428783053532,
+   "energy": 0.5408379300624802,
+   "eta": 9.584426879882812e-05,
+   "fourlepton": 0.05124047105089602,
+   "fourlepton_M2": 7.2303730678922875,
+   "mass": 0.0,
+   "pair": 0.6466072217342571,
+   "pair_M2": 3820.043751280755,
+   "phi": 6.282329559326172e-05,
+   "pt": 0.00965039062499784
+  },
+  "parts": {
+   "frame": 7977,
+   "lengths": 160,
+   "numeric": 939040,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 1,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/zfp-0.01": {
+  "observable_max": {
+   "collection": 0.046121758590288664,
+   "collection_M2": 381.6855662763119,
+   "deltaR": 8.18084111919859e-06,
+   "dijet": 0.025856163710614055,
+   "dijet_M2": 84.13751729298383,
+   "dilepton": 0.003895789128364413,
+   "dilepton_M2": 0.7251049125570717,
+   "diphoton": 0.010679604405794407,
+   "diphoton_M2": 2.797084810645174,
+   "energy": 0.02401330338864227,
+   "eta": 4.5299530029296875e-06,
+   "fourlepton": 0.0025062560735307216,
+   "fourlepton_M2": 0.5331264677915897,
+   "mass": 0.0,
+   "pair": 0.036202644521381444,
+   "pair_M2": 246.3184480983764,
+   "phi": 4.5299530029296875e-06,
+   "pt": 0.000600585937500675
+  },
+  "parts": {
+   "frame": 7917,
+   "lengths": 160,
+   "numeric": 1140456,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/zfp-0.1": {
+  "observable_max": {
+   "collection": 0.1390157989699219,
+   "collection_M2": 1198.3640965670347,
+   "deltaR": 3.2897403767107036e-05,
+   "dijet": 0.06504853007072597,
+   "dijet_M2": 241.6849457230419,
+   "dilepton": 0.010642621396421248,
+   "dilepton_M2": 1.941129331366028,
+   "diphoton": 0.04181791820134606,
+   "diphoton_M2": 10.540663770854735,
+   "energy": 0.10703585245323666,
+   "eta": 1.7881393432617188e-05,
+   "fourlepton": 0.010493699269304102,
+   "fourlepton_M2": 1.8286815248138737,
+   "mass": 0.0,
+   "pair": 0.13535967073448774,
+   "pair_M2": 638.5102900210768,
+   "phi": 1.800060272216797e-05,
+   "pt": 0.002289062500000938
+  },
+  "parts": {
+   "frame": 7897,
+   "lengths": 160,
+   "numeric": 1040016,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/zfp-0.5": {
+  "observable_max": {
+   "collection": 0.6458687002736951,
+   "collection_M2": 5044.390990108252,
+   "deltaR": 0.00012827938823356533,
+   "dijet": 0.35514348325182254,
+   "dijet_M2": 956.2923857755959,
+   "dilepton": 0.10474371084359291,
+   "dilepton_M2": 24.79813101666514,
+   "diphoton": 0.11325801268584712,
+   "diphoton_M2": 27.53612476836497,
+   "energy": 0.43611660451347234,
+   "eta": 7.295608520507812e-05,
+   "fourlepton": 0.03568618695656767,
+   "fourlepton_M2": 9.786891591502354,
+   "mass": 0.0,
+   "pair": 0.5311117610860947,
+   "pair_M2": 2881.1684103943408,
+   "phi": 7.233023643493652e-05,
+   "pt": 0.009421875000001023
+  },
+  "parts": {
+   "frame": 7957,
+   "lengths": 160,
+   "numeric": 939608,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/zfp-1": {
+  "observable_max": {
+   "collection": 0.1390157989699219,
+   "collection_M2": 1198.3640965670347,
+   "deltaR": 3.2897403767107036e-05,
+   "dijet": 0.06504853007072597,
+   "dijet_M2": 241.6849457230419,
+   "dilepton": 0.010642621396421248,
+   "dilepton_M2": 1.941129331366028,
+   "diphoton": 0.04181791820134606,
+   "diphoton_M2": 10.540663770854735,
+   "energy": 0.10703585245323666,
+   "eta": 1.7881393432617188e-05,
+   "fourlepton": 0.010493699269304102,
+   "fourlepton_M2": 1.8286815248138737,
+   "mass": 0.0,
+   "pair": 0.13535967073448774,
+   "pair_M2": 638.5102900210768,
+   "phi": 1.800060272216797e-05,
+   "pt": 0.002289062500000938
+  },
+  "parts": {
+   "frame": 7857,
+   "lengths": 160,
+   "numeric": 1040016,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/zfp-5": {
+  "observable_max": {
+   "collection": 2.6953359604030993,
+   "collection_M2": 41967.333883836865,
+   "deltaR": 0.0010572326017848077,
+   "dijet": 1.228218850976873,
+   "dijet_M2": 5076.866716326214,
+   "dilepton": 0.3280375897804646,
+   "dilepton_M2": 77.73632816552345,
+   "diphoton": 0.41649308598661605,
+   "diphoton_M2": 114.36160857402137,
+   "energy": 1.7752159905523968,
+   "eta": 0.0005641914904117584,
+   "fourlepton": 0.1618907968680645,
+   "fourlepton_M2": 50.69703111236959,
+   "mass": 0.0,
+   "pair": 2.2485251077366684,
+   "pair_M2": 14292.632990635931,
+   "phi": 0.0005813837051391602,
+   "pt": 0.03807812499999841
+  },
+  "parts": {
+   "frame": 7897,
+   "lengths": 160,
+   "numeric": 805648,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 1,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 2
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/zfpPrecision-1": {
+  "observable_max": {
+   "collection": 0.19279131537132344,
+   "collection_M2": 1179.9317400828004,
+   "deltaR": 0.00010048046705191105,
+   "dijet": 0.07815428573303507,
+   "dijet_M2": 652.8239858709276,
+   "dilepton": 0.011637835125441143,
+   "dilepton_M2": 3.2465453508084465,
+   "diphoton": 0.047484076225487115,
+   "diphoton_M2": 12.788560514014534,
+   "energy": 0.21992420684637182,
+   "eta": 6.961822509765625e-05,
+   "fourlepton": 0.0030264594440154724,
+   "fourlepton_M2": 1.8735138428601203,
+   "mass": 0.0,
+   "pair": 0.23013422813733087,
+   "pair_M2": 652.8239858709276,
+   "phi": 3.6269426345825195e-05,
+   "pt": 0.007537109375000739
+  },
+  "parts": {
+   "frame": 7937,
+   "lengths": 160,
+   "numeric": 1053720,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/C/zfpRate-1": {
+  "observable_max": {
+   "collection": 0.31352724633916296,
+   "collection_M2": 2515.1279477477074,
+   "deltaR": 0.00034397794529361647,
+   "dijet": 0.21958390922509352,
+   "dijet_M2": 1351.6826776526868,
+   "dilepton": 0.008268448664679795,
+   "dilepton_M2": 1.9541084853226494,
+   "diphoton": 0.04290937096557457,
+   "diphoton_M2": 14.376599119976163,
+   "energy": 0.30642191874107993,
+   "eta": 0.0002071857452392578,
+   "fourlepton": 0.004676165314435821,
+   "fourlepton_M2": 3.0823018155933823,
+   "mass": 0.0,
+   "pair": 0.29551447834751343,
+   "pair_M2": 2532.355128776282,
+   "phi": 0.00015115737915039062,
+   "pt": 0.023374999999987267
+  },
+  "parts": {
+   "frame": 7837,
+   "lengths": 160,
+   "numeric": 1005576,
+   "patch": 0,
+   "side_mass_fixed": 1001508
+  },
+  "transitions": {
+   "close04": 0,
+   "eta25": 0,
+   "mass90": 0,
+   "pt25": 0
+  },
+  "undefined": {
+   "collection": 2
+  }
+ },
+ "total/D/ntuple-lz4": {
+  "observable_max": {},
+  "parts": {
+   "file": 2300288,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/D/ntuple-lzma": {
+  "observable_max": {},
+  "parts": {
+   "file": 2133882,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/D/ntuple-zlib": {
+  "observable_max": {},
+  "parts": {
+   "file": 2172059,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/D/ntuple-zstd": {
+  "observable_max": {},
+  "parts": {
+   "file": 2201809,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/D/tree-lz4": {
+  "observable_max": {},
+  "parts": {
+   "file": 4760546,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/D/tree-lzma": {
+  "observable_max": {},
+  "parts": {
+   "file": 2914092,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/D/tree-zlib": {
+  "observable_max": {},
+  "parts": {
+   "file": 3820581,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ },
+ "total/D/tree-zstd": {
+  "observable_max": {},
+  "parts": {
+   "file": 3863508,
+   "frame": 0
+  },
+  "transitions": {},
+  "undefined": {}
+ }
+}

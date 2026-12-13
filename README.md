@@ -1,5 +1,9 @@
 # PhysCompress
 
+**[E3.3 external benchmark](docs/E3_3_RESULTS.md)** | [All measurements](docs/E3_3_TABLES.md) | [Rate curves](results/e3_3/figures/05-tolerance.png) | [Reproduce](docs/E3_3_REPRODUCIBILITY.md)
+
+On the reused two-run ATLAS corpus, strict MXB1 at 1% stored 20,000 selected events in 1,923,971 bytes. This was 16.16% smaller than the strongest common-container lossless encoding. The verified Athena-based wrapper was smaller at 0.01% and 0.1%. The 40-cluster study remains pending.
+
 [ATLAS collision pilot](docs/E2_4_1_RESULTS.md) | [Reproduction](docs/E2_4_1_REPRODUCIBILITY.md) | [Figures](results/e2_4_1/figures/)
 
 PhysCompress studies mathematical certificates for preserving observables under compression of relativistic particle data. The current observable is the squared invariant mass of a finite subset of particles.

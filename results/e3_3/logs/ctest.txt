@@ -1,0 +1,19 @@
+Test project C:/Research/PhysCompress/build/windows-release
+    Start 1: arithmetic
+1/7 Test #1: arithmetic .......................   Passed    0.11 sec
+    Start 2: subsets
+2/7 Test #2: subsets ..........................   Passed    0.03 sec
+    Start 3: incremental
+3/7 Test #3: incremental ......................   Passed    0.03 sec
+    Start 4: adversarial
+4/7 Test #4: adversarial ......................   Passed    0.01 sec
+    Start 5: golden
+5/7 Test #5: golden ...........................   Passed    0.02 sec
+    Start 6: malformed
+6/7 Test #6: malformed ........................   Passed    0.01 sec
+    Start 7: fuzz
+7/7 Test #7: fuzz .............................   Passed    0.12 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =   0.37 sec
