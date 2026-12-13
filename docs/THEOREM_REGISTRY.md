@@ -442,3 +442,7 @@ theorem massive_cross_constraints_sufficient [DecidableEq ι] (u : Finset ι)
 **Proof dependencies** `mixed_error_certificate` with zero allowances and global budget.
 
 **Kernel axioms** `propext`, `Classical.choice`, `Quot.sound`.
+
+## E3.2-B | PhysCompress.Signed
+
+The [21 exact signatures](E3_2_B_THEOREM_STATEMENTS.txt) and [proof guide](E3_2_B_SIGNED_THEORY.md) cover expansion, shell, inverse, cross, delta, absolute, bounded, uniform, lower_le, relative, zero, zeroBudget, causal, fixed, fixedBound and reserve in SignedGeometry. SignedWitnesses adds two_mass, witness, cancellation, amplification and nontrivialMixed. All are included in the kernel and direct dependency audits. Total 425 named statements and 797 kernel reports.

@@ -1,0 +1,100 @@
+@PhysCompress.Signed.expansion : ∀ {ι : Type u_1} [inst : LinearOrder ι] (s : Finset ι)
+  (p : ι → PhysCompress.FourMomentum),
+  PhysCompress.invariantMassSq s p =
+    ∑ i ∈ s, PhysCompress.Signed.diag p i + ∑ a ∈ PhysCompress.Signed.pairs s, PhysCompress.Signed.edge p a
+@PhysCompress.Signed.shell : ∀ {q : ℝ},
+  q ≠ 0 → ∀ (x y m : ℝ), PhysCompress.minkowski (PhysCompress.muMomentum q x y m) (PhysCompress.muMomentum q x y m) = m
+PhysCompress.Signed.inverse : ∀ (p : PhysCompress.FourMomentum),
+  p.e + p.pz ≠ 0 →
+    PhysCompress.muMomentum (p.e + p.pz) (p.px / (p.e + p.pz)) (p.py / (p.e + p.pz)) (PhysCompress.minkowski p p) = p
+@PhysCompress.Signed.cross : ∀ {q r : ℝ},
+  q ≠ 0 →
+    r ≠ 0 →
+      ∀ (x y m u v n : ℝ),
+        2 * PhysCompress.minkowski (PhysCompress.muMomentum q x y m) (PhysCompress.muMomentum r u v n) =
+          q * r * ((x - u) ^ 2 + (y - v) ^ 2) + m * r / q + n * q / r
+@PhysCompress.Signed.delta : ∀ {ι : Type u_1} [inst : LinearOrder ι] (s : Finset ι)
+  (p q : ι → PhysCompress.FourMomentum),
+  PhysCompress.invariantMassSq s q - PhysCompress.invariantMassSq s p =
+    PhysCompress.Signed.budget s (fun i => PhysCompress.Signed.diag q i - PhysCompress.Signed.diag p i) fun a =>
+      PhysCompress.Signed.edge q a - PhysCompress.Signed.edge p a
+@PhysCompress.Signed.absolute : ∀ {ι : Type u_1} [inst : LinearOrder ι] (s : Finset ι)
+  (p q : ι → PhysCompress.FourMomentum),
+  |PhysCompress.invariantMassSq s q - PhysCompress.invariantMassSq s p| ≤
+    PhysCompress.Signed.budget s (fun i => |PhysCompress.Signed.diag q i - PhysCompress.Signed.diag p i|) fun a =>
+      |PhysCompress.Signed.edge q a - PhysCompress.Signed.edge p a|
+@PhysCompress.Signed.bounded : ∀ {ι : Type u_1} [inst : LinearOrder ι] (s : Finset ι)
+  (p q : ι → PhysCompress.FourMomentum) (d : ι → ℝ) (b : ι × ι → ℝ),
+  (∀ i ∈ s, |PhysCompress.Signed.diag q i - PhysCompress.Signed.diag p i| ≤ d i) →
+    (∀ a ∈ PhysCompress.Signed.pairs s, |PhysCompress.Signed.edge q a - PhysCompress.Signed.edge p a| ≤ b a) →
+      |PhysCompress.invariantMassSq s q - PhysCompress.invariantMassSq s p| ≤ PhysCompress.Signed.budget s d b
+@PhysCompress.Signed.uniform : ∀ {ι : Type u_1} [inst : LinearOrder ι] (u : Finset ι)
+  (p q : ι → PhysCompress.FourMomentum) (d : ι → ℝ) (b : ι × ι → ℝ),
+  (∀ i ∈ u, |PhysCompress.Signed.diag q i - PhysCompress.Signed.diag p i| ≤ d i) →
+    (∀ a ∈ PhysCompress.Signed.pairs u, |PhysCompress.Signed.edge q a - PhysCompress.Signed.edge p a| ≤ b a) →
+      ∀ s ⊆ u, |PhysCompress.invariantMassSq s q - PhysCompress.invariantMassSq s p| ≤ PhysCompress.Signed.budget u d b
+@PhysCompress.Signed.lower_le : ∀ {l a u : ℝ}, l ≤ a → a ≤ u → PhysCompress.Signed.lower l u ≤ |a|
+@PhysCompress.Signed.relative : ∀ {l a u b z ε : ℝ},
+  l ≤ a → a ≤ u → 0 ≤ ε → |z - a| ≤ b → b ≤ ε * PhysCompress.Signed.lower l u → |z - a| ≤ ε * |a|
+PhysCompress.Signed.zero : ∀ (z ε : ℝ), |z - 0| ≤ ε * |0| ↔ z = 0
+@PhysCompress.Signed.zeroBudget : ∀ {a z : ℝ}, |z - a| ≤ 0 → z = a
+@PhysCompress.Signed.causal : ∀ {ι : Type u_1} [inst : LinearOrder ι] (u : Finset ι)
+  (p q : ι → PhysCompress.FourMomentum) (ε : ℝ),
+  0 ≤ ε →
+    (∀ i ∈ u, PhysCompress.FutureCausal (p i)) →
+      (∀ i ∈ u, PhysCompress.Signed.diag q i = PhysCompress.Signed.diag p i) →
+        (∀ a ∈ PhysCompress.crossPairs u, |PhysCompress.gram q a - PhysCompress.gram p a| ≤ ε * PhysCompress.gram p a) →
+          ∀ s ⊆ u,
+            |PhysCompress.invariantMassSq s q - PhysCompress.invariantMassSq s p| ≤ ε * PhysCompress.invariantMassSq s p
+PhysCompress.Signed.fixed : ∀ (p q r : PhysCompress.FourMomentum),
+  2 * PhysCompress.minkowski q r - 2 * PhysCompress.minkowski p r =
+    2 * PhysCompress.minkowski (PhysCompress.Signed.change p q) r
+PhysCompress.Signed.fixedBound : ∀ (p q r : PhysCompress.FourMomentum),
+  |2 * PhysCompress.minkowski q r - 2 * PhysCompress.minkowski p r| ≤
+    2 * (|q.e - p.e| * |r.e| + |q.px - p.px| * |r.px| + |q.py - p.py| * |r.py| + |q.pz - p.pz| * |r.pz|)
+@PhysCompress.Signed.reserve : ∀ {ι : Type u_1} [inst : LinearOrder ι] (s : Finset ι)
+  (p q : ι → PhysCompress.FourMomentum) (ε : ℝ),
+  0 ≤ ε →
+    (∀ i ∈ s, PhysCompress.Signed.diag q i = PhysCompress.Signed.diag p i) →
+      ∀ (a : ι × ι → ℝ),
+        ∑ k ∈ PhysCompress.Signed.pairs s, a k ≤ ε * ∑ i ∈ s, PhysCompress.Signed.diag p i →
+          (∀ k ∈ PhysCompress.Signed.pairs s,
+              |PhysCompress.Signed.edge q k - PhysCompress.Signed.edge p k| ≤ ε * PhysCompress.Signed.edge p k + a k) →
+            |PhysCompress.invariantMassSq s q - PhysCompress.invariantMassSq s p| ≤
+              ε * |PhysCompress.invariantMassSq s p|
+PhysCompress.Signed.two_mass : ∀ (p r : PhysCompress.FourMomentum),
+  PhysCompress.Signed.mass p r =
+    PhysCompress.minkowski p p + PhysCompress.minkowski r r + 2 * PhysCompress.minkowski p r
+PhysCompress.Signed.witness : ∀ (z : ℝ),
+  PhysCompress.minkowski PhysCompress.Signed.rest PhysCompress.Signed.rest = 1 ∧
+    PhysCompress.minkowski PhysCompress.Signed.moved PhysCompress.Signed.moved = 1 ∧
+      PhysCompress.minkowski (PhysCompress.Signed.escape z) (PhysCompress.Signed.escape z) = -3 - z ^ 2 ∧
+        2 * PhysCompress.minkowski PhysCompress.Signed.rest (PhysCompress.Signed.escape z) = 2 ∧
+          |2 * PhysCompress.minkowski PhysCompress.Signed.moved (PhysCompress.Signed.escape z) -
+                  2 * PhysCompress.minkowski PhysCompress.Signed.rest (PhysCompress.Signed.escape z)| ≤
+              1 / 100 * |2 * PhysCompress.minkowski PhysCompress.Signed.rest (PhysCompress.Signed.escape z)| ∧
+            PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape z) = -z ^ 2 ∧
+              PhysCompress.Signed.mass PhysCompress.Signed.moved (PhysCompress.Signed.escape z) -
+                  PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape z) =
+                -(7996 / 999999)
+PhysCompress.Signed.cancellation : PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape 0) =
+    0 ∧
+  PhysCompress.Signed.mass PhysCompress.Signed.moved (PhysCompress.Signed.escape 0) ≠ 0
+PhysCompress.Signed.amplification : ∀ (K δ : ℝ),
+  0 < K →
+    0 < δ →
+      ∃ z,
+        0 < |PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape z)| ∧
+          |PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape z)| < δ ∧
+            K * |PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape z)| <
+              |PhysCompress.Signed.mass PhysCompress.Signed.moved (PhysCompress.Signed.escape z) -
+                  PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape z)|
+PhysCompress.Signed.nontrivialMixed : PhysCompress.minkowski (PhysCompress.Signed.escape 1)
+      (PhysCompress.Signed.escape 1) <
+    0 ∧
+  0 <
+      |PhysCompress.Signed.mass PhysCompress.Signed.moved (PhysCompress.Signed.escape 1) -
+          PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape 1)| ∧
+    |PhysCompress.Signed.mass PhysCompress.Signed.moved (PhysCompress.Signed.escape 1) -
+          PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape 1)| ≤
+      1 / 100 * |PhysCompress.Signed.mass PhysCompress.Signed.rest (PhysCompress.Signed.escape 1)|

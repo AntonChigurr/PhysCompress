@@ -6,7 +6,7 @@ from typing import Protocol
 RES=Path(__file__).resolve().parent/'resources'
 METHODS={'px_fast':'PX5 fast','px_scalar':'PX5 scalar','auto':'Automatic • verified smallest',
          'shuffle':'Native shuffle • lossless','columns':'Native columns • lossless',
-         'native':'Native rows • lossless','v4_scalar':'PHYC v4 scalar','v4_geo':'PHYC v4 geometric'}
+         'native':'Native rows • lossless','v4_scalar':'PHYC v4 scalar','v4_geo':'PHYC v4 geometric','mxb1':'MXB1 • signed strict (80001)'}
 TOLS=['0.01','0.1','0.5','1','5']
 GROUPS=['Electrons','Muons','Photons','Jets']
 

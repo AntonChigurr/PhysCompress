@@ -1,0 +1,40 @@
+{
+ "promotions": [],
+ "stats": {
+  "decode_s": 0.051645000028656796,
+  "derived": 80,
+  "signed_objects": 459,
+  "arb_s": 0.005204800196224824,
+  "EE": 26307,
+  "signed_pair_s": 0.11419089997070841,
+  "signed_exact": 347,
+  "events": 1000,
+  "objects": 6709,
+  "canonical": 0,
+  "escaped": 6709,
+  "whole": 992,
+  "mixed": 0,
+  "pairs": 26307,
+  "causal": 653,
+  "SS": 0,
+  "signed": 347
+ },
+ "account": {
+  "identity": 20000,
+  "counts": 8000,
+  "met": 73000,
+  "native_mass": 26516,
+  "escape_xyz": 80508,
+  "bitmap": 845,
+  "reasons": 6709,
+  "canonical_mass": 0,
+  "coordinates": 0,
+  "px_metadata": 1192,
+  "block_headers": 4144,
+  "checksums": 68,
+  "policy": 32,
+  "source_hash": 32,
+  "format": 14,
+  "wrapper_delta": -93096
+ }
+}

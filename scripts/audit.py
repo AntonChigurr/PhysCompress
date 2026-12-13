@@ -123,8 +123,9 @@ def main():
     require(len(prior | claims231) == 391 and latest <= audited & direct.keys(),
             "Missing baseline or E2.3.4 declarations")
     accel = {name for name in latest if name.startswith("PhysCompress.Acceleration.")}
-    require(len(latest - accel) == 8 and len(accel) >= 5, "Missing refinement or acceleration proofs")
-    print(f"{len(latest-accel)} E2.3.4 and {len(accel)} E3.2-A named theorems, {len(prior | claims231 | latest)} total.")
+    signed = {name for name in latest if name.startswith("PhysCompress.Signed.")}
+    require(len(latest - accel - signed) == 8 and len(accel) == 5 and len(signed) >= 20, "Missing refinement or acceleration proofs")
+    print(f"{len(latest-accel-signed)} E2.3.4, {len(accel)} E3.2-A and {len(signed)} E3.2-B named theorems, {len(prior | claims231 | latest)} total.")
     print(f"{len(prior)} baseline and {len(claims231)} new E2.3.1 named theorems.")
     if args.export_e231:
         script = ROOT / ".lake" / "E231Statements.lean"

@@ -1,0 +1,24 @@
+253 passed in 19.73s
+Build completed successfully (6670 jobs).
+8 E2.3.4, 5 E3.2-A and 21 E3.2-B named theorems, 425 total.
+331 baseline and 60 new E2.3.1 named theorems.
+198 baseline theorem statements, 227 new theorem statements, 797 kernel reports including generated declarations.
+100% tests passed, 0 tests failed out of 7
+Total Test time (real) =   0.42 sec
+100% tests passed, 0 tests failed out of 7
+Total Test time (real) =   0.31 sec
+100% tests passed, 0 tests failed out of 7
+Total Test time (real) =   4.00 sec
+fast 6523 6523 True
+scalar 6523 6523 True
+cancellation passed
+AT1 lossless rows, columns and shuffle matched
+PCS1 demonstration identity, auxiliary and canonical comparisons passed
+isolation, concurrency, order, recovery and thread parity passed
+crash/restart, framing, negative mass zero and limits passed
+cancellation, timeout, cleanup and atomic publication passed
+1000 exact records, range, collection and source invalidation passed
+Full Python and persistent PX5 matched 104439 6ca0db9da105e5857330a143c9b4cd0137a3e96e2d91743098e0d7e04ea7d6b3 6709 26307
+Counter({7: 43, 5: 41, 6: 35, 4: 31, 8: 30, 9: 27, 10: 26, 11: 23, 12: 17, 13: 15, 3: 12, 14: 11, 15: 9, 16: 8, 2: 5, 18: 4, 19: 2, 20: 2, 24: 2, 17: 2, 1: 1, 23: 1})
+13921 0.007751712314863882 0.009660782745927049
+16025 0.2365387797071655 0.009650025487858444

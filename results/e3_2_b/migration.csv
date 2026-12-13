@@ -1,0 +1,9 @@
+variant,selection,both,neither,into,out,undefined
+base,pt25,652,345,3,0,0
+base,eta25,909,91,0,0,0
+base,close04,228,772,0,0,0
+base,mass90,835,165,0,0,0
+combined,pt25,652,347,1,0,0
+combined,eta25,909,91,0,0,0
+combined,close04,228,772,0,0,0
+combined,mass90,835,165,0,0,0

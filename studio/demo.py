@@ -11,8 +11,12 @@ def demo(w,source,out):
     import os
     if os.environ.get('PHYS_DEMO_HYBRID')=='1':
         w.backend.setCurrentIndex(3 if os.environ.get('PHYS_DEMO_STREAM') else 2)
+    mixed=os.environ.get('PHYS_DEMO_MXB')=='1'
+    if mixed:
+        w.method.setCurrentIndex(w.method.count()-1)
+        w.threads.setValue(4)
     w.src.setText(str(source))
-    w.dest.setText(str(out/'px5.pcs'))
+    w.dest.setText(str(out/('strict.mxb' if mixed else 'px5.pcs')))
     w.count.setValue(64)
     w.reps.setValue(2)
     steps=iter([(1,'inspect'),(2,'compress'),(4,'external'),(6,'benchmark'),(3,'decode'),(5,'analysis')])

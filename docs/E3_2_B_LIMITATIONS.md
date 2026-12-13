@@ -1,0 +1,8 @@
+# E3.2-B limitations
+
+- The 1,000 entries are exposed development data. One producer-bound policy on one file cannot establish independent performance. The factorization into exact native masses, escapes and a jointly compressed frame changes framing. Savings include that contribution.
+- The interpretation is the documented release convention applied to the source words. A historical Athena executable, compiler and math library were not reproduced. Real-function certification and rounded ROOT fixtures answer different questions.
+- Thirty-nine strict signed events remained fully lossless. A stricter absolute budget eliminated all moving signed events. Negative signed pair values did not occur in the real signed subset. Near-exact cancellation is covered by proofs and tests, without evidence of prevalence.
+- The Python reference uses bounded full-file framing, four PX5 attempts per block at most and repeated audits. Four threads do not accelerate Python Arb or Fraction. There is no new native parser for MXB1. CPU time increased substantially. Memory measurements sample worker processes and can miss short peaks.
+- Sign-preserving source escapes are never assigned lossy signed PX5 coordinates. Universal relative guarantees concern squared invariants under the declared interpretation. They do not guarantee selection stability, a real square root for spacelike sums or accurate reconstruction of all high-level quantities.
+- The UI supports the strict bound prefix and explicit source readback. Exploratory modes stay in the research harness. A decoded artifact alone establishes no source certificate. The optional experiment does not replace the accepted production paths.

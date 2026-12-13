@@ -150,6 +150,12 @@ def inspect(path):
             return dict(info,format='CERN manifest • 80001',download=CERN['source']['size'])
         data=massive.read(path)
         return dict(info,format='Canonical GeV • q x y μ',entries=len(data),objects=sum(map(len,data)))
+    from .mixed import is_mixed,decode,LIMIT
+    if is_mixed(path):
+        check(path.stat().st_size<=LIMIT+65536,'MXB1 size')
+        n,tol,contract,blocks=decode(path.read_bytes())
+        return dict(info,format='MXB1',entries=n,objects=sum(len(f.codes) for block,_ in blocks for f in block),
+                    status='Decoded only',contract=contract,tol=tol)
     return dict(info,**readback(path,None,None,'decode',lambda *a:None))
 
 def measure(series,changes,e,before,after):
@@ -387,6 +393,10 @@ class PythonBackend:
                     r['exchange_seconds']=sum(v['exchange_s']-v['native_wall'] for v in native.results)
 
             return r
+        from . import mixed
+        if ((mode=='compress' and req['method']=='mxb1') or
+                (mode in ('decode','canonical','external','analysis') and mixed.is_mixed(blob))):
+            return annotate(mixed.process(req,tick,native))
         if mode=='download':
             import urllib.request
             dest=Path(req['cache'])/CERN['local']

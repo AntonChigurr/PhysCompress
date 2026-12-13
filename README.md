@@ -108,3 +108,7 @@ The source is available under the [MIT License](LICENSE).
 ## E3.2-A verified application acceleration
 
 [Results and measurements](docs/E3_2_A_RESULTS.md) · [Studio settings](docs/E3_2_A_STUDIO_INTEGRATION.md) · [Build and reproduce](docs/E3_2_A_REPRODUCIBILITY.md). The optional persistent hybrid took 3.878 s versus 11.597 s for Python on the same 1,000 entries.
+
+## E3.2-B signed development codec
+
+[MXB1 results](docs/E3_2_B_RESULTS.md) cover the exposed 80001 prefix. Strict files used 104,439 bytes at 1% with 39 wholly preserved nonempty events. The additional checks increased worker time. See [theory](docs/E3_2_B_SIGNED_THEORY.md), [scope](docs/E3_2_B_VERIFICATION.md) and [reproduction](docs/E3_2_B_REPRODUCIBILITY.md).

@@ -17,3 +17,7 @@ Canonical JSON input follows the existing v4 CLI schema, for example `{"unit":"G
 ## E3.1 optional backend
 
 In the native Windows build, launch dist/native/PhysCompressStudio/PhysCompressStudio.exe. In Settings choose Native C++20 for canonical data or Hybrid for ATLAS jobs. Python reference remains the default. Inspect the backend recorded for each job. See [integration](E3_1_STUDIO_INTEGRATION.md) and [build steps](E3_1_REPRODUCIBILITY.md).
+
+## MXB1 strict development mode
+
+Use the verified 80001 file. Set start 0, 1–1,000 events, all four collections and 64-event blocks with the original coordinate caps. Choose MXB1 signed strict in Compression, Optimized persistent hybrid in Settings and four native threads. Select a fresh .mxb destination. Verification requires the original source. Decompression can run independently. The [verification view](../results/e3_2_b/screenshots/05.png) distinguishes causal and signed universal certificates, experimental scopes, undefined cases, whole copies and escaped objects. Whole copies can have defined physical semantics. A decoded-only file has no independent source verdict. The existing benchmark selector compares legacy methods. Use the [job script](E3_2_B_REPRODUCIBILITY.md) for mixed timing comparisons.

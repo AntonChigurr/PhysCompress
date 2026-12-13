@@ -1,0 +1,2105 @@
+{
+ "promotions": [
+  [
+   3,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   11,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   18,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   29,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   30,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   31,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   40,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   53,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   57,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   3,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   19,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   29,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   30,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   31,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   57,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   19,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   29,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
+  ],
+  [
+   30,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   31,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   57,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  ],
+  [
+   113,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   115,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   127,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   113,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   113,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    3
+   ]
+  ],
+  [
+   163,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   169,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   182,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   185,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   187,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   159,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   169,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   182,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    1
+   ]
+  ],
+  [
+   185,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   187,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   159,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  [
+   169,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    3,
+    4
+   ]
+  ],
+  [
+   182,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2
+   ]
+  ],
+  [
+   185,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    3,
+    4
+   ]
+  ],
+  [
+   187,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4
+   ]
+  ],
+  [
+   198,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   203,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   222,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   236,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   249,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   198,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   203,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   222,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   198,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  [
+   203,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    3,
+    4
+   ]
+  ],
+  [
+   222,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ]
+  ],
+  [
+   259,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   264,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   280,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   294,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   314,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   318,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   280,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   318,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   280,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1
+   ]
+  ],
+  [
+   318,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    3
+   ]
+  ],
+  [
+   321,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   334,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   343,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   344,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   349,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   321,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   343,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   344,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   349,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   363,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   321,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2
+   ]
+  ],
+  [
+   343,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  [
+   344,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11
+   ]
+  ],
+  [
+   349,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    5
+   ]
+  ],
+  [
+   385,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   391,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   414,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   415,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   417,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   418,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   434,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   439,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   444,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   447,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   385,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   391,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   414,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   415,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   417,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   418,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   439,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   444,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   385,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  [
+   391,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  [
+   414,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12
+   ]
+  ],
+  [
+   415,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   417,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6
+   ]
+  ],
+  [
+   418,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  [
+   439,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  ],
+  [
+   444,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2,
+    3,
+    4,
+    5
+   ]
+  ],
+  [
+   458,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   462,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   486,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   494,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   508,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   511,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   458,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   462,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    1
+   ]
+  ],
+  [
+   458,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ]
+  ],
+  [
+   519,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   523,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   530,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   538,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   544,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   554,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   556,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   561,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   567,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   519,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   523,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   538,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   544,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   554,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    1
+   ]
+  ],
+  [
+   556,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   561,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    1
+   ]
+  ],
+  [
+   567,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   575,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   519,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   523,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  [
+   544,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2,
+    3
+   ]
+  ],
+  [
+   554,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2,
+    3,
+    4,
+    5
+   ]
+  ],
+  [
+   567,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    5
+   ]
+  ],
+  [
+   575,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ]
+  ],
+  [
+   594,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   622,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   634,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   634,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   641,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   652,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   667,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   668,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   671,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   683,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   698,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   699,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   700,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   641,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    1
+   ]
+  ],
+  [
+   667,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   671,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   698,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   700,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   667,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  [
+   698,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4
+   ]
+  ],
+  [
+   700,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  ],
+  [
+   710,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   744,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   767,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   744,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   744,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  ],
+  [
+   780,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   802,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   812,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   813,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   818,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   780,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   802,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   780,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ]
+  ],
+  [
+   802,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ]
+  ],
+  [
+   839,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   842,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   852,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   866,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   873,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   875,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   885,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   888,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   889,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   893,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   838,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   842,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   852,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   866,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   873,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   875,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   885,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   888,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   889,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   838,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  ],
+  [
+   842,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  ],
+  [
+   852,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    7
+   ]
+  ],
+  [
+   873,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   875,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
+  ],
+  [
+   885,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5,
+    6
+   ]
+  ],
+  [
+   888,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    13
+   ]
+  ],
+  [
+   889,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   910,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   924,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   927,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   934,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   935,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   936,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   937,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   944,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   910,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    1
+   ]
+  ],
+  [
+   924,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   927,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   934,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   936,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   944,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   924,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   927,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  ],
+  [
+   934,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2,
+    3
+   ]
+  ],
+  [
+   944,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    4,
+    5
+   ]
+  ],
+  [
+   964,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   977,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   979,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   992,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   996,
+   0,
+   "mixed pair",
+   "fail",
+   []
+  ],
+  [
+   964,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   979,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   992,
+   1,
+   "mixed pair",
+   "fail",
+   [
+    0
+   ]
+  ],
+  [
+   964,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ]
+  ],
+  [
+   979,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    2
+   ]
+  ],
+  [
+   992,
+   2,
+   "mixed pair",
+   "fail",
+   [
+    1,
+    2
+   ]
+  ]
+ ],
+ "stats": {
+  "decode_s": 0.23546719997830223,
+  "derived": 80,
+  "signed_objects": 459,
+  "arb_s": 0.7235036000492983,
+  "max_conversion_mu": 5.836773198097944e-14,
+  "max_conversion_q": 1.0879382126184622e-16,
+  "max_conversion_slope": 7.0951939911004595e-15,
+  "max_compression_mu": 0,
+  "max_compression_q": 0.005180329255075482,
+  "max_compression_slope": 0.0009740849083730851,
+  "max_export_mu": 5.836773198097944e-14,
+  "max_export_q": 5.342350287748805e-16,
+  "max_export_slope": 4.610017764582326e-14,
+  "max_total_mu": 0,
+  "max_total_q": 0.005180329255075379,
+  "max_total_slope": 0.0009740849083732432,
+  "max_conversion_pair_abs": 1.0634343469894795e-09,
+  "max_conversion_pair_rel": 5.268966124243999e-15,
+  "max_compression_pair_abs": 146.05362894934837,
+  "max_compression_pair_rel": 4.9936490099617246e-05,
+  "max_export_pair_abs": 3.987928520279568e-09,
+  "max_export_pair_rel": 5.135111456015707e-15,
+  "max_total_pair_abs": 146.05362894836344,
+  "max_total_pair_rel": 4.9936490099827845e-05,
+  "SS": 21676,
+  "SE": 2989,
+  "signed_pair_s": 0.11206599997240119,
+  "subset_s": 0.15205259998037945,
+  "signed_reserve": 132,
+  "events": 1000,
+  "objects": 6709,
+  "canonical": 5910,
+  "escaped": 799,
+  "whole": 63,
+  "mixed": 284,
+  "pairs": 26307,
+  "causal": 653,
+  "EE": 1642,
+  "masks": 13103,
+  "signed_enum": 152,
+  "signed_exact": 63,
+  "signed": 347
+ },
+ "account": {
+  "identity": 20000,
+  "counts": 8000,
+  "met": 73000,
+  "native_mass": 26516,
+  "escape_xyz": 9588,
+  "bitmap": 845,
+  "reasons": 799,
+  "canonical_mass": 0,
+  "coordinates": 49754,
+  "px_metadata": 9593,
+  "block_headers": 4144,
+  "checksums": 68,
+  "policy": 32,
+  "source_hash": 32,
+  "format": 14,
+  "wrapper_delta": -81325
+ }
+}

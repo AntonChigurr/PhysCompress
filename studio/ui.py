@@ -143,6 +143,7 @@ class Window(QMainWindow):
             self.dec,QLabel('Double-click an event to inspect particle ordinals and coordinates.'),t['records'])
         self.ver=QLabel('Verification not performed')
         self.ver.setWordWrap(True)
+        self.ver.setWordWrap(True)
         add(line(run('canonical','Canonical'),run('external','External ATLAS'),save('verification','Export JSON'),None),
             QLabel('Uses Datasets source + Decompression file. Legacy bounds come from Compression.'),self.ver,
             split(panel('Verification coverage',t['verification']),panel('Maximum errors  /  Diagnostic estimates',t['metrics'])))
@@ -203,7 +204,8 @@ class Window(QMainWindow):
 
     def policy_text(self):
         key=list(METHODS)[self.method.currentIndex()]
-        self.policy.setText('Lossless native words • ROOT only' if key in ('native','columns','shuffle') else
+        self.policy.setText('80001 prefix • all collections • strict signed subsets • native mass words' if key=='mxb1' else
+                            'Lossless native words • ROOT only' if key in ('native','columns','shuffle') else
                             'ROOT only • native shuffle, PX5 scalar and fast • smallest verified file' if key=='auto' else
                             'Error-bounded lossy • exact canonical checks and source audit for ATLAS')
 
@@ -380,6 +382,12 @@ class Window(QMainWindow):
             if mode!='decode':
                 self.ver.setText(f"{r.get('backend','Python reference')}   •   {r['status']}   •   {r['physical']} physical   /   {r['lossless']} lossless (no physical certification)   /   {r['pairs']} checked pairs")
                 t['verification'].pairs({k:r[k] for k in ('status','physical','lossless','unsupported','pairs','events','objects','scope','artifact_sha256')})
+                if 'coverage' in r:
+                    c=r['coverage']
+                    self.ver.setText(f"{r['backend']}   •   {r['status']}   •   {r['pairs']} pairs\n"
+                        f"Universal causal {c['causal']}    Signed {c['signed']}    Absolute only {c['absolute']}    "
+                        f"Selected only {c['selected']}    Undefined {c['undefined']}    Whole lossless {c['whole']}")
+                    t['verification'].pairs(dict(events=r['events'],objects=r['objects'],**c))
                 t['metrics'].pairs(r['errors'])
                 self.latest=r
                 self.report.setText(Path(req['source']).name+'   /   '+self.ver.text())
@@ -500,7 +508,7 @@ class Window(QMainWindow):
             lines=['## Observed results','',f"File  {r['artifact']}",'',f"Method  {r['method']} · {r['representation']} · tolerance {r['scope']['tol']}%",'',
                    'Measure | Value','---|---',f"Events | {r['events']}",f"Objects | {r['objects']}",f"Selected input bytes | {r['original']}",
                    f"Complete bytes | {r['bytes']}",f"Verification | {r['status']}",f"Physical checks | {r['physical']} events",
-                   f"Lossless only | {r['lossless']} events",f"Checked pairs | {r['pairs']}",'', '## Configuration and audit details','']
+                   f"Whole lossless | {r['lossless']} events",f"Checked pairs | {r['pairs']}",'', '## Configuration and audit details','']
             text=text.replace('```json','\n'.join(lines)+'\n```json')
         path.write_text(text,encoding='utf8')
 

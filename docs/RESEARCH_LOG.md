@@ -29,3 +29,7 @@
 ## E3.2-A | End-to-end native acceleration
 
 [Measured ablation](E3_2_A_RESULTS.md) found a 2.99× matched improvement at four lanes. Bounded source reuse provided the largest reduction. Exact verification and fallback coverage stayed unchanged. Five new Lean results bring the total to 404. Signed fallback remains a [proposal](E3_2_B_FALLBACK_THEORY_PLAN.md).
+
+## E3.2-B | Signed invariants and MXB1
+
+[Development results](E3_2_B_RESULTS.md) under the bound Athena interpretation extended universal coverage to 653 causal and 347 signed events. The strict file saved 18.38% versus the smaller measured lossless control. One pt selection migrated. The 26.662 s full job is slower. [Independent protocol](E2_4_2_PROPOSED_PROTOCOL.md) remains a proposal.
