@@ -37,9 +37,16 @@ def decide(d,cap):
         return 'pass'
     return 'fail' if d>cap else 'unresolved'
 
-def certificate(rows,out,codes,g,scope,stats,diagnostics=None):
+def reserve(edges,codes,debt,eps):
+    for (i,j),(ref,diff) in edges.items():
+        status=decide(abs(diff),eps*(ref if codes[i] and codes[j] else ref-debt))
+        if status!='pass':
+            return status
+    return 'pass'
+
+def certificate(rows,out,codes,g,scope,stats,diagnostics=None,*,reference=None,accelerator=None):
     t=clock()
-    a=list(map(vector,rows))
+    a=list(map(vector,rows)) if reference is None else reference
     b=[p if c else vector(q) for p,c,q in zip(a,codes,out,strict=True)]
     eps=arb(g.epsilon.numerator)/g.epsilon.denominator
     signed=any(p[4]<0 for p in a)
@@ -77,6 +84,10 @@ def certificate(rows,out,codes,g,scope,stats,diagnostics=None):
     elif scope=='selected' or len(a)<=8:
         kind='selected' if scope=='selected' else 'signed_enum'
         n=len(a)
+        if scope=='strict' and accelerator and accelerator(a,edges,codes,eps):
+            stats['fast_pass']+=1
+            stats['subset_s']+=clock()-t
+            return 'pass',kind
         for mask in ([2**n-1] if scope=='selected' else range(1,2**n)):
             ids=[i for i in range(n) if mask>>i&1]
             if len(ids)<2 or all(codes[i] for i in ids):
@@ -98,10 +109,7 @@ def certificate(rows,out,codes,g,scope,stats,diagnostics=None):
     else:
         # Reserve all negative diagonals against any single moving edge.
         kind='signed_reserve'
-        for (i,j),(ref,diff) in edges.items():
-            status=decide(abs(diff),eps*(ref if codes[i] and codes[j] else ref-debt))
-            if status!='pass':
-                break
+        status=reserve(edges,codes,debt,eps)
     stats['subset_s']+=clock()-t
     return status,kind
 
@@ -139,8 +147,9 @@ def inspect_event(event,codes,decoded,mask,g,scope,stats,actual=None,diagnostics
                 return status,kind
     return status,kind
 
-def audit(blob,source,tick,native=None,visit=None,diagnostics=None):
-    n,tol,scope,blocks=decode(blob)
+def audit(blob,source,tick,native=None,visit=None,diagnostics=None,binding=None):
+    from .mxb import _decode
+    n,tol,scope,blocks=_decode(blob,binding)
     g=guarantees(tol)
     stats=Counter()
     t=clock()

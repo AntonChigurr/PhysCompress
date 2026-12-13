@@ -40,7 +40,12 @@ def process(req,tick,native):
         tmp=Path(folder)/'candidate'
         if writing:
             check(scope==Scope(count=scope.count,tol=scope.tol),'MXB1 uses prefix, all groups, 64-event blocks and frozen caps')
-            blob,costs,timing,promotions=encode(source(),scope.count,scope.tol,tick,native)
+            level=req.get('experiment','combined')
+            if level=='accepted' or req.get('backend')!=3:
+                blob,costs,timing,promotions=encode(source(),scope.count,scope.tol,tick,native)
+            else:
+                from physcompress.atlas.search import fast_encode
+                blob,costs,timing,promotions=fast_encode(source(),scope.count,scope.tol,tick,native,level)
             tmp.write_bytes(blob)
             check(tmp.read_bytes()==blob,'Candidate file mismatch')
         else:

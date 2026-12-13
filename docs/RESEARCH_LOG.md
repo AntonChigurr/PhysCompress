@@ -33,3 +33,7 @@
 ## E3.2-B | Signed invariants and MXB1
 
 [Development results](E3_2_B_RESULTS.md) under the bound Athena interpretation extended universal coverage to 653 causal and 347 signed events. The strict file saved 18.38% versus the smaller measured lossless control. One pt selection migrated. The 26.662 s full job is slower. [Independent protocol](E2_4_2_PROPOSED_PROTOCOL.md) remains a proposal.
+
+## 2026-12-13 | E2.4.2-A
+
+[Development results](E2_4_2_A_RESULTS.md) preserve the prior outcomes. Matched strict median improved 2.350 times with unchanged bytes and independent readback. MW42 split storage saved 17.952% against the minimum control. One pt selection migrated. The two related file fixtures share one cluster. The [metadata review](E2_4_2_A_SAMPLING_FRAME.md) admits no independent source. [Conditional preregistration](E2_4_2_VALIDATION_PROTOCOL.md) retains 40 components and one million events. Stop before selection.

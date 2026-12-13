@@ -43,6 +43,10 @@ def main(exe,d):
         w.proc.wait()
         fails(lambda:w.invoke('compress',payload,g),(OSError,ValueError,struct.error))
     run(1)
+    from benchmarks.scale.stress import exercise
+    with open_worker() as w:
+        fails(lambda:w.invoke('signed',b'bad',g))
+        assert exercise(w)['events']==98
     h=dict(id=1,protocol=2,length=4,comparison=0,command='compress',schema='f64le',config={})
     for msg in (b'\x01',struct.pack('<I',65537),frame(h,b'xxx'),frame(dict(h,id=0)),
                 frame(dict(h,length=stream.LIMIT+1)),frame(h,b'\0'*4)*2):

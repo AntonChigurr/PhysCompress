@@ -38,7 +38,7 @@ def classify(event,variant):
         codes=bytearray(c or 3 for c in codes)
     return codes,projected
 
-def encode(source,count,tol,tick,native=None,variant='combined',scope='strict'):
+def encode(source,count,tol,tick,native=None,variant='combined',scope='strict',binding=None):
     _,_,strip,layout=VARIANTS[variant]
     g=guarantees(tol)
     acct=Counter()
@@ -85,6 +85,6 @@ def encode(source,count,tol,tick,native=None,variant='combined',scope='strict'):
         done+=len(events)
     check(done==count,'Count')
     t=clock()
-    blob=wrap(blocks,count,tol,scope,layout,strip,acct)
+    blob=wrap(blocks,count,tol,scope,layout,strip,acct,binding)
     timings['serialization_s']+=clock()-t
     return blob,acct,timings,promotions

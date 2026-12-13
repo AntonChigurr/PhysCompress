@@ -112,3 +112,7 @@ The source is available under the [MIT License](LICENSE).
 ## E3.2-B signed development codec
 
 [MXB1 results](docs/E3_2_B_RESULTS.md) cover the exposed 80001 prefix. Strict files used 104,439 bytes at 1% with 39 wholly preserved nonempty events. The additional checks increased worker time. See [theory](docs/E3_2_B_SIGNED_THEORY.md), [scope](docs/E3_2_B_VERIFICATION.md) and [reproduction](docs/E3_2_B_REPRODUCIBILITY.md).
+
+## E2.4.2-A | Development performance and validation preparation
+
+[Results](docs/E2_4_2_A_RESULTS.md) and [reproduction](docs/E2_4_2_A_REPRODUCIBILITY.md) cover the byte-identical 104,439-byte pilot, 15.5195 to 6.6048 seconds including independent audit, and bounded six-method MW42 jobs. The [conditional validation protocol](docs/E2_4_2_VALIDATION_PROTOCOL.md) remains blocked by provenance, dependence and storage requirements. No independent sample was drawn.

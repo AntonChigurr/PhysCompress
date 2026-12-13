@@ -56,13 +56,20 @@ B execute(B cmd,B input,B output,B options,Progress tick,B* wire,B* response){
     lanes=opt.value("threads",1u);need(lanes>=1&&lanes<=8,"threads");
     compact=opt.value("compact",false);
     need(opt.value("protocol",1)==1,"protocol",3);
-    if(cmd=="version"||cmd=="capabilities")return J{{"worker",2},{"backend","C++20"},{"version","0.2.0"},{"zstd",ZSTD_versionString()},
+    if(cmd=="version"||cmd=="capabilities")return J{{"worker",2},{"signed_box",1},{"backend","C++20"},{"version","0.2.0"},{"zstd",ZSTD_versionString()},
         {"read",{"PX5","PHYC4","AT1","PCS1"}},{"write",{"PX5 fast","PX5 scalar","AT1 lossless"}},{"external",false}}.dump();
     for(auto name:{"golden","malformed","arithmetic","subsets","incremental","adversarial","fuzz"})if(cmd==name)return tests(cmd).dump();
     Bounds g{ratio(opt.value("epsilon","1/100")),ratio(opt.value("factor","101/100")),ratio(opt.value("slope","1/1000"))};
     need(g.eps>0&&g.eps<=R(1,20)&&g.factor>=1&&g.factor<=R(101,100)&&g.slope<=R(1,1000),"bounds");
     auto t=Clock::now();
     auto buf=wire?std::move(*wire):readfile(input);Events src;B blob;bool writer=cmd=="compress"||cmd=="benchmark";
+    if(cmd=="signed"){
+        need(wire!=nullptr,"worker required");
+        auto result=signedBoxes(buf,g);
+        result["peak"]=memory();
+        result["seconds"]={{"signed",elapsed(t)}};
+        return result.dump();
+    }
     auto mode=opt.value("style","fast");
     bool native=writer&&(mode=="shuffle"||mode=="native"||mode=="columns");
     vector<Row> rows;B token;

@@ -111,11 +111,12 @@ def encode_block(events,codes,pxbare,layout,strip,account):
     body=bytes(head)+bytes(side)+bits+bytes(reasons)+rearrange(masses,1,layout)+rearrange(escape,3,layout)+pxdata
     return seal(BLOCK.pack(len(events),len(body),len(pxdata))+body)
 
-def wrap(blocks,count,tol,scope,layout,strip,account):
-    head=HEAD.pack(MAGIC,bytes.fromhex(TOKEN),DIGEST,count,TOLS.index(tol),SCOPES.index(scope),layout,int(strip))
+def wrap(blocks,count,tol,scope,layout,strip,account,binding=None):
+    tag,sha,policy,_=binding or (MAGIC,TOKEN,DIGEST,0)
+    head=HEAD.pack(tag,bytes.fromhex(sha),policy,count,TOLS.index(tol),SCOPES.index(scope),layout,int(strip))
     data=seal(head+b''.join(blocks))
     check(len(data)<=LIMIT,'Bare limit')
-    out=MAGIC+zstd_wrap(data)
+    out=tag+zstd_wrap(data)
     account.update(policy=32,source_hash=32,format=HEAD.size-64+4,checksums=4)
     check(sum(account.values())==len(data)+4,'Accounting')
     account.update(wrapper_delta=len(out)-4-len(data))
@@ -127,14 +128,18 @@ def checked(r,n):
     return data
 
 def decode(blob):
-    check(blob[:4]==MAGIC and len(blob)<=LIMIT+65536,'MXB1 size')
+    return _decode(blob,None)
+
+def _decode(blob,binding):
+    tag,sha,policy,base_entry=binding or (MAGIC,TOKEN,DIGEST,0)
+    check(blob[:4]==tag and len(blob)<=LIMIT+65536,'MXB1 size')
     z=blob[4:]
     params=zstd.get_frame_parameters(z)
     check(params.has_checksum and HEAD.size+4<=params.content_size<=LIMIT and params.window_size<=LIMIT,'Zstd bounds')
     data=zstd.ZstdDecompressor().decompress(z,allow_extra_data=False)
     r=Reader(checked(Reader(data),len(data)-4))
     magic,token,digest,n,t,s,layout,strip=r.fields(HEAD)
-    check(magic==MAGIC and token==bytes.fromhex(TOKEN) and digest==DIGEST,'Source policy')
+    check(magic==tag and token==bytes.fromhex(sha) and digest==policy,'Source policy')
     check(1<=n<=1000 and t<len(TOLS) and s<len(SCOPES) and layout<=2 and strip<=1,'MXB1 configuration')
     def blocks():
         start=0
@@ -159,7 +164,7 @@ def decode(blob):
             items=[]
             offset=0
             for j,(entry,run,lumi,num,*tail) in enumerate(table):
-                check(entry==start+j,'Entry order')
+                check(entry==base_entry+start+j,'Entry order')
                 codes=bytearray()
                 group=[]
                 arrays=[]

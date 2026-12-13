@@ -1,0 +1,11 @@
+Local Windows x64 and WSL, 2026-12-13
+Python and Studio offscreen: 263 passed in 15.49s.
+Windows CTest Release: 7/7 passed in 0.35s.
+Linux CTest Release: 7/7 passed in 0.31s.
+Linux sanitizer CTest: 7/7 passed in 4.05s.
+Windows worker32: isolation, concurrency, ordering, signed differential checks, restart, cancellation and publication passed.
+Lean build completed successfully (6670 jobs), 425 named theorems, 797 kernel reports.
+Windows packaged hidden GUI demo exited 0. See studio.json.
+Dry run: two windows, 1000 development events. No independent sampling.
+Reaudit of parallel run reproduced both ordered record digests in parallel.json.
+Aborted development attempts: stale Windows dispatch object, offset shadowing in MI42, incomplete analysis module during first integration. Corrected and rerun. One invalid zero-direction test point corrected to a finite pt perturbation.

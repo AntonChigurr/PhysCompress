@@ -58,5 +58,6 @@ thread_local Timings times;
 #include "px.inc"
 #include "encoder.inc"
 #include "legacy.inc"
+#include "signed.inc"
 #include "driver.inc"
 }

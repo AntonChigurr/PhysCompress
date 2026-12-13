@@ -46,7 +46,7 @@ int serve(){
             B input=receive(a),output=receive(b);
             try{
                 B cmd=h.at("command"),schema=h.at("schema");
-                if(!((cmd=="decompress"&&schema=="blob")||
+                if(!(((cmd=="decompress"||cmd=="signed")&&schema=="blob")||
                    ((cmd=="compress"||cmd=="verify")&&(schema=="json"||schema=="f64le")))||
                    ((cmd=="verify")!=(b>0)))throw pc::Error(2,"command or schema");
                 J config=h.at("config");
