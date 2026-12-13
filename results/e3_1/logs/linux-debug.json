@@ -1,0 +1,58 @@
+[
+  {
+    "cases": 4092,
+    "code": 0,
+    "id": "",
+    "protocol": 1,
+    "seconds": 0.042688626,
+    "test": "arithmetic"
+  },
+  {
+    "cases": 128,
+    "code": 0,
+    "id": "",
+    "protocol": 1,
+    "seconds": 0.043037216,
+    "test": "subsets"
+  },
+  {
+    "cases": 500,
+    "code": 0,
+    "id": "",
+    "protocol": 1,
+    "seconds": 0.074626237,
+    "test": "incremental"
+  },
+  {
+    "cases": 5,
+    "code": 0,
+    "id": "",
+    "protocol": 1,
+    "seconds": 0.003617619,
+    "test": "adversarial"
+  },
+  {
+    "cases": 34,
+    "code": 0,
+    "id": "",
+    "protocol": 1,
+    "seconds": 0.051473028,
+    "test": "golden"
+  },
+  {
+    "cases": 10,
+    "code": 0,
+    "id": "",
+    "protocol": 1,
+    "seconds": 0.008411728,
+    "test": "malformed"
+  },
+  {
+    "cases": 4096,
+    "code": 0,
+    "id": "",
+    "protocol": 1,
+    "seconds": 0.41925329,
+    "test": "fuzz"
+  }
+]

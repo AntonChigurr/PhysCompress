@@ -21,3 +21,7 @@
 [E2.4.1](E2_4_1_RESULTS.md) retained 1,000 ATLAS events and 6,709 selected objects. At 1% PX5 fast used 3.48% fewer bytes than v4 scalar and 4.51% more than native shuffle. 392 events required source fallback.
 
 [E3.0 Studio Alpha](E3_0_TEST_REPORT.md) adds Windows desktop workflows. The 64-entry application demonstration retained 472 selected objects. PX5 fast used 9,452 bytes versus 8,969 for shuffle. [Versioned source investigation](ATLAS_FALLBACK_RESEARCH.md) leaves the accepted fallback policy unchanged.
+
+## E3.1 | Native parity
+
+[Implementation and measurements](E3_1_RESULTS.md) on frozen inputs matched all 34 files and met the three kernel targets. Full hybrid PX5 latency rose from 19.912 to 22.309 seconds on the reused 1,000 entries. The original negative size result stands.

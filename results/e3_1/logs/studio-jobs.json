@@ -1,0 +1,586 @@
+[
+  {
+    "id": "8be741282fc14e899cea73fd2d700705",
+    "req": {
+      "backend": 2,
+      "mode": "inspect",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ]
+    ],
+    "created": "2026-12-13T05:09:15+04:00",
+    "start": "2026-12-13T05:09:15+04:00",
+    "elapsed": 5.22,
+    "finish": "2026-12-13T05:09:20+04:00",
+    "backend": "Python reference",
+    "output": "",
+    "status": ""
+  },
+  {
+    "id": "35f4883df8f14daaba9736893713dd1e",
+    "req": {
+      "backend": 2,
+      "mode": "compress",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding px_fast"
+      ],
+      [
+        1,
+        1,
+        "C++20 compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        1,
+        1,
+        "C++20 verify completed"
+      ],
+      [
+        1,
+        1,
+        "Publishing verified output"
+      ]
+    ],
+    "created": "2026-12-13T05:09:20+04:00",
+    "start": "2026-12-13T05:09:20+04:00",
+    "elapsed": 3.6,
+    "finish": "2026-12-13T05:09:24+04:00",
+    "backend": "Hybrid \u2022 C++20 + Python ATLAS",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+    "status": "External + canonical verified"
+  },
+  {
+    "id": "8815506e689f4405a70e12284b51d246",
+    "req": {
+      "backend": 2,
+      "mode": "external",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        1,
+        1,
+        "C++20 verify completed"
+      ]
+    ],
+    "created": "2026-12-13T05:09:24+04:00",
+    "start": "2026-12-13T05:09:24+04:00",
+    "elapsed": 2.81,
+    "finish": "2026-12-13T05:09:27+04:00",
+    "backend": "Hybrid \u2022 C++20 + Python ATLAS",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+    "status": "External + canonical verified"
+  },
+  {
+    "id": "7c79c77c871346a2891dda6353a85988",
+    "req": {
+      "backend": 2,
+      "mode": "benchmark",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 warm-up"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding shuffle"
+      ],
+      [
+        1,
+        1,
+        "C++20 compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding shuffle"
+      ],
+      [
+        1,
+        1,
+        "C++20 compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 run 2"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding shuffle"
+      ],
+      [
+        1,
+        1,
+        "C++20 compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 warm-up"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding px_fast"
+      ],
+      [
+        1,
+        1,
+        "C++20 compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        1,
+        1,
+        "C++20 verify completed"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding px_fast"
+      ],
+      [
+        1,
+        1,
+        "C++20 compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        1,
+        1,
+        "C++20 verify completed"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 2"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        0,
+        64,
+        "Encoding px_fast"
+      ],
+      [
+        1,
+        1,
+        "C++20 compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        1,
+        1,
+        "C++20 verify completed"
+      ]
+    ],
+    "created": "2026-12-13T05:09:27+04:00",
+    "start": "2026-12-13T05:09:27+04:00",
+    "elapsed": 9.51,
+    "finish": "2026-12-13T05:09:36+04:00",
+    "backend": "Hybrid \u2022 C++20 + Python ATLAS",
+    "output": "",
+    "status": "Losslessly preserved"
+  },
+  {
+    "id": "f107d8e6e7484efaba8c6472f3903e97",
+    "req": {
+      "backend": 2,
+      "mode": "decode",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ]
+    ],
+    "created": "2026-12-13T05:09:36+04:00",
+    "start": "2026-12-13T05:09:36+04:00",
+    "elapsed": 1.97,
+    "finish": "2026-12-13T05:09:38+04:00",
+    "backend": "Hybrid \u2022 C++20 + Python ATLAS",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+    "status": "Not performed"
+  },
+  {
+    "id": "9bac7ce711184ca2879869ed44040e69",
+    "req": {
+      "backend": 2,
+      "mode": "analysis",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile31\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "C++20 decompress completed"
+      ],
+      [
+        1,
+        1,
+        "C++20 verify completed"
+      ]
+    ],
+    "created": "2026-12-13T05:09:38+04:00",
+    "start": "2026-12-13T05:09:38+04:00",
+    "elapsed": 2.76,
+    "finish": "2026-12-13T05:09:41+04:00",
+    "backend": "Hybrid \u2022 C++20 + Python ATLAS",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg31\\px5.pcs",
+    "status": "External + canonical verified"
+  }
+]

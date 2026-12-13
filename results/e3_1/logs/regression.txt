@@ -1,0 +1,10 @@
+235 passed in 26.28s
+fast 6523 6523 True
+scalar 6523 6523 True
+cancellation passed
+AT1 lossless rows, columns and shuffle matched
+PCS1 demonstration identity, auxiliary and canonical comparisons passed
+Build completed successfully (6664 jobs).
+8 E2.3.4 named theorems, 399 total.
+331 baseline and 60 new E2.3.1 named theorems.
+198 baseline theorem statements, 201 new theorem statements, 746 kernel reports including generated declarations.

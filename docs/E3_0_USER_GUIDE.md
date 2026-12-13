@@ -13,3 +13,7 @@
 9. **Settings** saves theme, defaults, bins, directories, concurrent job limit and per-process working-set target. Choose absolute writable paths. Applying defaults resets the proposed output name. PHYS_STUDIO_HOME selects an alternate profile. Use a single app instance per profile.
 
 Canonical JSON input follows the existing v4 CLI schema, for example `{"unit":"GeV","events":[[],[[2,0,0,1]]]}`. Rows are q, x, y and μ in GeV conventions. Set the count to fit the file. Use v4 or PX5 methods and clear all native benchmark checks for this input. Collection checkboxes affect only ROOT ingestion.
+
+## E3.1 optional backend
+
+In the native Windows build, launch dist/native/PhysCompressStudio/PhysCompressStudio.exe. In Settings choose Native C++20 for canonical data or Hybrid for ATLAS jobs. Python reference remains the default. Inspect the backend recorded for each job. See [integration](E3_1_STUDIO_INTEGRATION.md) and [build steps](E3_1_REPRODUCIBILITY.md).

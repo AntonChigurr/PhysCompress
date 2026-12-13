@@ -100,3 +100,7 @@ The repository pins Lean and Mathlib. The default target includes all witness mo
 - [M7.4 fresh build and kernel audit](docs/M7_4_BUILD.log)
 
 The source is available under the [MIT License](LICENSE).
+
+## E3.1 native backend
+
+[Build and test](docs/E3_1_REPRODUCIBILITY.md) the optional C++20 PX5 backend. [Results](docs/E3_1_RESULTS.md) include exact parity checks and the measured hybrid Studio slowdown. Python remains the default.
