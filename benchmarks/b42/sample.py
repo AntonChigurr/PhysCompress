@@ -97,10 +97,11 @@ def allowance(used,amount):
 
 
 @contextmanager
-def acquire(r,phase):
+def acquire(r,phase,baseline=None):
     size=r["size"]
     guard(size)
-    check(sum(p.stat().st_size for p in Path("tmp").rglob("*.root"))+size<=12*2**30,"cache")
+    usage=sum(p.stat().st_size for p in Path("tmp").rglob("*.root")) if baseline is None else baseline+150_000_000
+    check(usage+size<=12*2**30,"cache")
     log=LOG/(phase+"-transfer.json")
     hist=load(log) if log.exists() else []
     used=sum(a["charge"] for p in LOG.glob("*-transfer.json") for a in load(p))
