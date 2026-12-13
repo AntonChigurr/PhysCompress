@@ -1,0 +1,43 @@
+{
+  "uri": "root://eospublic.cern.ch//eos/opendata/atlas/rucio/data16_13TeV/DAOD_PHYSLITE.37019878._000001.pool.root.1",
+  "url": "https://opendata.cern.ch/record/80001/files/data16_13TeV_Run_00296939_file_index.json_0",
+  "remote": {
+    "connect_s": 2.3658850359999803,
+    "error": "ImportError(\"Install fsspec-xrootd to access xrootd storage system. Note: 'root' is the protocol name for xrootd storage systems, not referring to root directories\")",
+    "seconds": 2.4998394680000047,
+    "storage": 0
+  },
+  "xrdcp": {
+    "transfer_s": 12.452985829,
+    "bytes": 55200147,
+    "entries": 12352,
+    "guid": "1851abee-bb5a-11ee-886d-2df88e80beef",
+    "metadata_s": 0.4058260120000057,
+    "logical_metadata": 234210,
+    "window_s": 0.11104110999997374,
+    "logical_total": 433728,
+    "seconds": 13.313542812999998,
+    "storage": 55200147
+  },
+  "range": {
+    "connect_s": 1.3009748590000072,
+    "status": 200,
+    "error": "ValueError('range rejected')",
+    "seconds": 1.302808319999997,
+    "storage": 0
+  },
+  "https": {
+    "connect_s": 1.9933947090000004,
+    "status": 200,
+    "transfer_s": 77.73428210400002,
+    "bytes": 55200147,
+    "entries": 12352,
+    "guid": "1851abee-bb5a-11ee-886d-2df88e80beef",
+    "metadata_s": 0.38247628800002076,
+    "logical_metadata": 234210,
+    "window_s": 0.10726431699998784,
+    "logical_total": 433728,
+    "seconds": 78.593774715,
+    "storage": 55200147
+  }
+}

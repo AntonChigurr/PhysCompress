@@ -1,0 +1,15 @@
+{
+  "uri": "root://eospublic.cern.ch//eos/opendata/atlas/rucio/data16_13TeV/DAOD_PHYSLITE.37019878._000001.pool.root.1",
+  "url": "https://opendata.cern.ch/record/80001/files/data16_13TeV_Run_00296939_file_index.json_0",
+  "remote": {
+    "connect_s": 1.596462741000039,
+    "entries": 12352,
+    "guid": "1851abee-bb5a-11ee-886d-2df88e80beef",
+    "metadata_s": 2.0733901270000388,
+    "logical_metadata": 234210,
+    "window_s": 0.15370990700000675,
+    "logical_total": 433728,
+    "seconds": 4.078812071000016,
+    "storage": 0
+  }
+}
