@@ -1,0 +1,9 @@
+# Studio backend selection
+
+Settings retains Python reference by default. Choose Native C++20 for canonical JSON or Hybrid for ROOT. The verification screen and job log show the actual path. Inspection, download, presentation and export remain Python. Native selection provides a real PX5 writer and decoder plus exact canonical verification. The Python reference still cross-checks every selected output. Incompatible native encoder choices fail explicitly. Select Python for v4 writing.
+
+For ROOT the worker reads the original bounded windows with Uproot, projects the original collections, invokes native PX5 on eligible points, frames AT1 and PCS1, checks original native identities and retains the independent Fraction and Arb audits. Native lossless writes complete AT1 blocks. Native readback is compared word by word, including mass and masks, against the Python decoder. Studio keeps the historical negative jet and missing muon rules. See [source investigation](ATLAS_FALLBACK_RESEARCH.md).
+
+The adapter supplies a unique request ID, exact bound strings, temporary paths, progress flag and cancellation sentinel. It rejects wrong protocol or ID, nonzero status, malformed replies and excessive reported working sets. The worker checks cancellation while waiting and terminates a stalled native child after a two-second grace period. A native block times out after 180 seconds. The outer worker owns all unpublished paths and publishes only after active checks. Native progress records are retained in result manifests. A user can select Python explicitly after failure. There is no automatic backend switch.
+
+The native-aware package is built separately under dist/native/PhysCompressStudio. The original Alpha distribution can remain installed. Use PHYSCOMPRESS_NATIVE to override discovery only with a trusted local executable.

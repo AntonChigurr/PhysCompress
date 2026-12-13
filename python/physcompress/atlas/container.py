@@ -88,7 +88,7 @@ def monitored(fn):
         monitor.free_tool_id(slot)
 
 
-def encode(events,points,method,g,source):
+def encode(events,points,method,g,source,px_writer=None):
     start=clock()
     mode=METHODS.index(method)
     buffer=bytearray(HEAD.pack(b'AT1',mode,bytes.fromhex(source),len(events)))
@@ -122,6 +122,9 @@ def encode(events,points,method,g,source):
             if mode<6:
                 policy="hybrid" if mode==5 else "scalar-hybrid"
                 (payload,_),seconds=monitored(lambda:old.encode(active,g,policy,False,32))
+            elif px_writer is not None:
+                payload=v4.unwrap(px_writer(active,g,method))
+                seconds=0.
             else:
                 style="fast" if mode==7 else "scalar"
                 (frame,_),seconds=monitored(lambda:px.encode(active,g,style=style,strategy="discrete",

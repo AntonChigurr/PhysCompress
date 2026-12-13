@@ -69,7 +69,13 @@ def windows(path,scope,tick):
                 batch.append(e)
             yield None,batch
 
-def encode_block(events,p,method,g,token):
+def encode_block(events,p,method,g,token,native=None):
+    if native:
+        check(method not in ('v4_scalar','v4_geo'),'v4 encoding requires Python reference')
+        if events is None:
+            return native.encode(p,g,method)
+        if method in LOSS:
+            return native.lossless(events,method,token)
     if events is None:
         check(method in PACK,'Native controls require PHYSLITE')
         if method.startswith('px'):
@@ -79,7 +85,7 @@ def encode_block(events,p,method,g,token):
         return blob
     active=list(p)
     while True:
-        blob=at.encode(events,active,method,g,token)[0]
+        blob=at.encode(events,active,method,g,token,native.encode if native else None)[0]
         if method in LOSS:
             return blob
         changed=False
@@ -156,7 +162,7 @@ def measure(series,changes,e,before,after):
         y=last[key]
         changes[key]['undefined' if None in (x,y) else 'both' if x and y else 'neither' if not x and not y else 'into' if y else 'out']+=1
 
-def readback(path,source,scope,mode,tick,detail=True):
+def readback(path,source,scope,mode,tick,detail=True,native=None):
     physical=loss=objects=n=pairs=original=0
     cost=Counter()
     metrics=Counter()
@@ -196,6 +202,8 @@ def readback(path,source,scope,mode,tick,detail=True):
                 ev=[e for block,_ in all_windows for e in block] if stored else None
                 p=[q for _,block in all_windows for q in block]
             check(len(p)==len(items) and (ev is None)==(stored is None),'Event alignment')
+        if native:
+            native.compare(blob,items,p if source else None,g if source else None)
         cost['envelope']+=extra
         cost['inner']+=len(bare)
         cost['wrapped']+=len(blob)+extra
@@ -266,7 +274,7 @@ def readback(path,source,scope,mode,tick,detail=True):
                 records=records,series=dict(series),migration=dict(changes),source_hash=stored or meta.get('source'))
     return result
 
-def candidate(path,target,scope,method,info,tick,detail):
+def candidate(path,target,scope,method,info,tick,detail,native=None):
     start=clock()
     header=dict(source=info['sha256'],method=method,scope=asdict(scope),version=VERSION)
     with target.open('wb') as f:
@@ -274,11 +282,11 @@ def candidate(path,target,scope,method,info,tick,detail):
         done=0
         for events,p in windows(path,scope,tick):
             tick(done,scope.count,'Encoding '+method)
-            blob=encode_block(events,p,method,scope.guarantees(),info['sha256'])
+            blob=encode_block(events,p,method,scope.guarantees(),info['sha256'],native)
             f.write(U.pack(len(blob))+blob)
             done+=len(p)
     seconds=clock()-start
-    r=readback(target,path,scope,'compress',tick,detail)
+    r=readback(target,path,scope,'compress',tick,detail,native)
     r.update(encode_s=seconds,events_s=r['events']/seconds,peak_MiB=peak()/2**20,
              ratio=r['original']/r['bytes'],bits_object=8*r['bytes']/r['objects'] if r['objects'] else None)
     return r
@@ -308,6 +316,20 @@ class PythonBackend:
         tick(0,0,'Opening')
         path=Path(req['source'])
         blob=Path(req['artifact'])
+        backend=req.get('backend',0)
+        check(backend in (0,1,2),'Backend')
+        native=None
+        if backend and mode not in ('inspect','download'):
+            from .native import Native
+            if mode!='decode':
+                check(root(path)==(backend==2),'Choose Native for canonical JSON or Hybrid for ROOT')
+            native=Native(req,tick)
+        def annotate(r):
+            r['backend']=('Python reference' if not native else
+                          'Hybrid • C++20 + Python ATLAS' if backend==2 else 'C++20 + Python cross-check')
+            if native:
+                r['native_reports']=native.results
+            return r
         if mode=='download':
             import urllib.request
             dest=Path(req['cache'])/CERN['local']
@@ -329,17 +351,17 @@ class PythonBackend:
                 local=Path(req['cache'])/CERN['local']
                 if local.exists():
                     check(digest(local)==CERN['sha256'],'Cached file hash mismatch')
-                    return inspect(local)
-            return info
+                    return annotate(inspect(local))
+            return annotate(info)
         if mode in ('decode','canonical','external','analysis'):
             source=None if mode=='decode' else path
             if mode in ('external','analysis'):
                 check(root(path),'Select an original PHYSLITE ROOT file')
-            r=readback(blob,source,scope,mode,tick)
+            r=readback(blob,source,scope,mode,tick,native=native)
             if mode in ('external','analysis'):
                 check(r['records'][0].get('counts') is not None,'ATLAS container required')
             r.update(artifact=str(blob),artifact_sha256=digest(blob),provenance=provenance(path) if source else {})
-            return r
+            return annotate(r)
         check(mode in ('compress','benchmark'),'Unknown job')
         info=provenance(path)
         atlas=root(path)
@@ -356,7 +378,7 @@ class PythonBackend:
                 trials=[]
                 for rep in range(-int(bench),reps):
                     tick(0,scope.count,f'{m} • '+('warm-up' if rep<0 else f'run {rep+1}'))
-                    r=candidate(path,target,scope,m,info,tick,False)
+                    r=candidate(path,target,scope,m,info,tick,False,native)
                     if rep>=0:
                         trials.append(r)
                 for k in ('encode_s','decode_s','verify_s','events_s'):
@@ -369,4 +391,4 @@ class PythonBackend:
                 winner=Path(folder)/best['method']
                 result.update(artifact=str(blob),artifact_sha256=digest(winner))
                 publish(winner,blob,tick)
-            return result
+            return annotate(result)

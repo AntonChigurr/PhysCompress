@@ -16,11 +16,15 @@ for y in [48,104,160]:
 im.save(ico)
 name='PhysCompressStudio'
 dist=base/'dist'
+if (base/'build/windows-release/physcompress.exe').exists():
+    dist=dist/'native'
 build=base/'build'
 build.mkdir(exist_ok=True)
 version=build/'studio-version.txt'
 version.write_text("""VSVersionInfo(ffi=FixedFileInfo(filevers=(0,1,0,0),prodvers=(0,1,0,0),mask=63,flags=2,OS=262148,fileType=1,subtype=0,date=(0,0)),kids=[StringFileInfo([StringTable('040904B0',[StringStruct('ProductName','PhysCompress Studio'),StringStruct('ProductVersion','0.1.0-alpha'),StringStruct('FileVersion','0.1.0-alpha')])]),VarFileInfo([VarStruct('Translation',[1033,1200])])])""")
-py.run(['--noconfirm','--onedir','--windowed','--name',name,'--icon',str(ico),'--version-file',str(version),
+native=build/'windows-release'/'physcompress.exe'
+extra=['--add-binary',str(native)+';.'] if native.is_file() else []
+py.run([*extra,'--noconfirm','--onedir','--windowed','--name',name,'--icon',str(ico),'--version-file',str(version),
         '--distpath',str(dist),'--workpath',str(build),'--specpath',str(build),
         '--paths',str(base),'--paths',str(base/'python'),'--add-data',str(res)+';studio/resources',
         '--collect-all','flint','--collect-all','uproot','--collect-all','awkward',
@@ -42,5 +46,8 @@ for file in ('requirements-e1.txt','requirements-atlas.txt','requirements-studio
                 shutil.copyfile(pkg.locate_file(f),dest)
 shutil.copytree(res/'licenses',out/'Qt',dirs_exist_ok=True)
 shutil.copyfile(Path(sys.base_prefix)/'LICENSE.txt',out/'Python.txt')
+if native.is_file():
+    shutil.copyfile(build/'deps'/'LICENSE',out/'Zstandard.txt')
+    shutil.copytree(base/'cpp'/'licenses',out/'native',dirs_exist_ok=True)
 for file in base.glob('LICENSE*'):
     shutil.copy(file,out)

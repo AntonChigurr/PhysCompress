@@ -2,6 +2,7 @@ from .widgets import *
 from .models import *
 from .controllers import Queue
 from . import VERSION
+from .native import BACKENDS
 from dataclasses import asdict
 from PySide6.QtGui import QIcon
 import tempfile
@@ -71,6 +72,7 @@ class Window(QMainWindow):
         self.art=QLineEdit()
         self.art.setPlaceholderText('Compressed input path')
         self.dest=QLineEdit()
+        self.backend=combo(BACKENDS,prefs.get('backend'))
         self.theme=combo(['Light','Dark'],prefs.get('theme','Light'))
         self.paths={k:QLineEdit(prefs.get(k,str(home/k))) for k in ('output','temp','cache')}
         self.workers=spin(1,4,prefs.get('workers',1))
@@ -164,7 +166,7 @@ class Window(QMainWindow):
         form=QFormLayout()
         for k,x in self.paths.items():
             form.addRow(k.title()+' directory',line(x,button('Choose…',lambda w=x:self.directory(w))))
-        for label,w in [('Theme',self.theme),('Concurrent workers',self.workers),('Memory target per worker (MiB)',self.mem),
+        for label,w in [('Backend',self.backend),('Theme',self.theme),('Concurrent workers',self.workers),('Memory target per worker (MiB)',self.mem),
                         ('Default method',self.default_method),('Default tolerance (%)',self.default_tol),('Histogram bins',self.bins)]:
             form.addRow(label,w)
         settings=QWidget()
@@ -249,7 +251,7 @@ class Window(QMainWindow):
                 if not Path(value).is_absolute():
                     raise ValueError('Use absolute directories')
                 Path(value).mkdir(parents=True,exist_ok=True)
-            prefs.update(theme=self.theme.currentText(),workers=self.workers.value(),memory=self.mem.value(),
+            prefs.update(backend=self.backend.currentText(),theme=self.theme.currentText(),workers=self.workers.value(),memory=self.mem.value(),
                          method=self.default_method.currentText(),tol=self.default_tol.currentText(),bins=self.bins.value())
             self.prefs.write_text(json.dumps(prefs),encoding='utf8')
             self.method.setCurrentText(prefs['method'])
@@ -320,7 +322,7 @@ class Window(QMainWindow):
         paths={k:w.text() for k,w in self.paths.items()}
         for v in paths.values():
             Path(v).mkdir(parents=True,exist_ok=True)
-        return dict(mode=mode,source=self.src.text(),artifact=self.dest.text() if mode=='compress' else self.art.text(),
+        return dict(backend=self.backend.currentIndex(),mode=mode,source=self.src.text(),artifact=self.dest.text() if mode=='compress' else self.art.text(),
                     scope=asdict(scope),workers=self.workers.value(),memory=self.mem.value(),method=list(METHODS)[self.method.currentIndex()],
                     methods=[k for k,x in self.options.items() if x.isChecked()],reps=self.reps.value(),**paths)
 
@@ -375,14 +377,14 @@ class Window(QMainWindow):
             if r['records']:
                 t['records'].fill(r['records'])
             if mode!='decode':
-                self.ver.setText(f"{r['status']}   •   {r['physical']} physical   /   {r['lossless']} lossless (no physical certification)   /   {r['pairs']} checked pairs")
+                self.ver.setText(f"{r.get('backend','Python reference')}   •   {r['status']}   •   {r['physical']} physical   /   {r['lossless']} lossless (no physical certification)   /   {r['pairs']} checked pairs")
                 t['verification'].pairs({k:r[k] for k in ('status','physical','lossless','unsupported','pairs','events','objects','scope','artifact_sha256')})
                 t['metrics'].pairs(r['errors'])
                 self.latest=r
                 self.report.setText(Path(req['source']).name+'   /   '+self.ver.text())
                 self.report.setToolTip(req['source'])
                 stats={k:r[k] for k in ('method','representation','events','objects','original','bytes','physical','lossless','scope')}
-                stats.update(tolerance_pct=r['scope']['tol'],ratio=r['original']/r['bytes'],collections=', '.join(g for g,v in zip(GROUPS,r['scope']['groups']) if v=='1') if r['source_hash'] and 'PCS1' in r['format'] and r['format'].split()[-1] in METHODS else 'See source scope')
+                stats.update(backend=r.get('backend','Python reference'),tolerance_pct=r['scope']['tol'],ratio=r['original']/r['bytes'],collections=', '.join(g for g,v in zip(GROUPS,r['scope']['groups']) if v=='1') if r['source_hash'] and 'PCS1' in r['format'] and r['format'].split()[-1] in METHODS else 'See source scope')
                 for key in ('events_s','peak_MiB','encode_s'):
                     if key in r or key in self.data.get('compress',{}):
                         stats[key]=r.get(key,self.data.get('compress',{}).get(key))
@@ -423,7 +425,7 @@ class Window(QMainWindow):
             return
         table=self.tables['jobs']
         old=table.currentRow()
-        table.fill([dict(Job=j['req']['mode'],State=j['state'],Seconds=j.get('elapsed',''),Start=j.get('start',''),
+        table.fill([dict(Job=j['req']['mode'],State=j['state'],Backend=j.get('backend',BACKENDS[j['req'].get('backend',0)]),Seconds=j.get('elapsed',''),Start=j.get('start',''),
                          Finish=j.get('finish',''),Output=j.get('output','')) for j in jobs])
         if old<0 or getattr(self,'num_jobs',0)<len(jobs):
             table.selectRow(len(jobs)-1)

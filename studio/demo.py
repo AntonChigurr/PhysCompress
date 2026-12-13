@@ -8,6 +8,9 @@ def demo(w,source,out):
     shots=out/'screenshots'
     shots.mkdir(exist_ok=True)
     w.resize(1380,920)
+    import os
+    if os.environ.get('PHYS_DEMO_HYBRID')=='1':
+        w.backend.setCurrentIndex(2)
     w.src.setText(str(source))
     w.dest.setText(str(out/'px5.pcs'))
     w.count.setValue(64)

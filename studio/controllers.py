@@ -86,7 +86,7 @@ class Queue(QObject):
         j['finish']=stamp()
         if code==0 and (base/'result').exists():
             result=json.loads((base/'result').read_bytes())
-            j.update(state='Completed',output=result.get('artifact',''),status=result.get('status',''))
+            j.update(state='Completed',backend=result.get('backend','Python reference'),output=result.get('artifact',''),status=result.get('status',''))
             self.ready.emit(j,result)
         else:
             j['state']='Cancelled' if code==2 and j['state']=='Stopping' else 'Failed'
