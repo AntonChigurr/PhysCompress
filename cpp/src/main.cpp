@@ -3,7 +3,9 @@
 #include <filesystem>
 #include <json.hpp>
 using J=nlohmann::json;
+#include "server.inc"
 int main(int argc,char** argv){
+    if(argc==2&&std::string(argv[1])=="serve")return serve();
     std::string id;
     auto fail=[&](int code,std::string msg){
         std::cout<<J{{"protocol",1},{"id",id},{"error",msg},{"code",code}}.dump()<<std::endl;

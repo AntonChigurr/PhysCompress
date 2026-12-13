@@ -104,3 +104,7 @@ The source is available under the [MIT License](LICENSE).
 ## E3.1 native backend
 
 [Build and test](docs/E3_1_REPRODUCIBILITY.md) the optional C++20 PX5 backend. [Results](docs/E3_1_RESULTS.md) include exact parity checks and the measured hybrid Studio slowdown. Python remains the default.
+
+## E3.2-A verified application acceleration
+
+[Results and measurements](docs/E3_2_A_RESULTS.md) · [Studio settings](docs/E3_2_A_STUDIO_INTEGRATION.md) · [Build and reproduce](docs/E3_2_A_REPRODUCIBILITY.md). The optional persistent hybrid took 3.878 s versus 11.597 s for Python on the same 1,000 entries.

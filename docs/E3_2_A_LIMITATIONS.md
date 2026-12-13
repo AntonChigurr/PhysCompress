@@ -1,0 +1,8 @@
+# Scope and limitations
+
+- Historical data only. Results depend on the host and thermal state. Three measured repetitions characterize short-run variability. Large differences in absolute times from E3.1 preclude attributing all historical improvement to the patch.
+- ROOT compression uses streamed source reuse. Standalone external verification and analysis reopen the original independently. Original one-shot and JSON modes remain explicit. AT1 side data, PCS1, Arb and Fraction stay Python responsibilities. The reader returns hexadecimal words for comparison. IPC is not zero-copy.
+- Peak memory targets are cooperative per process. The application does not provide a hard aggregate allocation limit. The job evidence covers selected small windows and trusted executables. Timeouts fail the job. Recovery starts a new child on the next job without silent replay.
+- Instrumentation groups some operations. Result construction and initialization share the worker remainder. MET encoding is part of record assembly. Schema and PCS1 move into broader stages in streaming mode. Parallel pair/preparation fields are unavailable. The CPU series measures Python process CPU. Thread speedup is based on wall time.
+- SSE2 is an isolated x64 measurement. No SIMD dispatch or certified floating interval implementation ships. Neither the timing probes nor Lean results certify arbitrary C++ execution. E3.1 floating portability and legacy writing limits continue.
+- Retain whole-event fallback and the original pilot's negative size outcome. No new source eligibility, production storage claim, CUDA, model training or E3.2-B implementation.

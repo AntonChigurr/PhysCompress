@@ -101,7 +101,8 @@ struct Cache{
                 ref=it->second;
             }
             Term val=cross(now[i],now[j]);
-            I diff=abs(ref.a*val.b-val.a*ref.b),base=ref.a*val.b;
+            I base=ref.a*val.b;
+            I diff=compact?I(abs(base-val.a*ref.b)):I(abs(ref.a*val.b-val.a*ref.b));
             if(diff*ed>en*base)return bad("pair with "+to_string(j),i);
             if(stats){
                 ++stats->count;
@@ -117,6 +118,22 @@ struct Cache{
 Stats verify(const Events& src,const Events& dst,const vector<Mask>& masks,const Bounds& g){
     need(src.size()==dst.size()&&src.size()==masks.size(),"event count",4);
     Stats s;
+    if(lanes>1&&src.size()>1){
+        for(size_t begin=0;begin<src.size();begin+=64){
+            progress(begin,src.size());
+            vector<Stats> partial(min<size_t>(64,src.size()-begin));
+            parallelEvents(partial.size(),[&](size_t k){
+                auto i=k+begin;
+                Cache(src[i],g).check(dst[i],masks[i],&partial[k],i);
+            });
+            for(auto& p:partial){
+                s.count+=p.count;
+                for(auto f:{&Stats::rel,&Stats::absolute,&Stats::x,&Stats::y,&Stats::q})
+                    (s.*f).update((p.*f).a,(p.*f).b);
+            }
+        }
+        return s;
+    }
     for(size_t i=0;i<src.size();i++){
         if(i%64==0)progress(i,src.size());
         Cache(src[i],g).check(dst[i],masks[i],&s,i);

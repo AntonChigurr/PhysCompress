@@ -1,0 +1,12 @@
+category,value,unit
+python,173.30859375,MiB
+hybrid,173.22265625,MiB
+persistent,173.78515625,MiB
+binary,173.90234375,MiB
+source,133.4140625,MiB
+arithmetic,133.12109375,MiB
+combined1,133.421875,MiB
+combined2,133.234375,MiB
+combined4,133.5546875,MiB
+combined8,133.32421875,MiB
+overlap,134.328125,MiB

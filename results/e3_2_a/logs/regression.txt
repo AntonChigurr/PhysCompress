@@ -1,0 +1,22 @@
+isolation, concurrency, order, recovery and thread parity passed
+crash/restart, framing, negative mass zero and limits passed
+cancellation, timeout, cleanup and atomic publication passed
+1000 exact records, range, collection and source invalidation passed
+235 passed in 13.34s
+fast 6523 6523 True
+scalar 6523 6523 True
+cancellation passed
+AT1 lossless rows, columns and shuffle matched
+PCS1 demonstration identity, auxiliary and canonical comparisons passed
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =   0.28 sec
+100% tests passed, 0 tests failed out of 7
+Total Test time (real) =   0.32 sec
+100% tests passed, 0 tests failed out of 7
+Total Test time (real) =   3.75 sec
+Build completed successfully (6666 jobs).
+8 E2.3.4 and 5 E3.2-A named theorems, 404 total.
+331 baseline and 60 new E2.3.1 named theorems.
+198 baseline theorem statements, 206 new theorem statements, 751 kernel reports including generated declarations.

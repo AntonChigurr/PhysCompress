@@ -25,3 +25,7 @@
 ## E3.1 | Native parity
 
 [Implementation and measurements](E3_1_RESULTS.md) on frozen inputs matched all 34 files and met the three kernel targets. Full hybrid PX5 latency rose from 19.912 to 22.309 seconds on the reused 1,000 entries. The original negative size result stands.
+
+## E3.2-A | End-to-end native acceleration
+
+[Measured ablation](E3_2_A_RESULTS.md) found a 2.99× matched improvement at four lanes. Bounded source reuse provided the largest reduction. Exact verification and fallback coverage stayed unchanged. Five new Lean results bring the total to 404. Signed fallback remains a [proposal](E3_2_B_FALLBACK_THEORY_PLAN.md).

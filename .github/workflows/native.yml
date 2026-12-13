@@ -28,12 +28,14 @@ jobs:
           ./scripts/test_native.ps1
           if ($LASTEXITCODE) {exit $LASTEXITCODE}
           python cpp/tests/interop.py build/windows-release/physcompress.exe
+          python cpp/tests/worker32.py build/windows-release/physcompress.exe
       - if: runner.os == 'Linux'
         run: |
           sudo apt-get update
           sudo apt-get install -y ninja-build libboost1.83-dev
           bash scripts/test_native.sh
           python cpp/tests/interop.py build/linux-release/physcompress
+          python cpp/tests/worker32.py build/linux-release/physcompress
           bash scripts/test_native.sh linux-sanitize
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

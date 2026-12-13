@@ -1,6 +1,7 @@
 module
 
 import all PhysCompress.Geometry
+import all PhysCompress.Acceleration
 import all PhysCompress.Certificates
 import all PhysCompress.NonVacuity
 import all PhysCompress.ExactScalarExtrema
@@ -78,7 +79,7 @@ run_cmd do
     unless dependencies.all (fun n => n == `propext || n == `Classical.choice || n == `Quot.sound) do
       throwError "unexpected kernel dependency for {name}: {dependencies}"
     logInfo m!"PHYS-THEOREM {owner} {name} [{String.intercalate ", " (dependencies.toList.map Name.toString)}]"
-    if owner == `PhysCompress.TreeGeometry || owner == `PhysCompress.PathExtrema ||
+    if owner == `PhysCompress.Acceleration || owner == `PhysCompress.TreeGeometry || owner == `PhysCompress.PathExtrema ||
       owner == `PhysCompress.CorrelatedCertificate || owner == `PhysCompress.SharedDirections ||
       owner == `PhysCompress.CorrelatedConvexity || owner == `PhysCompress.CorrelatedWitnesses ||
       owner == `PhysCompress.MassSquaredGeometry ||

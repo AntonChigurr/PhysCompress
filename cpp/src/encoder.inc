@@ -135,8 +135,15 @@ B encode(const Events& src,const Bounds& g,bool fast){
     for(size_t start=0;start<src.size();start+=64){
         progress(start,src.size());Col cols;
         auto t=Clock::now();
-        for(size_t i=start;i<min(start+64,src.size());i++){
-            auto rec=generate(src[i],g,fast);
+        vector<Col> records(min<size_t>(64,src.size()-start));
+        vector<double> costQ(records.size());
+        parallelEvents(records.size(),[&](size_t i){
+            auto before=times.quant;
+            records[i]=generate(src[i+start],g,fast);
+            costQ[i]=times.quant-before;
+        });
+        if(lanes>1&&records.size()>1)times.quant+=accumulate(costQ.begin(),costQ.end(),0.);
+        for(auto& rec:records){
             for(int j=0;j<6;j++)cols[j]+=rec[j];
         }
         times.generation+=elapsed(t);

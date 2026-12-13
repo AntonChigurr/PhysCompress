@@ -1,0 +1,246 @@
+{
+ "n": 64,
+ "config": "hybrid",
+ "rep": 3,
+ "seconds": 2.1836053999868454,
+ "MiB": 137.1015625,
+ "cpu": 1.4375,
+ "imports": 1.2580719999969006,
+ "temp_read": 0.01447589999588672,
+ "JSON_read": 0.0004803000047104433,
+ "JSON_write": 0.000938299999688752,
+ "hash": 0.06543660000897944,
+ "temp_create": 0.0017314000288024545,
+ "ROOT_open": 0.0012906000047223642,
+ "branches": 0.026301199992303737,
+ "schema": 0.005137700019986369,
+ "records": 0.3612586999661289,
+ "conversion": 0.008379900056752376,
+ "temp_write": 0.0014398000348592177,
+ "launch": 0.017591700016055256,
+ "CLI": 0.11133889993652701,
+ "Fraction": 0.043436699983431026,
+ "AT1": 0.0020997000101488084,
+ "AT1_read": 0.0026102999836439267,
+ "Arb": 0.01763469992147293,
+ "policy": 0.00130390003323555,
+ "decode": 5.6500008213333786e-05,
+ "readback": 0.01216730015585199,
+ "PCS1": 0.0016996998601825908,
+ "publish": 0.0017302000051131472,
+ "worker": 0.002739899980952032,
+ "startup": 0.04583819999243133,
+ "physical": 28,
+ "lossless": 36,
+ "objects": 472,
+ "pairs": 491,
+ "bytes": 9452,
+ "errors": {
+  "conversion_mu": 1.752050593495369e-14,
+  "conversion_q": 1.063513619386945e-16,
+  "conversion_slope": 5.953940994338345e-15,
+  "compression_mu": 0.0,
+  "compression_q": 0.005301815395574063,
+  "compression_slope": 0.0009745460955734586,
+  "export_mu": 1.752050593495369e-14,
+  "export_q": 4.436671311866714e-16,
+  "export_slope": 3.284089993404129e-14,
+  "total_mu": 0.0,
+  "total_q": 0.00530181539557399,
+  "total_slope": 0.0009745460955741712,
+  "conversion_pair_abs": 4.209502663837885e-10,
+  "conversion_pair_rel": 5.31415741079955e-16,
+  "compression_pair_abs": 7904.68921769639,
+  "compression_pair_rel": 0.009983943996371668,
+  "export_pair_abs": 1.2908526188244291e-09,
+  "export_pair_rel": 1.2457582284141313e-15,
+  "total_pair_abs": 7904.6892176961355,
+  "total_pair_rel": 0.009983943996371458
+ },
+ "unsupported": {
+  "negative_m": 42,
+  "missing_total_energy_and_mass": 6
+ },
+ "artifact_sha256": "1439f387c3de37dd3e41800de9d6782da5409567b2efcf231a6f13b23ac969ca",
+ "native_reports": [
+  {
+   "bare": 2379,
+   "bytes": 2161,
+   "canonical_particles": 155,
+   "code": 0,
+   "events": 28,
+   "exact": {
+    "max_absolute": "2103273105330562959058858180714020535939454693858122783875365373626592976446111035124477613144768058917572598072229359531857951939947/266079164835718312316687414821553691961829417015782698437423751514867768406868641897554709899253190217538572332993236626204262400",
+    "max_q_factor": "7532331186589239/7492533227224511",
+    "max_relative": "2893072800049274620616717878931171612262710410699134947102939/289772538898522022667225881249798871919648519358636928715788507",
+    "max_x": "274310339555/281474976710656",
+    "max_y": "8376342697/8796093022208",
+    "pairs": 491
+   },
+   "format": "PX5",
+   "id": "487632c0f7ad495099c82e737c7ce23e",
+   "peak": 5894144,
+   "protocol": 1,
+   "seconds": {
+    "complete_encode": 0.0043161,
+    "decode": 0.0001115,
+    "generate": 0.0026494,
+    "ingest": 0.0080962,
+    "pairs": 0.0010837000000000002,
+    "prepare": 0.0001637,
+    "quantize": 0.0005833000000000001,
+    "serialize": 3.6e-06,
+    "verify": 0.0013535,
+    "wrap": 8.86e-05
+   },
+   "sections": {
+    "angles": 631,
+    "energy": 223,
+    "escape": 0,
+    "headers": 21,
+    "mass": 1232,
+    "metadata": 272,
+    "wrapper_delta": -218
+   },
+   "verified": true,
+   "progress": [
+    {
+     "done": 0,
+     "id": "487632c0f7ad495099c82e737c7ce23e",
+     "protocol": 1,
+     "total": 0
+    },
+    {
+     "done": 0,
+     "id": "487632c0f7ad495099c82e737c7ce23e",
+     "protocol": 1,
+     "total": 28
+    },
+    {
+     "done": 0,
+     "id": "487632c0f7ad495099c82e737c7ce23e",
+     "protocol": 1,
+     "total": 28
+    },
+    {
+     "done": 1,
+     "id": "487632c0f7ad495099c82e737c7ce23e",
+     "protocol": 1,
+     "total": 1
+    }
+   ]
+  },
+  {
+   "bare": 14779,
+   "bytes": 9223,
+   "canonical_particles": 155,
+   "code": 0,
+   "events": 64,
+   "format": "AT1",
+   "id": "3e275eaee97043fd8bd2f0ea4642003e",
+   "peak": 6033408,
+   "protocol": 1,
+   "seconds": {
+    "complete_encode": 0.0010146,
+    "decode": 0.0010141,
+    "generate": 0.0,
+    "ingest": 0.0095946,
+    "pairs": 0.0,
+    "prepare": 0.0,
+    "quantize": 0.0,
+    "serialize": 0.0,
+    "verify": 0.0,
+    "wrap": 0.0
+   },
+   "sections": {
+    "angles": 631,
+    "auxiliary": 4672,
+    "collections": 1024,
+    "energy": 223,
+    "escape": 0,
+    "fallback": 5048,
+    "headers": 397,
+    "identity": 1280,
+    "mass": 1232,
+    "metadata": 272,
+    "wrapper_delta": -5556
+   },
+   "progress": [
+    {
+     "done": 0,
+     "id": "3e275eaee97043fd8bd2f0ea4642003e",
+     "protocol": 1,
+     "total": 0
+    },
+    {
+     "done": 1,
+     "id": "3e275eaee97043fd8bd2f0ea4642003e",
+     "protocol": 1,
+     "total": 1
+    }
+   ]
+  },
+  {
+   "bare": 14779,
+   "bytes": 9223,
+   "canonical_particles": 155,
+   "code": 0,
+   "events": 64,
+   "exact": {
+    "max_absolute": "2103273105330562959058858180714020535939454693858122783875365373626592976446111035124477613144768058917572598072229359531857951939947/266079164835718312316687414821553691961829417015782698437423751514867768406868641897554709899253190217538572332993236626204262400",
+    "max_q_factor": "7532331186589239/7492533227224511",
+    "max_relative": "2893072800049274620616717878931171612262710410699134947102939/289772538898522022667225881249798871919648519358636928715788507",
+    "max_x": "274310339555/281474976710656",
+    "max_y": "8376342697/8796093022208",
+    "pairs": 491
+   },
+   "format": "AT1",
+   "id": "c2ebca7f77474f68be062fd4128b86c5",
+   "peak": 5095424,
+   "physical_events": 28,
+   "protocol": 1,
+   "scope": "canonical only, excludes lossless rows",
+   "seconds": {
+    "complete_encode": 0.0085511,
+    "decode": 0.0008422,
+    "generate": 0.0,
+    "ingest": 0.0098191,
+    "pairs": 0.001132,
+    "prepare": 0.00015910000000000007,
+    "quantize": 0.0,
+    "serialize": 0.0,
+    "verify": 0.001402,
+    "wrap": 0.0
+   },
+   "sections": {
+    "angles": 631,
+    "auxiliary": 4672,
+    "collections": 1024,
+    "energy": 223,
+    "escape": 0,
+    "fallback": 5048,
+    "headers": 397,
+    "identity": 1280,
+    "mass": 1232,
+    "metadata": 272,
+    "wrapper_delta": -5556
+   },
+   "unsupported_events": 36,
+   "verified": true,
+   "progress": [
+    {
+     "done": 0,
+     "id": "c2ebca7f77474f68be062fd4128b86c5",
+     "protocol": 1,
+     "total": 0
+    },
+    {
+     "done": 0,
+     "id": "c2ebca7f77474f68be062fd4128b86c5",
+     "protocol": 1,
+     "total": 64
+    }
+   ]
+  }
+ ]
+}

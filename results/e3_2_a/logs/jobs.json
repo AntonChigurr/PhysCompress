@@ -1,0 +1,572 @@
+[
+  {
+    "id": "bf0b296751af4bb58fcd435e5175a6e0",
+    "req": {
+      "threads": 1,
+      "backend": 3,
+      "mode": "inspect",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ]
+    ],
+    "created": "2026-12-13T14:29:54+04:00",
+    "start": "2026-12-13T14:29:54+04:00",
+    "elapsed": 3.39,
+    "finish": "2026-12-13T14:29:58+04:00",
+    "backend": "Python reference",
+    "output": "",
+    "status": ""
+  },
+  {
+    "id": "dec77f45a9f341d39bd3084cebdc2132",
+    "req": {
+      "threads": 1,
+      "backend": 3,
+      "mode": "compress",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading source window"
+      ],
+      [
+        1,
+        1,
+        "Persistent compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        1,
+        1,
+        "Persistent verify completed"
+      ],
+      [
+        1,
+        1,
+        "Publishing verified output"
+      ],
+      [
+        1,
+        1,
+        "Job timing {\"native_seconds\": 0.0075967000000000005, \"python_and_io_seconds\": 0.49836919999622664, \"exchange_seconds\": 0.0026520000112887467}"
+      ]
+    ],
+    "created": "2026-12-13T14:29:58+04:00",
+    "start": "2026-12-13T14:29:58+04:00",
+    "elapsed": 1.72,
+    "finish": "2026-12-13T14:29:59+04:00",
+    "backend": "Optimized persistent hybrid",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+    "status": "External + canonical verified",
+    "timings": {
+      "native_seconds": 0.0075967000000000005,
+      "python_and_io_seconds": 0.49836919999622664,
+      "exchange_seconds": 0.0026520000112887467
+    }
+  },
+  {
+    "id": "5deb2a7136fb46e8bb979da95e58763f",
+    "req": {
+      "threads": 1,
+      "backend": 3,
+      "mode": "external",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        1,
+        1,
+        "Persistent verify completed"
+      ],
+      [
+        1,
+        1,
+        "Job timing {\"native_seconds\": 0.0035631000000000005, \"python_and_io_seconds\": 0.3954862000019342, \"exchange_seconds\": 0.0007077000109996644}"
+      ]
+    ],
+    "created": "2026-12-13T14:30:00+04:00",
+    "start": "2026-12-13T14:30:00+04:00",
+    "elapsed": 1.6,
+    "finish": "2026-12-13T14:30:01+04:00",
+    "backend": "Optimized persistent hybrid",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+    "status": "External + canonical verified",
+    "timings": {
+      "native_seconds": 0.0035631000000000005,
+      "python_and_io_seconds": 0.3954862000019342,
+      "exchange_seconds": 0.0007077000109996644
+    }
+  },
+  {
+    "id": "bc64ed417b0d46c99a7ec08ee4388d86",
+    "req": {
+      "threads": 1,
+      "backend": 3,
+      "mode": "benchmark",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 warm-up"
+      ],
+      [
+        0,
+        64,
+        "Reading source window"
+      ],
+      [
+        1,
+        1,
+        "Persistent compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading source window"
+      ],
+      [
+        1,
+        1,
+        "Persistent compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        0,
+        64,
+        "shuffle \u2022 run 2"
+      ],
+      [
+        0,
+        64,
+        "Reading source window"
+      ],
+      [
+        1,
+        1,
+        "Persistent compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 warm-up"
+      ],
+      [
+        0,
+        64,
+        "Reading source window"
+      ],
+      [
+        1,
+        1,
+        "Persistent compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        1,
+        1,
+        "Persistent verify completed"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 1"
+      ],
+      [
+        0,
+        64,
+        "Reading source window"
+      ],
+      [
+        1,
+        1,
+        "Persistent compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        1,
+        1,
+        "Persistent verify completed"
+      ],
+      [
+        0,
+        64,
+        "px_fast \u2022 run 2"
+      ],
+      [
+        0,
+        64,
+        "Reading source window"
+      ],
+      [
+        1,
+        1,
+        "Persistent compress completed"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        1,
+        1,
+        "Persistent verify completed"
+      ],
+      [
+        1,
+        1,
+        "Job timing {\"native_seconds\": 0.0319724, \"python_and_io_seconds\": 2.2417583000061265, \"exchange_seconds\": 0.006059299994462543}"
+      ]
+    ],
+    "created": "2026-12-13T14:30:01+04:00",
+    "start": "2026-12-13T14:30:01+04:00",
+    "elapsed": 3.49,
+    "finish": "2026-12-13T14:30:05+04:00",
+    "backend": "Optimized persistent hybrid",
+    "output": "",
+    "status": "Losslessly preserved",
+    "timings": {
+      "native_seconds": 0.0319724,
+      "python_and_io_seconds": 2.2417583000061265,
+      "exchange_seconds": 0.006059299994462543
+    }
+  },
+  {
+    "id": "fab3951a8d5e4110938a2669fa86dbaa",
+    "req": {
+      "threads": 1,
+      "backend": 3,
+      "mode": "decode",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        1,
+        1,
+        "Job timing {\"native_seconds\": 0.0011187, \"python_and_io_seconds\": 0.03620229999615457, \"exchange_seconds\": 0.00037300000804588195}"
+      ]
+    ],
+    "created": "2026-12-13T14:30:05+04:00",
+    "start": "2026-12-13T14:30:05+04:00",
+    "elapsed": 1.22,
+    "finish": "2026-12-13T14:30:06+04:00",
+    "backend": "Optimized persistent hybrid",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+    "status": "Not performed",
+    "timings": {
+      "native_seconds": 0.0011187,
+      "python_and_io_seconds": 0.03620229999615457,
+      "exchange_seconds": 0.00037300000804588195
+    }
+  },
+  {
+    "id": "32db9d3f74634c9a9073e3375f859bf8",
+    "req": {
+      "threads": 1,
+      "backend": 3,
+      "mode": "analysis",
+      "source": "C:\\Research\\PhysCompress\\tmp\\e241\\80001_data16_13TeV_Run_00296939_file_index.json_0.root",
+      "artifact": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+      "scope": {
+        "start": 0,
+        "count": 64,
+        "groups": "1111",
+        "block": 64,
+        "tol": "1",
+        "factor": "1.01",
+        "slope": "0.001"
+      },
+      "workers": 1,
+      "memory": 1024,
+      "method": "px_fast",
+      "methods": [
+        "shuffle",
+        "px_fast"
+      ],
+      "reps": 2,
+      "output": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\output",
+      "temp": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\temp",
+      "cache": "C:\\Research\\PhysCompress\\tmp\\pkgprofile32\\cache"
+    },
+    "state": "Completed",
+    "log": [
+      [
+        0,
+        0,
+        "Opening"
+      ],
+      [
+        0,
+        64,
+        "Decoding and checking blocks"
+      ],
+      [
+        0,
+        64,
+        "Reading selected events"
+      ],
+      [
+        1,
+        1,
+        "Persistent decompress completed"
+      ],
+      [
+        1,
+        1,
+        "Persistent verify completed"
+      ],
+      [
+        1,
+        1,
+        "Job timing {\"native_seconds\": 0.0041095, \"python_and_io_seconds\": 0.4239385000015814, \"exchange_seconds\": 0.0008990000111721455}"
+      ]
+    ],
+    "created": "2026-12-13T14:30:06+04:00",
+    "start": "2026-12-13T14:30:06+04:00",
+    "elapsed": 1.66,
+    "finish": "2026-12-13T14:30:08+04:00",
+    "backend": "Optimized persistent hybrid",
+    "output": "C:\\Research\\PhysCompress\\tmp\\pkg32\\px5.pcs",
+    "status": "External + canonical verified",
+    "timings": {
+      "native_seconds": 0.0041095,
+      "python_and_io_seconds": 0.4239385000015814,
+      "exchange_seconds": 0.0008990000111721455
+    }
+  }
+]

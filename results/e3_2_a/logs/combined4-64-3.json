@@ -1,0 +1,42 @@
+{
+ "n": 64,
+ "config": "combined4",
+ "rep": 3,
+ "seconds": 1.9328756999893812,
+ "MiB": 131.6875,
+ "native": 0.0056404,
+ "other": 0.3802981999967344,
+ "exchange": 0.0010758000050302594,
+ "physical": 28,
+ "lossless": 36,
+ "objects": 472,
+ "pairs": 491,
+ "bytes": 9452,
+ "errors": {
+  "conversion_mu": 1.752050593495369e-14,
+  "conversion_q": 1.063513619386945e-16,
+  "conversion_slope": 5.953940994338345e-15,
+  "compression_mu": 0.0,
+  "compression_q": 0.005301815395574063,
+  "compression_slope": 0.0009745460955734586,
+  "export_mu": 1.752050593495369e-14,
+  "export_q": 4.436671311866714e-16,
+  "export_slope": 3.284089993404129e-14,
+  "total_mu": 0.0,
+  "total_q": 0.00530181539557399,
+  "total_slope": 0.0009745460955741712,
+  "conversion_pair_abs": 4.209502663837885e-10,
+  "conversion_pair_rel": 5.31415741079955e-16,
+  "compression_pair_abs": 7904.68921769639,
+  "compression_pair_rel": 0.009983943996371668,
+  "export_pair_abs": 1.2908526188244291e-09,
+  "export_pair_rel": 1.2457582284141313e-15,
+  "total_pair_abs": 7904.6892176961355,
+  "total_pair_rel": 0.009983943996371458
+ },
+ "unsupported": {
+  "negative_m": 42,
+  "missing_total_energy_and_mass": 6
+ },
+ "artifact_sha256": "1439f387c3de37dd3e41800de9d6782da5409567b2efcf231a6f13b23ac969ca"
+}

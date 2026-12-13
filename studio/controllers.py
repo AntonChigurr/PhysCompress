@@ -87,6 +87,9 @@ class Queue(QObject):
         if code==0 and (base/'result').exists():
             result=json.loads((base/'result').read_bytes())
             j.update(state='Completed',backend=result.get('backend','Python reference'),output=result.get('artifact',''),status=result.get('status',''))
+            if 'native_seconds' in result:
+                j['timings']={k:result[k] for k in ('native_seconds','python_and_io_seconds','exchange_seconds')}
+                j['log'].append([1,1,'Job timing '+json.dumps(j['timings'])])
             self.ready.emit(j,result)
         else:
             j['state']='Cancelled' if code==2 and j['state']=='Stopping' else 'Failed'

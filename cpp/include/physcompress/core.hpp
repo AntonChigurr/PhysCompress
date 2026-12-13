@@ -17,5 +17,5 @@ struct Error:std::runtime_error{
     Error(int c,std::string msg):std::runtime_error(msg),code(c){}
 };
 using Progress=std::function<void(size_t,size_t)>;
-std::string execute(std::string command,std::string input,std::string output,std::string options,Progress tick);
+std::string execute(std::string command,std::string input,std::string output,std::string options,Progress tick,std::string* wire=nullptr,std::string* response=nullptr);
 }

@@ -12,7 +12,7 @@ from physcompress.atlas.ingest import check
 from physcompress import experimental as px
 from physcompress.verify_massive import verify
 
-BACKENDS=['Python reference','Native C++20 • canonical','Hybrid • C++20 + Python ATLAS']
+BACKENDS=['Python reference','Native C++20 • canonical','Hybrid • C++20 + Python ATLAS','Optimized persistent hybrid']
 
 def executable():
     if 'PHYSCOMPRESS_NATIVE' in os.environ:

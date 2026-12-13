@@ -1,0 +1,12 @@
+category,value,unit
+python,11.597058299987111,seconds
+hybrid,12.657424500008347,seconds
+persistent,10.796535200002836,seconds
+binary,10.575701299996581,seconds
+source,4.099229900006321,seconds
+arithmetic,3.975462600006722,seconds
+combined1,3.975250600007712,seconds
+combined2,3.9848545999993803,seconds
+combined4,3.8776408999983687,seconds
+combined8,3.9587796999985585,seconds
+overlap,3.957303999995929,seconds

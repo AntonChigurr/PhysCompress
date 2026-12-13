@@ -1,0 +1,12 @@
+category,value,unit
+python,578.508775799416,objects / second
+hybrid,530.0446390176435,objects / second
+persistent,621.4030590108424,objects / second
+binary,634.3787338246939,objects / second
+source,1636.6488739725612,objects / second
+arithmetic,1687.6023434325998,objects / second
+combined1,1687.692343216547,objects / second
+combined2,1683.6247927342301,objects / second
+combined4,1730.1756849126546,objects / second
+combined8,1694.7141564867686,objects / second
+overlap,1695.346124535012,objects / second

@@ -10,7 +10,7 @@ def demo(w,source,out):
     w.resize(1380,920)
     import os
     if os.environ.get('PHYS_DEMO_HYBRID')=='1':
-        w.backend.setCurrentIndex(2)
+        w.backend.setCurrentIndex(3 if os.environ.get('PHYS_DEMO_STREAM') else 2)
     w.src.setText(str(source))
     w.dest.setText(str(out/'px5.pcs'))
     w.count.setValue(64)

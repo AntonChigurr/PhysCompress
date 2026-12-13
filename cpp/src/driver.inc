@@ -49,18 +49,20 @@ R ratio(B text){
     for(char c:text.substr(pos+1))b=b*10+(c-'0');
     need(b>0);return R(a,b);
 }
-B execute(B cmd,B input,B output,B options,Progress tick){
+B execute(B cmd,B input,B output,B options,Progress tick,B* wire,B* response){
     times={};progress=tick?tick:[](size_t,size_t){};
     need(fegetround()==FE_TONEAREST,"rounding mode");
     J opt=J::parse(options);
+    lanes=opt.value("threads",1u);need(lanes>=1&&lanes<=8,"threads");
+    compact=opt.value("compact",false);
     need(opt.value("protocol",1)==1,"protocol",3);
-    if(cmd=="version"||cmd=="capabilities")return J{{"backend","C++20"},{"version","0.2.0"},{"zstd",ZSTD_versionString()},
+    if(cmd=="version"||cmd=="capabilities")return J{{"worker",2},{"backend","C++20"},{"version","0.2.0"},{"zstd",ZSTD_versionString()},
         {"read",{"PX5","PHYC4","AT1","PCS1"}},{"write",{"PX5 fast","PX5 scalar","AT1 lossless"}},{"external",false}}.dump();
     for(auto name:{"golden","malformed","arithmetic","subsets","incremental","adversarial","fuzz"})if(cmd==name)return tests(cmd).dump();
     Bounds g{ratio(opt.value("epsilon","1/100")),ratio(opt.value("factor","101/100")),ratio(opt.value("slope","1/1000"))};
     need(g.eps>0&&g.eps<=R(1,20)&&g.factor>=1&&g.factor<=R(101,100)&&g.slope<=R(1,1000),"bounds");
     auto t=Clock::now();
-    auto buf=readfile(input);Events src;B blob;bool writer=cmd=="compress"||cmd=="benchmark";
+    auto buf=wire?std::move(*wire):readfile(input);Events src;B blob;bool writer=cmd=="compress"||cmd=="benchmark";
     auto mode=opt.value("style","fast");
     bool native=writer&&(mode=="shuffle"||mode=="native"||mode=="columns");
     vector<Row> rows;B token;
@@ -75,12 +77,27 @@ B execute(B cmd,B input,B output,B options,Progress tick){
             rows.push_back(std::move(a));
         }
     }else if(writer||cmd=="verify"){
-        auto doc=J::parse(buf);need(doc.at("unit")=="GeV");src=inputEvents(doc.at("events"));
+        if(wire&&opt.value("schema","")=="f64le"){
+            Reader rd{buf};auto n=rd.u32();need(n<=65535);
+            size_t count=0;
+            for(unsigned i=0;i<n;i++){
+                unsigned size=rd.u32();count+=size;
+                need(size<=4096&&count<=1000000&&size<=rd.v.size()/32);
+                Event e;e.reserve(size);
+                for(unsigned j=0;j<size;j++){
+                    Particle p{rd.real(),rd.real(),rd.real(),rd.real()};domain(p);e.push_back(p);
+                }
+                src.push_back(std::move(e));
+            }
+            rd.end();
+        }else{
+            auto doc=J::parse(buf);need(doc.at("unit")=="GeV");src=inputEvents(doc.at("events"));
+        }
         need(mode=="fast"||mode=="scalar","method",3);
     }else need(cmd=="inspect"||cmd=="account"||cmd=="decompress","command",3);
     times.ingest=elapsed(t);t=Clock::now();
     if(writer)blob=native?lossless(rows,mode=="native"?0:mode=="columns"?1:2,token):encode(src,g,mode=="fast");
-    else blob=cmd=="verify"?readfile(output):std::move(buf);
+    else blob=cmd=="verify"?(wire?std::move(*response):readfile(output)):std::move(buf);
     double generate_s=elapsed(t);t=Clock::now();
     auto d=decode(blob);times.decode=elapsed(t);J result=report(d,blob.size());
     if(native){
@@ -104,11 +121,11 @@ B execute(B cmd,B input,B output,B options,Progress tick){
         t=Clock::now();auto stats=verify(src,d.events,d.masks,g);times.verify=elapsed(t);
         result["exact"]=stats.report();result["verified"]=true;
     }
-    if(writer&&cmd!="benchmark")publish(output,blob);
+    if(writer&&cmd!="benchmark"){if(wire)*response=blob;else publish(output,blob);}
     if(cmd=="decompress"){
         J doc={{"protocol",1},{"masks",d.masks},{"identities",d.identities},{"words",J::array()}};
         for(auto& e:d.events)doc["words"].push_back(hexify(words(e)));
-        publish(output,doc.dump());
+        if(wire)*response=doc.dump();else publish(output,doc.dump());
     }
     result["peak"]=memory();
     result["seconds"]={{"ingest",times.ingest},{"prepare",times.prep},{"pairs",times.pairs},{"generate",times.generation},

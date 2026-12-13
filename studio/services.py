@@ -11,7 +11,7 @@ from physcompress.atlas.observables import observables
 from physcompress import massive,experimental as px
 from physcompress.verify_massive import verify
 from .models import Scope,RES,METHODS,GROUPS
-from . import VERSION
+from . import VERSION,stream
 
 clock=time.perf_counter
 CERN=json.loads((RES/'80001.json').read_bytes())
@@ -162,7 +162,7 @@ def measure(series,changes,e,before,after):
         y=last[key]
         changes[key]['undefined' if None in (x,y) else 'both' if x and y else 'neither' if not x and not y else 'into' if y else 'out']+=1
 
-def readback(path,source,scope,mode,tick,detail=True,native=None):
+def readback(path,source,scope,mode,tick,detail=True,native=None,pipeline=None):
     physical=loss=objects=n=pairs=original=0
     cost=Counter()
     metrics=Counter()
@@ -174,7 +174,7 @@ def readback(path,source,scope,mode,tick,detail=True,native=None):
     token=digest(source) if source else None
     iterator=None
     full=mode in ('external','compress','benchmark','analysis')
-    for index,(meta,blob,extra) in enumerate(frames(path)):
+    for index,(meta,blob,extra) in enumerate(pipeline if pipeline is not None else frames(path)):
         if index==0:
             if meta:
                 check(meta['method'] in LOSS+PACK,'Unsupported method')
@@ -183,7 +183,7 @@ def readback(path,source,scope,mode,tick,detail=True,native=None):
                     check(meta['source']==token,'Original file hash mismatch')
             if source:
                 check(scope is not None,'Supply original scope')
-                iterator=windows(source,scope,tick)
+                iterator=windows(source,scope,tick) if pipeline is None else None
                 g=scope.guarantees()
         tick(n,scope.count if scope else 0,'Decoding and checking blocks')
         t=clock()
@@ -196,7 +196,7 @@ def readback(path,source,scope,mode,tick,detail=True,native=None):
             check((stored is not None)==root(source),'Original type mismatch')
             check(stored in (None,token),'AT1 source mismatch')
             if meta:
-                ev,p=next(iterator)
+                ev,p=pipeline.current if pipeline is not None else next(iterator)
             elif index==0:
                 all_windows=list(iterator)
                 ev=[e for block,_ in all_windows for e in block] if stored else None
@@ -274,9 +274,49 @@ def readback(path,source,scope,mode,tick,detail=True,native=None):
                 records=records,series=dict(series),migration=dict(changes),source_hash=stored or meta.get('source'))
     return result
 
+class Pipeline:
+    """Capacity one. Verify the bytes read from disk before advancing the producer."""
+    def __init__(self,path,target,scope,method,header,tick,native):
+        self.args=path,target,scope,method,header,tick,native
+        self.audit_seconds=0.
+
+    def __iter__(self):
+        path,target,scope,method,header,tick,native=self.args
+        prefix=MAGIC+json.dumps(header,separators=(',',':')).encode()+b'\n'
+        expected=hashlib.sha256(prefix)
+        with target.open('w+b') as f:
+            f.write(prefix)
+            f.seek(0)
+            check(f.read(len(prefix))==prefix,'Header mismatch')
+            extra=len(prefix)
+            for events,p in stream.windows(path,scope,tick,native.variant=="overlap"):
+                self.current=events,p
+                blob=encode_block(events,p,method,scope.guarantees(),header['source'],native)
+                frame=U.pack(len(blob))+blob
+                expected.update(frame)
+                pos=f.tell()
+                f.write(frame)
+                f.seek(pos)
+                buf=f.read(len(frame))
+                check(buf==frame,'Frame mismatch')
+                audit_start=clock()
+                yield header,buf[4:],extra+4
+                self.audit_seconds+=clock()-audit_start
+                extra=0
+        self.current=None
+        check(digest(target)==expected.hexdigest(),'Container changed')
+        check(digest(path)==header['source'],'Source changed')
+
 def candidate(path,target,scope,method,info,tick,detail,native=None):
     start=clock()
     header=dict(source=info['sha256'],method=method,scope=asdict(scope),version=VERSION)
+    if isinstance(native,stream.Persistent) and native.variant not in ('persistent','binary'):
+        pipeline=Pipeline(path,target,scope,method,header,tick,native)
+        r=readback(target,path,scope,'compress',tick,detail,native,pipeline)
+        seconds=clock()-start-pipeline.audit_seconds
+        r.update(encode_s=seconds,events_s=r['events']/seconds,peak_MiB=peak()/2**20,
+                 ratio=r['original']/r['bytes'],bits_object=8*r['bytes']/r['objects'] if r['objects'] else None)
+        return r
     with target.open('wb') as f:
         f.write(MAGIC+json.dumps(header,separators=(',',':')).encode()+b'\n')
         done=0
@@ -306,6 +346,12 @@ def publish(src,dest,tick):
 
 class PythonBackend:
     def run(self,req,progress):
+        from contextlib import ExitStack
+        with ExitStack() as stack:
+            return self._run(req,progress,stack)
+
+    def _run(self,req,progress,stack):
+        job_start=clock()
         mode=req['mode']
         scope=Scope(**req['scope'])
         budget=req['memory']
@@ -317,18 +363,29 @@ class PythonBackend:
         path=Path(req['source'])
         blob=Path(req['artifact'])
         backend=req.get('backend',0)
-        check(backend in (0,1,2),'Backend')
+        check(backend in (0,1,2,3),'Backend')
         native=None
         if backend and mode not in ('inspect','download'):
             from .native import Native
             if mode!='decode':
-                check(root(path)==(backend==2),'Choose Native for canonical JSON or Hybrid for ROOT')
-            native=Native(req,tick)
+                check(root(path)==(backend>=2),'Choose Native for canonical JSON or Hybrid for ROOT')
+            if backend==3:
+                check(1<=req.get('threads',1)<=8 and req.get('threads',1)*req['workers']<=8,'Thread budget')
+                native=stream.Persistent(req,tick)
+                stack.callback(native.close)
+            else:
+                native=Native(req,tick)
         def annotate(r):
             r['backend']=('Python reference' if not native else
+                          'Optimized persistent hybrid' if backend==3 else
                           'Hybrid • C++20 + Python ATLAS' if backend==2 else 'C++20 + Python cross-check')
             if native:
                 r['native_reports']=native.results
+                if backend==3:
+                    r['native_seconds']=sum(v['native_wall'] for v in native.results)
+                    r['python_and_io_seconds']=clock()-job_start-r['native_seconds']
+                    r['exchange_seconds']=sum(v['exchange_s']-v['native_wall'] for v in native.results)
+
             return r
         if mode=='download':
             import urllib.request

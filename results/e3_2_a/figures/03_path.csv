@@ -1,0 +1,8 @@
+category,value,unit
+records,6.409109599830117,seconds
+CLI,1.790835999752744,seconds
+imports,1.2740740000008373,seconds
+Fraction,1.00620849992265,seconds
+branches,0.42533260003256146,seconds
+Arb,0.4009249001828721,seconds
+launch,0.3224573000188684,seconds

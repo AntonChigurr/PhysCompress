@@ -1,0 +1,7 @@
+# Studio | optimized persistent hybrid
+
+Run dist/native/PhysCompressStudio/PhysCompressStudio.exe and select Optimized persistent hybrid under Settings. The existing Python reference, native canonical and one-shot hybrid entries remain. Use four persistent threads and one job to reproduce the primary trial. The initial backend stays Python to support machines without the native binary. One lane remains the conservative thread default. Adjust memory per worker separately. A failed capability handshake or incompatible input reports failure. ROOT inspection and download use Python.
+
+The app logs completed requests, progress, timing, backend and job state. Native seconds exclude launch, transport and Python work. Python and I/O is elapsed service time less native execution. Exchange is a subset of that remainder. Pipeline encode time excludes time suspended for readback. Use whole-worker elapsed for application comparisons.
+
+The clean-profile Windows package completed all six UI jobs with the 64-entry demonstration. The first used Python and the other five used persistent hybrid. The published file hash matched E3.1. See [jobs](../results/e3_2_a/logs/jobs.json), [audit](../results/e3_2_a/logs/verification.json), [compression](../results/e3_2_a/screenshots/03.png), [verification](../results/e3_2_a/screenshots/05.png), [history](../results/e3_2_a/screenshots/08.png) and [settings](../results/e3_2_a/screenshots/09.png).

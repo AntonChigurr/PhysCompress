@@ -1,0 +1,5 @@
+# Conditional interval certificate
+
+Let l ≤ C ≤ u, a ≤ Ĉ ≤ b and 0 ≤ ε ≤ 1. Multiplication by 1±ε is monotone. Thus a ≥ (1−ε)u and b ≤ (1+ε)l imply (1−ε)C ≤ Ĉ ≤ (1+ε)C and hence |Ĉ−C| ≤ εC. The formal proof is certifiedBand. The exactFallback theorem shows that accepting on a sound sufficient test and otherwise evaluating the exact predicate is equivalent to the predicate. No interval rejection criterion is used.
+
+**Disabled.** Strict compiler options alone cannot establish outward endpoints. Signed coordinate differences require directed subtraction, squaring a crossing interval needs lower endpoint zero, and cancellation can destroy relative accuracy. A future implementation must enclose rational tolerances, each product, sum and positive division, handle overflow, underflow and subnormals, control rounding modes per thread, prohibit reassociation and account for fused operations. No portable implementation certificate was established. There is no safety multiplier. Every final pair uses exact arithmetic, including zero-reference equality. The figure records dispatch counts under this policy. It estimates no potential interval hit rate.

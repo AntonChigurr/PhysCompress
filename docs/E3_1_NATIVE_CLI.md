@@ -22,3 +22,7 @@ Styles fast and scalar emit PX5. Styles native, columns and shuffle require a pr
 Options include progress=true, a cancellation sentinel path named cancel and id for correlation. Use positive rational strings, epsilon up to 1/20, q factor at most 101/100 and common slope cap up to 1/1000. benchmark encodes and checks without publication. account and inspect return the same parsed ledger. Use new destinations on a hard-link capable filesystem. Test commands run from the repository root.
 
 Exit codes are 0 success, 2 invalid input, 3 unsupported, 4 physical mismatch, 5 resource limit, 6 cancellation and 7 internal failure. Failures carry a structured error. Timing fields are nested measurements. Candidate generation includes quantization. Verification includes preparation and pairs.
+
+## E3.2-A optional service
+
+Use physcompress serve for the [version 2 framed protocol](E3_2_A_BINARY_PROTOCOL.md). [Worker lifecycle](E3_2_A_PERSISTENT_WORKER.md) and [arithmetic options](E3_2_A_ARITHMETIC_OPTIMIZATION.md) describe the additional paths. The original CLI remains available.

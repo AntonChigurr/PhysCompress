@@ -122,7 +122,9 @@ def main():
               for kind, name in source_declarations(source) if kind in {"theorem", "lemma"}}
     require(len(prior | claims231) == 391 and latest <= audited & direct.keys(),
             "Missing baseline or E2.3.4 declarations")
-    print(f"{len(latest)} E2.3.4 named theorems, {len(prior | claims231 | latest)} total.")
+    accel = {name for name in latest if name.startswith("PhysCompress.Acceleration.")}
+    require(len(latest - accel) == 8 and len(accel) >= 5, "Missing refinement or acceleration proofs")
+    print(f"{len(latest-accel)} E2.3.4 and {len(accel)} E3.2-A named theorems, {len(prior | claims231 | latest)} total.")
     print(f"{len(prior)} baseline and {len(claims231)} new E2.3.1 named theorems.")
     if args.export_e231:
         script = ROOT / ".lake" / "E231Statements.lean"
