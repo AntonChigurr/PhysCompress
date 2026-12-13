@@ -1,0 +1,1099 @@
+{
+  "CutBookkeepersAux./CutBookkeepersAux.inputStream": [
+    [
+      "StreamAOD",
+      "StreamAOD",
+      "StreamAOD",
+      "StreamAOD"
+    ]
+  ],
+  "FileMetaDataAux./FileMetaDataAux.dataType": [
+    "StreamDAOD_PHYSLITE"
+  ],
+  "FileMetaDataAux./FileMetaDataAux.lumiBlocks": [
+    [
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ]
+  ],
+  "FileMetaDataAux./FileMetaDataAux.productionRelease": [
+    "Athena-24.0.21"
+  ],
+  "FileMetaDataAux./FileMetaDataAux.runNumbers": [
+    [
+      266904
+    ]
+  ],
+  "FileMetaDataAuxDyn.amiTag": [
+    "r13286_p4910_p6026"
+  ],
+  "FileMetaDataAuxDyn.conditionsTag": [
+    "CONDBR2-BLKPA-RUN2-09"
+  ],
+  "FileMetaDataAuxDyn.geometryVersion": [
+    "ATLAS-R2-2016-01-00-01"
+  ],
+  "across": 0,
+  "block_agreement": true,
+  "blocks": [
+    [
+      266904,
+      3
+    ],
+    [
+      266904,
+      5
+    ],
+    [
+      266904,
+      6
+    ],
+    [
+      266904,
+      7
+    ],
+    [
+      266904,
+      8
+    ],
+    [
+      266904,
+      9
+    ],
+    [
+      266904,
+      10
+    ],
+    [
+      266904,
+      11
+    ],
+    [
+      266904,
+      12
+    ],
+    [
+      266904,
+      13
+    ],
+    [
+      266904,
+      14
+    ],
+    [
+      266904,
+      15
+    ],
+    [
+      266904,
+      16
+    ],
+    [
+      266904,
+      17
+    ],
+    [
+      266904,
+      18
+    ],
+    [
+      266904,
+      19
+    ],
+    [
+      266904,
+      20
+    ],
+    [
+      266904,
+      21
+    ],
+    [
+      266904,
+      22
+    ],
+    [
+      266904,
+      23
+    ],
+    [
+      266904,
+      24
+    ],
+    [
+      266904,
+      25
+    ],
+    [
+      266904,
+      26
+    ],
+    [
+      266904,
+      27
+    ],
+    [
+      266904,
+      28
+    ],
+    [
+      266904,
+      29
+    ],
+    [
+      266904,
+      30
+    ],
+    [
+      266904,
+      31
+    ],
+    [
+      266904,
+      32
+    ],
+    [
+      266904,
+      34
+    ],
+    [
+      266904,
+      35
+    ],
+    [
+      266904,
+      36
+    ],
+    [
+      266904,
+      37
+    ],
+    [
+      266904,
+      38
+    ],
+    [
+      266904,
+      39
+    ],
+    [
+      266904,
+      40
+    ],
+    [
+      266904,
+      41
+    ],
+    [
+      266904,
+      42
+    ],
+    [
+      266904,
+      43
+    ],
+    [
+      266904,
+      44
+    ],
+    [
+      266904,
+      45
+    ],
+    [
+      266904,
+      46
+    ],
+    [
+      266904,
+      47
+    ],
+    [
+      266904,
+      48
+    ],
+    [
+      266904,
+      50
+    ],
+    [
+      266904,
+      51
+    ],
+    [
+      266904,
+      52
+    ],
+    [
+      266904,
+      53
+    ],
+    [
+      266904,
+      54
+    ],
+    [
+      266904,
+      55
+    ],
+    [
+      266904,
+      56
+    ],
+    [
+      266904,
+      57
+    ],
+    [
+      266904,
+      58
+    ],
+    [
+      266904,
+      59
+    ],
+    [
+      266904,
+      60
+    ],
+    [
+      266904,
+      61
+    ],
+    [
+      266904,
+      62
+    ],
+    [
+      266904,
+      63
+    ],
+    [
+      266904,
+      64
+    ],
+    [
+      266904,
+      65
+    ],
+    [
+      266904,
+      66
+    ],
+    [
+      266904,
+      67
+    ],
+    [
+      266904,
+      68
+    ],
+    [
+      266904,
+      69
+    ],
+    [
+      266904,
+      70
+    ],
+    [
+      266904,
+      71
+    ],
+    [
+      266904,
+      72
+    ],
+    [
+      266904,
+      73
+    ],
+    [
+      266904,
+      74
+    ],
+    [
+      266904,
+      75
+    ],
+    [
+      266904,
+      76
+    ],
+    [
+      266904,
+      77
+    ],
+    [
+      266904,
+      78
+    ],
+    [
+      266904,
+      79
+    ],
+    [
+      266904,
+      80
+    ],
+    [
+      266904,
+      81
+    ],
+    [
+      266904,
+      82
+    ],
+    [
+      266904,
+      83
+    ],
+    [
+      266904,
+      84
+    ],
+    [
+      266904,
+      85
+    ],
+    [
+      266904,
+      86
+    ],
+    [
+      266904,
+      87
+    ],
+    [
+      266904,
+      88
+    ],
+    [
+      266904,
+      89
+    ],
+    [
+      266904,
+      90
+    ],
+    [
+      266904,
+      91
+    ],
+    [
+      266904,
+      92
+    ],
+    [
+      266904,
+      93
+    ],
+    [
+      266904,
+      94
+    ],
+    [
+      266904,
+      95
+    ],
+    [
+      266904,
+      96
+    ]
+  ],
+  "development_run": 0,
+  "entries": 18571,
+  "file": "fe9bec44-a939-4844-a708-025e2d4b7772",
+  "guid": "632bfc10-ba1e-11ee-bb1b-43c38e80beef",
+  "header_metadata_local_bytes": 156915,
+  "identity_local_bytes": 90824,
+  "identity_sha256": "b33f9f792e8a9706a8db0849cf3ddf0925888faea0a4610027fca243922dc22f",
+  "metadata": {
+    "CutBookkeepers": "xAOD::CutBookkeeperContainer_v1",
+    "CutBookkeepersAux.": "xAOD::CutBookkeeperAuxContainer_v1",
+    "CutBookkeepersAux./CutBookkeepersAux.childrenLinks": "std::vector<std::vector<ElementLink<xAOD::CutBookkeeperContainer_v1>>>",
+    "CutBookkeepersAux./CutBookkeepersAux.cutLogic": "std::vector<uint32_t>",
+    "CutBookkeepersAux./CutBookkeepersAux.cycle": "std::vector<int32_t>",
+    "CutBookkeepersAux./CutBookkeepersAux.description": "std::vector<std::string>",
+    "CutBookkeepersAux./CutBookkeepersAux.inputStream": "std::vector<std::string>",
+    "CutBookkeepersAux./CutBookkeepersAux.isTopFilter": "std::vector<int32_t>",
+    "CutBookkeepersAux./CutBookkeepersAux.nAcceptedEvents": "std::vector<uint64_t>",
+    "CutBookkeepersAux./CutBookkeepersAux.name": "std::vector<std::string>",
+    "CutBookkeepersAux./CutBookkeepersAux.nameIdentifier": "std::vector<uint32_t>",
+    "CutBookkeepersAux./CutBookkeepersAux.othersLinks": "std::vector<std::vector<ElementLink<xAOD::CutBookkeeperContainer_v1>>>",
+    "CutBookkeepersAux./CutBookkeepersAux.outputStreams": "std::vector<std::vector<std::string>>",
+    "CutBookkeepersAux./CutBookkeepersAux.parentLink": "std::vector<ElementLink<xAOD::CutBookkeeperContainer_v1>>",
+    "CutBookkeepersAux./CutBookkeepersAux.siblingsLinks": "std::vector<std::vector<ElementLink<xAOD::CutBookkeeperContainer_v1>>>",
+    "CutBookkeepersAux./CutBookkeepersAux.sumOfEventWeights": "std::vector<double>",
+    "CutBookkeepersAux./CutBookkeepersAux.sumOfEventWeightsSquared": "std::vector<double>",
+    "CutBookkeepersAux./CutBookkeepersAux.uniqueIdentifier": "std::vector<uint32_t>",
+    "CutBookkeepersAux./CutBookkeepersAux.xAOD::AuxContainerBase": "unknown",
+    "EventFormatStreamDAOD_PHYSLITE": "xAOD::EventFormat_v1",
+    "FileMetaData": "xAOD::FileMetaData_v1",
+    "FileMetaDataAux.": "xAOD::FileMetaDataAuxInfo_v1",
+    "FileMetaDataAux./FileMetaDataAux.dataType": "std::string",
+    "FileMetaDataAux./FileMetaDataAux.lumiBlocks": "std::vector<uint32_t>",
+    "FileMetaDataAux./FileMetaDataAux.productionRelease": "std::string",
+    "FileMetaDataAux./FileMetaDataAux.runNumbers": "std::vector<uint32_t>",
+    "FileMetaDataAux./FileMetaDataAux.xAOD::AuxInfoBase": "unknown",
+    "FileMetaDataAuxDyn.amiTag": "std::string",
+    "FileMetaDataAuxDyn.beamEnergy": "float",
+    "FileMetaDataAuxDyn.beamType": "std::string",
+    "FileMetaDataAuxDyn.conditionsTag": "std::string",
+    "FileMetaDataAuxDyn.dataYear": "uint32_t",
+    "FileMetaDataAuxDyn.geometryVersion": "std::string",
+    "FileMetaDataAuxDyn.mcProcID": "float",
+    "IncompleteCutBookkeepers": "xAOD::CutBookkeeperContainer_v1",
+    "IncompleteCutBookkeepersAux.": "xAOD::CutBookkeeperAuxContainer_v1",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.childrenLinks": "std::vector<std::vector<ElementLink<xAOD::CutBookkeeperContainer_v1>>>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.cutLogic": "std::vector<uint32_t>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.cycle": "std::vector<int32_t>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.description": "std::vector<std::string>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.inputStream": "std::vector<std::string>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.isTopFilter": "std::vector<int32_t>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.nAcceptedEvents": "std::vector<uint64_t>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.name": "std::vector<std::string>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.nameIdentifier": "std::vector<uint32_t>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.othersLinks": "std::vector<std::vector<ElementLink<xAOD::CutBookkeeperContainer_v1>>>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.outputStreams": "std::vector<std::vector<std::string>>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.parentLink": "std::vector<ElementLink<xAOD::CutBookkeeperContainer_v1>>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.siblingsLinks": "std::vector<std::vector<ElementLink<xAOD::CutBookkeeperContainer_v1>>>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.sumOfEventWeights": "std::vector<double>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.sumOfEventWeightsSquared": "std::vector<double>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.uniqueIdentifier": "std::vector<uint32_t>",
+    "IncompleteCutBookkeepersAux./IncompleteCutBookkeepersAux.xAOD::AuxContainerBase": "unknown",
+    "StreamDAOD_PHYSLITE": "EventStreamInfo_p3",
+    "SuspectLumiBlocks": "DataVector<xAOD::LumiBlockRange_v1>",
+    "SuspectLumiBlocksAux.": "xAOD::LumiBlockRangeAuxContainer_v1",
+    "SuspectLumiBlocksAux./SuspectLumiBlocksAux.eventsExpected": "std::vector<uint32_t>",
+    "SuspectLumiBlocksAux./SuspectLumiBlocksAux.eventsSeen": "std::vector<uint32_t>",
+    "SuspectLumiBlocksAux./SuspectLumiBlocksAux.startLumiBlockNumber": "std::vector<uint32_t>",
+    "SuspectLumiBlocksAux./SuspectLumiBlocksAux.startRunNumber": "std::vector<uint32_t>",
+    "SuspectLumiBlocksAux./SuspectLumiBlocksAux.stopLumiBlockNumber": "std::vector<uint32_t>",
+    "SuspectLumiBlocksAux./SuspectLumiBlocksAux.stopRunNumber": "std::vector<uint32_t>",
+    "SuspectLumiBlocksAux./SuspectLumiBlocksAux.xAOD::AuxContainerBase": "unknown",
+    "TriggerMenuJson_HLT": "DataVector<xAOD::TriggerMenuJson_v1>",
+    "TriggerMenuJson_HLTAux.": "xAOD::TriggerMenuJsonAuxContainer_v1",
+    "TriggerMenuJson_HLTAux./TriggerMenuJson_HLTAux.key": "std::vector<uint32_t>",
+    "TriggerMenuJson_HLTAux./TriggerMenuJson_HLTAux.name": "std::vector<std::string>",
+    "TriggerMenuJson_HLTAux./TriggerMenuJson_HLTAux.payload": "std::vector<std::string>",
+    "TriggerMenuJson_HLTAux./TriggerMenuJson_HLTAux.xAOD::AuxContainerBase": "unknown",
+    "TriggerMenuJson_HLTPS": "DataVector<xAOD::TriggerMenuJson_v1>",
+    "TriggerMenuJson_HLTPSAux.": "xAOD::TriggerMenuJsonAuxContainer_v1",
+    "TriggerMenuJson_HLTPSAux./TriggerMenuJson_HLTPSAux.key": "std::vector<uint32_t>",
+    "TriggerMenuJson_HLTPSAux./TriggerMenuJson_HLTPSAux.name": "std::vector<std::string>",
+    "TriggerMenuJson_HLTPSAux./TriggerMenuJson_HLTPSAux.payload": "std::vector<std::string>",
+    "TriggerMenuJson_HLTPSAux./TriggerMenuJson_HLTPSAux.xAOD::AuxContainerBase": "unknown",
+    "TriggerMenuJson_L1": "DataVector<xAOD::TriggerMenuJson_v1>",
+    "TriggerMenuJson_L1Aux.": "xAOD::TriggerMenuJsonAuxContainer_v1",
+    "TriggerMenuJson_L1Aux./TriggerMenuJson_L1Aux.key": "std::vector<uint32_t>",
+    "TriggerMenuJson_L1Aux./TriggerMenuJson_L1Aux.name": "std::vector<std::string>",
+    "TriggerMenuJson_L1Aux./TriggerMenuJson_L1Aux.payload": "std::vector<std::string>",
+    "TriggerMenuJson_L1Aux./TriggerMenuJson_L1Aux.xAOD::AuxContainerBase": "unknown",
+    "TriggerMenuJson_L1PS": "DataVector<xAOD::TriggerMenuJson_v1>",
+    "TriggerMenuJson_L1PSAux.": "xAOD::TriggerMenuJsonAuxContainer_v1",
+    "TriggerMenuJson_L1PSAux./TriggerMenuJson_L1PSAux.key": "std::vector<uint32_t>",
+    "TriggerMenuJson_L1PSAux./TriggerMenuJson_L1PSAux.name": "std::vector<std::string>",
+    "TriggerMenuJson_L1PSAux./TriggerMenuJson_L1PSAux.payload": "std::vector<std::string>",
+    "TriggerMenuJson_L1PSAux./TriggerMenuJson_L1PSAux.xAOD::AuxContainerBase": "unknown",
+    "_TagInfo": "IOVMetaDataContainer_p1"
+  },
+  "objects": {
+    "##Links;2": "TTree",
+    "##Links;3": "TTree",
+    "##Params;2": "TTree",
+    "##Params;3": "TTree",
+    "##Shapes;2": "TTree",
+    "##Shapes;3": "TTree",
+    "CollectionTree;1": "TTree",
+    "MetaData;1": "TTree",
+    "MetaDataHdr;1": "TTree",
+    "MetaDataHdrForm;1": "TTree",
+    "POOLCollectionTree;1": "TTree",
+    "POOLContainer;1": "TTree",
+    "POOLContainerForm;1": "TTree"
+  },
+  "ranges": [
+    [
+      0,
+      18571
+    ]
+  ],
+  "reads": [
+    "MetaData/FileMetaDataAux./FileMetaDataAux.productionRelease",
+    "MetaData/FileMetaDataAux./FileMetaDataAux.dataType",
+    "MetaData/FileMetaDataAux./FileMetaDataAux.runNumbers",
+    "MetaData/FileMetaDataAux./FileMetaDataAux.lumiBlocks",
+    "MetaData/CutBookkeepersAux./CutBookkeepersAux.inputStream",
+    "MetaData/FileMetaDataAuxDyn.amiTag",
+    "MetaData/FileMetaDataAuxDyn.conditionsTag",
+    "MetaData/FileMetaDataAuxDyn.geometryVersion",
+    "CollectionTree/EventInfoAuxDyn.runNumber",
+    "CollectionTree/EventInfoAuxDyn.eventNumber",
+    "CollectionTree/EventInfoAuxDyn.lumiBlock"
+  ],
+  "schema": {
+    "AnalysisElectrons": "DataVector<xAOD::Electron_v1>",
+    "AnalysisElectronsAux.": "xAOD::AuxContainerBase",
+    "AnalysisJets": "DataVector<xAOD::Jet_v1>",
+    "AnalysisJetsAux.": "xAOD::AuxContainerBase",
+    "AnalysisJetsAuxDyn.ActiveArea4vec_eta": "std::vector<float>",
+    "AnalysisJetsAuxDyn.ActiveArea4vec_m": "std::vector<float>",
+    "AnalysisJetsAuxDyn.ActiveArea4vec_phi": "std::vector<float>",
+    "AnalysisJetsAuxDyn.ActiveArea4vec_pt": "std::vector<float>",
+    "AnalysisJetsAuxDyn.DFCommonJets_QGTagger_NTracks": "std::vector<int32_t>",
+    "AnalysisJetsAuxDyn.DFCommonJets_QGTagger_TracksC1": "std::vector<float>",
+    "AnalysisJetsAuxDyn.DFCommonJets_QGTagger_TracksWidth": "std::vector<float>",
+    "AnalysisJetsAuxDyn.DFCommonJets_fJvt": "std::vector<float>",
+    "AnalysisJetsAuxDyn.DetectorEta": "std::vector<float>",
+    "AnalysisJetsAuxDyn.EMFrac": "std::vector<float>",
+    "AnalysisJetsAuxDyn.EnergyPerSampling": "std::vector<std::vector<float>>",
+    "AnalysisJetsAuxDyn.GhostMuonSegmentCount": "std::vector<int32_t>",
+    "AnalysisJetsAuxDyn.GhostTrack": "std::vector<std::vector<ElementLink<DataVector<xAOD::IParticle>>>>",
+    "AnalysisJetsAuxDyn.JVFCorr": "std::vector<float>",
+    "AnalysisJetsAuxDyn.JetConstitScaleMomentum_eta": "std::vector<float>",
+    "AnalysisJetsAuxDyn.JetConstitScaleMomentum_m": "std::vector<float>",
+    "AnalysisJetsAuxDyn.JetConstitScaleMomentum_phi": "std::vector<float>",
+    "AnalysisJetsAuxDyn.JetConstitScaleMomentum_pt": "std::vector<float>",
+    "AnalysisJetsAuxDyn.NNJvtPass": "std::vector<int8_t>",
+    "AnalysisJetsAuxDyn.NumTrkPt1000": "std::vector<std::vector<int32_t>>",
+    "AnalysisJetsAuxDyn.NumTrkPt500": "std::vector<std::vector<int32_t>>",
+    "AnalysisJetsAuxDyn.PSFrac": "std::vector<float>",
+    "AnalysisJetsAuxDyn.SumPtChargedPFOPt500": "std::vector<std::vector<float>>",
+    "AnalysisJetsAuxDyn.SumPtTrkPt500": "std::vector<std::vector<float>>",
+    "AnalysisJetsAuxDyn.Timing": "std::vector<float>",
+    "AnalysisJetsAuxDyn.TrackWidthPt1000": "std::vector<std::vector<float>>",
+    "AnalysisJetsAuxDyn.Width": "std::vector<float>",
+    "AnalysisJetsAuxDyn.btaggingLink": "vector<ElementLink<DataVector<xAOD::BTagging_v1> > >",
+    "AnalysisJetsAuxDyn.btaggingLink/AnalysisJetsAuxDyn.btaggingLink.m_persIndex": "uint32_t[]",
+    "AnalysisJetsAuxDyn.btaggingLink/AnalysisJetsAuxDyn.btaggingLink.m_persKey": "uint32_t[]",
+    "AnalysisJetsAuxDyn.eta": "std::vector<float>",
+    "AnalysisJetsAuxDyn.m": "std::vector<float>",
+    "AnalysisJetsAuxDyn.phi": "std::vector<float>",
+    "AnalysisJetsAuxDyn.pt": "std::vector<float>",
+    "AnalysisLargeRJets": "DataVector<xAOD::Jet_v1>",
+    "AnalysisLargeRJetsAux.": "xAOD::AuxContainerBase",
+    "AnalysisLargeRJetsAuxDyn.C2": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.D2": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.DetectorEta": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.ECF1": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.ECF2": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.ECF3": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.GN2Xv01_phbb": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.GN2Xv01_phcc": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.GN2Xv01_pqcd": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.GN2Xv01_ptop": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.JetConstitScaleMomentum_eta": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.JetConstitScaleMomentum_m": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.JetConstitScaleMomentum_phi": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.JetConstitScaleMomentum_pt": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.Parent": "vector<ElementLink<DataVector<xAOD::Jet_v1> > >",
+    "AnalysisLargeRJetsAuxDyn.Parent/AnalysisLargeRJetsAuxDyn.Parent.m_persIndex": "uint32_t[]",
+    "AnalysisLargeRJetsAuxDyn.Parent/AnalysisLargeRJetsAuxDyn.Parent.m_persKey": "uint32_t[]",
+    "AnalysisLargeRJetsAuxDyn.Qw": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.Split12": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.Split23": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.Tau1_wta": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.Tau2_wta": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.Tau3_wta": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.constituentLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::IParticle>>>>",
+    "AnalysisLargeRJetsAuxDyn.eta": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.m": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.phi": "std::vector<float>",
+    "AnalysisLargeRJetsAuxDyn.pt": "std::vector<float>",
+    "AnalysisMuons": "DataVector<xAOD::Muon_v1>",
+    "AnalysisMuonsAux.": "xAOD::AuxContainerBase",
+    "AnalysisPhotons": "DataVector<xAOD::Photon_v1>",
+    "AnalysisPhotonsAux.": "xAOD::AuxContainerBase",
+    "AnalysisPhotonsAuxDyn.DFCommonPhotonsCleaning": "std::vector<int8_t>",
+    "AnalysisPhotonsAuxDyn.DFCommonPhotonsCleaningNoTime": "std::vector<int8_t>",
+    "AnalysisPhotonsAuxDyn.DFCommonPhotonsIsEMLoose": "std::vector<int8_t>",
+    "AnalysisPhotonsAuxDyn.DFCommonPhotonsIsEMTight": "std::vector<int8_t>",
+    "AnalysisPhotonsAuxDyn.DFCommonPhotonsIsEMTightIsEMValue": "std::vector<uint32_t>",
+    "AnalysisPhotonsAuxDyn.OQ": "std::vector<uint32_t>",
+    "AnalysisPhotonsAuxDyn.ambiguityLink": "vector<ElementLink<DataVector<xAOD::Egamma_v1> > >",
+    "AnalysisPhotonsAuxDyn.ambiguityLink/AnalysisPhotonsAuxDyn.ambiguityLink.m_persIndex": "uint32_t[]",
+    "AnalysisPhotonsAuxDyn.ambiguityLink/AnalysisPhotonsAuxDyn.ambiguityLink.m_persKey": "uint32_t[]",
+    "AnalysisPhotonsAuxDyn.author": "std::vector<uint16_t>",
+    "AnalysisPhotonsAuxDyn.caloClusterLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::CaloCluster_v1>>>>",
+    "AnalysisPhotonsAuxDyn.eta": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.f1": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.m": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.phi": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.pt": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.ptcone20": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.topoetcone20": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.topoetcone20ptCorrection": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.topoetcone40": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.topoetcone40ptCorrection": "std::vector<float>",
+    "AnalysisPhotonsAuxDyn.vertexLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::Vertex_v1>>>>",
+    "AnalysisSiHitElectrons": "DataVector<xAOD::Electron_v1>",
+    "AnalysisSiHitElectronsAux.": "xAOD::AuxContainerBase",
+    "AnalysisTauJets": "DataVector<xAOD::TauJet_v3>",
+    "AnalysisTauJetsAux.": "xAOD::AuxContainerBase",
+    "AnalysisTauJetsAuxDyn.EleRNNLoose_v1": "std::vector<int8_t>",
+    "AnalysisTauJetsAuxDyn.EleRNNMedium_v1": "std::vector<int8_t>",
+    "AnalysisTauJetsAuxDyn.EleRNNTight_v1": "std::vector<int8_t>",
+    "AnalysisTauJetsAuxDyn.JetDeepSetLoose": "std::vector<int8_t>",
+    "AnalysisTauJetsAuxDyn.JetDeepSetMedium": "std::vector<int8_t>",
+    "AnalysisTauJetsAuxDyn.JetDeepSetScore": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.JetDeepSetScoreTrans": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.JetDeepSetTight": "std::vector<int8_t>",
+    "AnalysisTauJetsAuxDyn.JetDeepSetVeryLoose": "std::vector<int8_t>",
+    "AnalysisTauJetsAuxDyn.NNDecayMode": "std::vector<int32_t>",
+    "AnalysisTauJetsAuxDyn.PanTau_DecayMode": "std::vector<int32_t>",
+    "AnalysisTauJetsAuxDyn.RNNEleScore": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.RNNEleScoreSigTrans_v1": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.RNNJetScore": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.RNNJetScoreSigTrans": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.charge": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.eta": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.etaFinalCalib": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.etaTauEnergyScale": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.isTauFlags": "std::vector<uint32_t>",
+    "AnalysisTauJetsAuxDyn.m": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.phi": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.pt": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.ptFinalCalib": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.ptTauEnergyScale": "std::vector<float>",
+    "AnalysisTauJetsAuxDyn.tauTrackLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::TauTrack_v1>>>>",
+    "AnalysisTauJetsAuxDyn.vertexLink": "vector<ElementLink<DataVector<xAOD::Vertex_v1> > >",
+    "AnalysisTauJetsAuxDyn.vertexLink/AnalysisTauJetsAuxDyn.vertexLink.m_persIndex": "uint32_t[]",
+    "AnalysisTauJetsAuxDyn.vertexLink/AnalysisTauJetsAuxDyn.vertexLink.m_persKey": "uint32_t[]",
+    "AnalysisTrigMatch_HLT_2e12_lhloose_L12EM10VH": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2e12_lhloose_L12EM10VHAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_2e12_lhloose_nodeta_L12EM10VH": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2e12_lhloose_nodeta_L12EM10VHAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_2e12_lhloose_nodphires_L12EM10VH": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2e12_lhloose_nodphires_L12EM10VHAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_2mu10": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2mu10Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_2mu14": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2mu14Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_2mu4_bJpsimumu": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2mu4_bJpsimumuAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_2mu4_bUpsimumu": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2mu4_bUpsimumuAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_2mu6_bJpsimumu": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2mu6_bJpsimumuAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_2mu6_bUpsimumu": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_2mu6_bUpsimumuAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_3mu6": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_3mu6Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_3mu6_msonly": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_3mu6_msonlyAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e120_lhloose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e120_lhlooseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e120_lhloose_nod0": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e120_lhloose_nod0Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e120_loose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e120_looseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_iloose_tau25_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_iloose_tau25_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_nod0_iloose_tau25_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_nod0_iloose_tau25_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_nod0_tau80_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_nod0_tau80_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_tau25_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_tau25_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_tau80_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e17_lhmedium_tau80_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e17_medium_iloose_tau25_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e17_medium_iloose_tau25_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e17_medium_tau25_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e17_medium_tau25_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e17_medium_tau80_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e17_medium_tau80_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e24_lhmedium_iloose_L1EM20VH": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e24_lhmedium_iloose_L1EM20VHAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e24_lhmedium_nod0_iloose_L1EM20VH": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e24_lhmedium_nod0_iloose_L1EM20VHAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e24_lhtight_nod0_iloose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e24_lhtight_nod0_ilooseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e24_medium_iloose_L1EM20VH": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e24_medium_iloose_L1EM20VHAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e26_lhtight_iloose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e26_lhtight_ilooseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e60_lhmedium": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e60_lhmediumAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e60_lhmedium_nod0": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e60_lhmedium_nod0Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_e60_medium": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_e60_mediumAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_g120_loose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_g120_looseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_g35_loose_g25_loose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_g35_loose_g25_looseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_id_cosmicid_L1MU11_EMPTY": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_id_cosmicid_L1MU11_EMPTYAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu10": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu10Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu10_bJpsi_Trkloose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu10_bJpsi_TrklooseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu14": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu14Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu14_iloose_tau25_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu14_iloose_tau25_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu14_iloose_tau35_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu14_iloose_tau35_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu14_tau25_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu14_tau25_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu14_tau35_medium1_tracktwo": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu14_tau35_medium1_tracktwoAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu18": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu18Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu18_2mu4noL1": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu18_2mu4noL1Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu18_mu8noL1": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu18_mu8noL1Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu20": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu20Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu20_2mu4noL1": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu20_2mu4noL1Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu20_iloose_L1MU15": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu20_iloose_L1MU15Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu20_mu8noL1": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu20_mu8noL1Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu22": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu22Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu22_mu8noL1": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu22_mu8noL1Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu24": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu24Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu24_imedium": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu24_imediumAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu4": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu4Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu4_bJpsi_Trkloose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu4_bJpsi_TrklooseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu50": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu50Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu6": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu60_0eta105_msonly": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu60_0eta105_msonlyAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu6Aux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu6_bJpsi_Trkloose": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu6_bJpsi_TrklooseAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu6_idperf": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu6_idperfAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu6_iloose_mu6_11invm24_noos": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu6_iloose_mu6_11invm24_noosAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu6_mu4_bJpsimumu": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu6_mu4_bJpsimumuAux.": "xAOD::AuxContainerBase",
+    "AnalysisTrigMatch_HLT_mu6_mu4_bUpsimumu": "DataVector<xAOD::TrigComposite_v1>",
+    "AnalysisTrigMatch_HLT_mu6_mu4_bUpsimumuAux.": "xAOD::AuxContainerBase",
+    "AntiKt10UFOCSSKJets": "DataVector<xAOD::Jet_v1>",
+    "AntiKt10UFOCSSKJetsAux.": "xAOD::JetAuxContainer_v1",
+    "AntiKt10UFOCSSKJetsAux./AntiKt10UFOCSSKJetsAux.constituentLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::IParticle>>>>",
+    "AntiKt10UFOCSSKJetsAux./AntiKt10UFOCSSKJetsAux.constituentWeights": "std::vector<std::vector<float>>",
+    "AntiKt10UFOCSSKJetsAux./AntiKt10UFOCSSKJetsAux.eta": "std::vector<float>",
+    "AntiKt10UFOCSSKJetsAux./AntiKt10UFOCSSKJetsAux.m": "std::vector<float>",
+    "AntiKt10UFOCSSKJetsAux./AntiKt10UFOCSSKJetsAux.phi": "std::vector<float>",
+    "AntiKt10UFOCSSKJetsAux./AntiKt10UFOCSSKJetsAux.pt": "std::vector<float>",
+    "AntiKt10UFOCSSKJetsAux./AntiKt10UFOCSSKJetsAux.xAOD::AuxContainerBase": "unknown",
+    "AntiKt10UFOCSSKJetsAuxDyn.GhostAntiKtVR30Rmax4Rmin02PV0TrackJets": "std::vector<std::vector<ElementLink<DataVector<xAOD::IParticle>>>>",
+    "BTagging_AntiKt4EMPFlow": "DataVector<xAOD::BTagging_v1>",
+    "BTagging_AntiKt4EMPFlowAux.": "xAOD::AuxContainerBase",
+    "BTagging_AntiKt4EMPFlowAuxDyn.DL1dv01_pb": "std::vector<float>",
+    "BTagging_AntiKt4EMPFlowAuxDyn.DL1dv01_pc": "std::vector<float>",
+    "BTagging_AntiKt4EMPFlowAuxDyn.DL1dv01_pu": "std::vector<float>",
+    "BTagging_AntiKt4EMPFlowAuxDyn.GN2v00_pb": "std::vector<float>",
+    "BTagging_AntiKt4EMPFlowAuxDyn.GN2v00_pc": "std::vector<float>",
+    "BTagging_AntiKt4EMPFlowAuxDyn.GN2v00_pu": "std::vector<float>",
+    "BTagging_AntiKtVR30Rmax4Rmin02Track": "DataVector<xAOD::BTagging_v1>",
+    "BTagging_AntiKtVR30Rmax4Rmin02TrackAux.": "xAOD::AuxContainerBase",
+    "CombinedMuonTrackParticles": "DataVector<xAOD::TrackParticle_v1>",
+    "CombinedMuonTrackParticlesAux.": "xAOD::AuxContainerBase",
+    "EventInfo": "xAOD::EventInfo_v1",
+    "EventInfoAux.": "xAOD::AuxInfoBase",
+    "EventInfoAuxDyn.DFCommonJets_BCIDDistanceFromFront": "int32_t",
+    "EventInfoAuxDyn.DFCommonJets_BCIDDistanceTail": "int32_t",
+    "EventInfoAuxDyn.DFCommonJets_BCIDGapAfterTrain": "int32_t",
+    "EventInfoAuxDyn.DFCommonJets_BCIDGapAfterTrainMinus12": "int32_t",
+    "EventInfoAuxDyn.DFCommonJets_BCIDGapBeforeTrain": "int32_t",
+    "EventInfoAuxDyn.DFCommonJets_BCIDGapBeforeTrainMinus12": "int32_t",
+    "EventInfoAuxDyn.DFCommonJets_BCIDType": "int32_t",
+    "EventInfoAuxDyn.DFCommonJets_BCIDTypeMinus12": "int32_t",
+    "EventInfoAuxDyn.DFCommonJets_eventClean_LooseBad": "int8_t",
+    "EventInfoAuxDyn.DFCommonJets_eventClean_LooseBadLLP": "int8_t",
+    "EventInfoAuxDyn.DFCommonJets_isBadBatman": "int8_t",
+    "EventInfoAuxDyn.actualInteractionsPerCrossing": "float",
+    "EventInfoAuxDyn.averageInteractionsPerCrossing": "float",
+    "EventInfoAuxDyn.bcid": "uint32_t",
+    "EventInfoAuxDyn.beamPosSigmaX": "float",
+    "EventInfoAuxDyn.beamPosSigmaXY": "float",
+    "EventInfoAuxDyn.beamPosSigmaY": "float",
+    "EventInfoAuxDyn.beamPosSigmaZ": "float",
+    "EventInfoAuxDyn.beamPosX": "float",
+    "EventInfoAuxDyn.beamPosY": "float",
+    "EventInfoAuxDyn.beamPosZ": "float",
+    "EventInfoAuxDyn.beamStatus": "uint32_t",
+    "EventInfoAuxDyn.beamTiltXZ": "float",
+    "EventInfoAuxDyn.beamTiltYZ": "float",
+    "EventInfoAuxDyn.coreFlags": "uint32_t",
+    "EventInfoAuxDyn.detDescrTags": "vector<pair<string,string> >",
+    "EventInfoAuxDyn.detDescrTags/EventInfoAuxDyn.detDescrTags.first": "std::string[]",
+    "EventInfoAuxDyn.detDescrTags/EventInfoAuxDyn.detDescrTags.second": "std::string[]",
+    "EventInfoAuxDyn.eventNumber": "uint64_t",
+    "EventInfoAuxDyn.eventTypeBitmask": "uint32_t",
+    "EventInfoAuxDyn.forwardDetFlags": "uint32_t",
+    "EventInfoAuxDyn.hardScatterVertexLink": "ElementLink<DataVector<xAOD::Vertex_v1> >",
+    "EventInfoAuxDyn.hardScatterVertexLink/EventInfoAuxDyn.hardScatterVertexLink": "unknown",
+    "EventInfoAuxDyn.larFlags": "uint32_t",
+    "EventInfoAuxDyn.lumiBlock": "uint32_t",
+    "EventInfoAuxDyn.lumiFlags": "uint32_t",
+    "EventInfoAuxDyn.mcChannelNumber": "uint32_t",
+    "EventInfoAuxDyn.mcEventNumber": "uint64_t",
+    "EventInfoAuxDyn.mcEventWeights": "std::vector<float>",
+    "EventInfoAuxDyn.muonFlags": "uint32_t",
+    "EventInfoAuxDyn.pixelFlags": "uint32_t",
+    "EventInfoAuxDyn.runNumber": "uint32_t",
+    "EventInfoAuxDyn.sctFlags": "uint32_t",
+    "EventInfoAuxDyn.tileFlags": "uint32_t",
+    "EventInfoAuxDyn.timeStamp": "uint32_t",
+    "EventInfoAuxDyn.timeStampNSOffset": "uint32_t",
+    "EventInfoAuxDyn.trtFlags": "uint32_t",
+    "ExtrapolatedMuonTrackParticles": "DataVector<xAOD::TrackParticle_v1>",
+    "ExtrapolatedMuonTrackParticlesAux.": "xAOD::AuxContainerBase",
+    "ExtrapolatedMuonTrackParticlesAuxDyn.d0": "std::vector<float>",
+    "ExtrapolatedMuonTrackParticlesAuxDyn.definingParametersCovMatrixDiag": "std::vector<std::vector<float>>",
+    "ExtrapolatedMuonTrackParticlesAuxDyn.definingParametersCovMatrixOffDiag": "std::vector<std::vector<float>>",
+    "ExtrapolatedMuonTrackParticlesAuxDyn.phi": "std::vector<float>",
+    "ExtrapolatedMuonTrackParticlesAuxDyn.qOverP": "std::vector<float>",
+    "ExtrapolatedMuonTrackParticlesAuxDyn.theta": "std::vector<float>",
+    "ExtrapolatedMuonTrackParticlesAuxDyn.vz": "std::vector<float>",
+    "ExtrapolatedMuonTrackParticlesAuxDyn.z0": "std::vector<float>",
+    "FourLeptonVertices": "DataVector<xAOD::Vertex_v1>",
+    "FourLeptonVerticesAux.": "xAOD::AuxContainerBase",
+    "GSFConversionVertices": "DataVector<xAOD::Vertex_v1>",
+    "GSFConversionVerticesAux.": "xAOD::AuxContainerBase",
+    "GSFTrackParticles": "DataVector<xAOD::TrackParticle_v1>",
+    "GSFTrackParticlesAux.": "xAOD::AuxContainerBase",
+    "InDetTrackParticles": "DataVector<xAOD::TrackParticle_v1>",
+    "InDetTrackParticlesAux.": "xAOD::AuxContainerBase",
+    "InDetTrackParticlesAuxDyn.TTVA_AMVFVertices": "std::vector<std::vector<ElementLink<DataVector<xAOD::Vertex_v1>>>>",
+    "InDetTrackParticlesAuxDyn.TTVA_AMVFWeights": "std::vector<std::vector<float>>",
+    "InDetTrackParticlesAuxDyn.chiSquared": "std::vector<float>",
+    "InDetTrackParticlesAuxDyn.d0": "std::vector<float>",
+    "InDetTrackParticlesAuxDyn.definingParametersCovMatrixDiag": "std::vector<std::vector<float>>",
+    "InDetTrackParticlesAuxDyn.definingParametersCovMatrixOffDiag": "std::vector<std::vector<float>>",
+    "InDetTrackParticlesAuxDyn.numberDoF": "std::vector<float>",
+    "InDetTrackParticlesAuxDyn.numberOfInnermostPixelLayerHits": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfPixelDeadSensors": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfPixelHits": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfPixelHoles": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfPixelSharedHits": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfSCTDeadSensors": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfSCTHits": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfSCTHoles": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfSCTSharedHits": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfTRTHits": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.numberOfTRTOutliers": "std::vector<uint8_t>",
+    "InDetTrackParticlesAuxDyn.phi": "std::vector<float>",
+    "InDetTrackParticlesAuxDyn.qOverP": "std::vector<float>",
+    "InDetTrackParticlesAuxDyn.theta": "std::vector<float>",
+    "InDetTrackParticlesAuxDyn.vz": "std::vector<float>",
+    "InDetTrackParticlesAuxDyn.z0": "std::vector<float>",
+    "Kt4EMPFlowEventShape": "xAOD::EventShape_v1",
+    "Kt4EMPFlowEventShapeAux.": "xAOD::AuxInfoBase",
+    "Kt4EMPFlowEventShapeAuxDyn.Density": "float",
+    "METAssoc_AnalysisMET": "xAOD::MissingETAssociationMap_v1",
+    "METAssoc_AnalysisMETAux.": "xAOD::MissingETAuxAssociationMap_v2",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.cale": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.calkey": "std::vector<std::vector<uint64_t>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.calpx": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.calpy": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.calpz": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.calsumpt": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.isMisc": "std::vector<int8_t>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.jetLink": "std::vector<ElementLink<DataVector<xAOD::Jet_v1>>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.jettrke": "std::vector<float>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.jettrkpx": "std::vector<float>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.jettrkpy": "std::vector<float>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.jettrkpz": "std::vector<float>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.jettrksumpt": "std::vector<float>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.objectLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::IParticle>>>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.overlapIndices": "std::vector<std::vector<std::vector<uint64_t>>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.overlapTypes": "std::vector<std::vector<std::vector<uint8_t>>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.trke": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.trkkey": "std::vector<std::vector<uint64_t>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.trkpx": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.trkpy": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.trkpz": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.trksumpt": "std::vector<std::vector<float>>",
+    "METAssoc_AnalysisMETAux./METAssoc_AnalysisMETAux.xAOD::AuxContainerBase": "unknown",
+    "MET_Core_AnalysisMET": "xAOD::MissingETContainer_v1",
+    "MET_Core_AnalysisMETAux.": "xAOD::AuxContainerBase",
+    "MET_Core_AnalysisMETAuxDyn.mpx": "std::vector<float>",
+    "MET_Core_AnalysisMETAuxDyn.mpy": "std::vector<float>",
+    "MET_Core_AnalysisMETAuxDyn.name": "std::vector<std::string>",
+    "MET_Core_AnalysisMETAuxDyn.source": "std::vector<uint64_t>",
+    "MET_Core_AnalysisMETAuxDyn.sumet": "std::vector<float>",
+    "MuonSpectrometerTrackParticles": "DataVector<xAOD::TrackParticle_v1>",
+    "MuonSpectrometerTrackParticlesAux.": "xAOD::AuxContainerBase",
+    "MuonSpectrometerTrackParticlesAuxDyn.d0": "std::vector<float>",
+    "MuonSpectrometerTrackParticlesAuxDyn.definingParametersCovMatrixDiag": "std::vector<std::vector<float>>",
+    "MuonSpectrometerTrackParticlesAuxDyn.definingParametersCovMatrixOffDiag": "std::vector<std::vector<float>>",
+    "MuonSpectrometerTrackParticlesAuxDyn.phi": "std::vector<float>",
+    "MuonSpectrometerTrackParticlesAuxDyn.qOverP": "std::vector<float>",
+    "MuonSpectrometerTrackParticlesAuxDyn.theta": "std::vector<float>",
+    "MuonSpectrometerTrackParticlesAuxDyn.vz": "std::vector<float>",
+    "MuonSpectrometerTrackParticlesAuxDyn.z0": "std::vector<float>",
+    "PrimaryVertices": "DataVector<xAOD::Vertex_v1>",
+    "PrimaryVerticesAux.": "xAOD::AuxContainerBase",
+    "PrimaryVerticesAuxDyn.neutralParticleLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::NeutralParticle_v1>>>>",
+    "PrimaryVerticesAuxDyn.trackParticleLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::TrackParticle_v1>>>>",
+    "PrimaryVerticesAuxDyn.vertexType": "std::vector<int16_t>",
+    "PrimaryVerticesAuxDyn.x": "std::vector<float>",
+    "PrimaryVerticesAuxDyn.y": "std::vector<float>",
+    "PrimaryVerticesAuxDyn.z": "std::vector<float>",
+    "TauTracks": "DataVector<xAOD::TauTrack_v1>",
+    "TauTracksAux.": "xAOD::AuxContainerBase",
+    "TauTracksAuxDyn.eta": "std::vector<float>",
+    "TauTracksAuxDyn.flagSet": "std::vector<uint16_t>",
+    "TauTracksAuxDyn.phi": "std::vector<float>",
+    "TauTracksAuxDyn.pt": "std::vector<float>",
+    "TauTracksAuxDyn.trackLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::TrackParticle_v1>>>>",
+    "TrigConfKeys": "xAOD::TrigConfKeys_v1",
+    "egammaClusters": "DataVector<xAOD::CaloCluster_v1>",
+    "egammaClustersAux.": "xAOD::AuxContainerBase",
+    "egammaClustersAuxDyn.ETA2CALOFRAME": "std::vector<float>",
+    "egammaClustersAuxDyn.ETACALOFRAME": "std::vector<float>",
+    "egammaClustersAuxDyn.PHI2CALOFRAME": "std::vector<float>",
+    "egammaClustersAuxDyn.PHICALOFRAME": "std::vector<float>",
+    "egammaClustersAuxDyn.calE": "std::vector<float>",
+    "egammaClustersAuxDyn.calEta": "std::vector<float>",
+    "egammaClustersAuxDyn.calM": "std::vector<float>",
+    "egammaClustersAuxDyn.calPhi": "std::vector<float>",
+    "egammaClustersAuxDyn.constituentClusterLinks": "std::vector<std::vector<ElementLink<DataVector<xAOD::CaloCluster_v1>>>>",
+    "egammaClustersAuxDyn.e_sampl": "std::vector<std::vector<float>>",
+    "egammaClustersAuxDyn.eta_sampl": "std::vector<std::vector<float>>",
+    "index_ref": "int64_t",
+    "xTrigDecision": "xAOD::TrigDecision_v1",
+    "xTrigDecisionAux.": "xAOD::TrigDecisionAuxInfo_v1",
+    "xTrigDecisionAux./xTrigDecisionAux.bgCode": "int8_t",
+    "xTrigDecisionAux./xTrigDecisionAux.efErrorBits": "uint32_t",
+    "xTrigDecisionAux./xTrigDecisionAux.efPassedPhysics": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.efPassedRaw": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.efPassedThrough": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.efPrescaled": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.efResurrected": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.efTruncated": "bool",
+    "xTrigDecisionAux./xTrigDecisionAux.lvl2ErrorBits": "uint32_t",
+    "xTrigDecisionAux./xTrigDecisionAux.lvl2PassedPhysics": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.lvl2PassedRaw": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.lvl2PassedThrough": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.lvl2Prescaled": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.lvl2Resurrected": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.lvl2Truncated": "bool",
+    "xTrigDecisionAux./xTrigDecisionAux.smk": "uint32_t",
+    "xTrigDecisionAux./xTrigDecisionAux.tap": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.tav": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.tbp": "std::vector<uint32_t>",
+    "xTrigDecisionAux./xTrigDecisionAux.xAOD::AuxInfoBase": "unknown"
+  },
+  "schema_mismatch": [
+    "AnalysisElectronsAuxDyn.pt",
+    "AnalysisElectronsAuxDyn.eta",
+    "AnalysisElectronsAuxDyn.phi",
+    "AnalysisElectronsAuxDyn.m",
+    "AnalysisMuonsAuxDyn.pt",
+    "AnalysisMuonsAuxDyn.eta",
+    "AnalysisMuonsAuxDyn.phi"
+  ],
+  "shared_blocks": 0,
+  "uproot": "5.7.9",
+  "window_overlap": false,
+  "within": 0,
+  "writer": "6.28/10",
+  "wrong_run": 0
+}

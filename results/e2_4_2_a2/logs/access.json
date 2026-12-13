@@ -1,0 +1,45 @@
+[
+  {
+    "adler": "adler32:218c15bf",
+    "checksum": "adler32:218c15bf",
+    "elapsed_cumulative": 654.2743936999905,
+    "file": "b20d9aa3-409c-496d-8b0e-029a95c8df3c",
+    "payload": 373734112,
+    "range_error": "range unsupported",
+    "requests": 2,
+    "sha256": "54b0dcfb1ee4c09ab8ac09717dab174ef6a0b855a5f813381c95c32e5686391b",
+    "url": "https://opendata.cern.ch/record/80000/files/data15_13TeV_Run_00283608_file_index.json_5"
+  },
+  {
+    "checksum": "adler32:e1b32c35",
+    "elapsed_cumulative": 3165.9662524999876,
+    "file": "2c5053a9-3824-48d5-8ef7-29741d10a7bd",
+    "payload": 1080080476,
+    "range_error": "range unsupported",
+    "requests": 2,
+    "stage_error": "short stage",
+    "url": "https://opendata.cern.ch/record/80001/files/data16_13TeV_Run_00304006_file_index.json_116"
+  },
+  {
+    "adler": "adler32:09760a13",
+    "checksum": "adler32:09760a13",
+    "elapsed_cumulative": 3245.686461999998,
+    "file": "fe9bec44-a939-4844-a708-025e2d4b7772",
+    "payload": 28222933,
+    "range_error": "range unsupported",
+    "requests": 2,
+    "sha256": "9a241355a0cf0a9687a70478e8e24cfb3e092536466659a69bf182430eaa07d7",
+    "url": "https://opendata.cern.ch/record/80000/files/data15_13TeV_Run_00266904_file_index.json_0"
+  },
+  {
+    "adler": "adler32:e01f40ff",
+    "checksum": "adler32:e01f40ff",
+    "elapsed_cumulative": 4426.108960599988,
+    "file": "660a9bb9-f3a6-4502-87dd-016d91b62bb0",
+    "payload": 723168561,
+    "range_error": "range unsupported",
+    "requests": 2,
+    "sha256": "a783108b4056daf8c339721ff2e711a899cc41a8f1ffb8b209861b3b27ccff26",
+    "url": "https://opendata.cern.ch/record/80001/files/data16_13TeV_Run_00300487_file_index.json_105"
+  }
+]

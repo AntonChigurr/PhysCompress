@@ -1,0 +1,290 @@
+[
+  {
+    "cluster": "2015/283608",
+    "file": "b20d9aa3-409c-496d-8b0e-029a95c8df3c",
+    "policy": "C",
+    "status": "policy unresolved"
+  },
+  {
+    "cluster": "2016/304006",
+    "file": "2c5053a9-3824-48d5-8ef7-29741d10a7bd",
+    "policy": "C",
+    "status": "inaccessible"
+  },
+  {
+    "cluster": "2015/266904",
+    "file": "fe9bec44-a939-4844-a708-025e2d4b7772",
+    "policy": "C",
+    "status": "rejected schema"
+  },
+  {
+    "cluster": "2016/300487",
+    "file": "660a9bb9-f3a6-4502-87dd-016d91b62bb0",
+    "policy": "C",
+    "status": "policy unresolved"
+  },
+  {
+    "cluster": "2015/276689",
+    "file": "da77976c-c0b8-4139-a26a-3c852d681ed4",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/310247",
+    "file": "ba655053-0e36-4965-9ff6-92c255633560",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/281712",
+    "file": "d8282445-1363-404f-9975-26f43386b95d",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/298687",
+    "file": "fd3271c6-b8e7-457d-b59f-cf53dd711705",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/283429",
+    "file": "e2af70b3-ad3c-4185-80b2-eb6af9bd4def",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/303817",
+    "file": "d388c56b-6cf2-4416-8c7d-919202b47f14",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/267385",
+    "file": "46a2e8da-8f6a-4cb6-9e59-2b344f8721d5",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/311071",
+    "file": "e6a77fc8-e11d-4628-a1f6-cb6dc3b3a73f",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/267162",
+    "file": "37a0e795-00b9-41b0-92d1-51cd79ac6051",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/298609",
+    "file": "c525c500-8ddc-4116-9922-8a2d1262fcd2",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/278880",
+    "file": "3e22569e-bbc9-4d04-a858-310b1eb3c783",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/302137",
+    "file": "977366f6-b8ea-45ab-a603-f30f3cbbe085",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/271421",
+    "file": "9332945f-d4b0-4edc-a009-d2e4f61169fe",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/310341",
+    "file": "f064091a-fa07-4560-8ca4-c42fb6bfd779",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/280231",
+    "file": "bc9b4307-0852-4016-b836-f137f78f6de0",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/302737",
+    "file": "3ca25c40-3385-40fc-8d9a-ad0d78481948",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/282455",
+    "file": "e6643f16-5970-478b-bd74-8b4efcca4fe8",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/298591",
+    "file": "1396f422-a902-43bb-8e9d-c7dc0a24547b",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/281327",
+    "file": "c68603ff-7726-4ee2-bcc5-2519a8392515",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/304308",
+    "file": "946addb7-0865-4893-802e-06be909516fb",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/276183",
+    "file": "41aa6d1c-3067-478a-a6dd-70178e86aac0",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/300418",
+    "file": "6a3253de-7ca4-40bf-bb84-bce81a771d70",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/276336",
+    "file": "f11538ce-2c4f-4f15-9b91-5d4db4f777d5",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/306657",
+    "file": "86a83c88-7a59-47e3-aaf6-8d6b876ba8cc",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/267638",
+    "file": "c6768a3f-407e-41ff-b335-72f9e3d942bb",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/307935",
+    "file": "c1162921-f5a7-4bbf-b985-e0b16a44f66e",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/281070",
+    "file": "9314851f-ca3a-4cbf-87c0-f0ca95acac04",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/310781",
+    "file": "9ffa3f0b-c051-42e7-b116-b27cf3f86fcb",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/283270",
+    "file": "68354bd7-bbfc-47d0-8efa-9d0b3b5851f8",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/300600",
+    "file": "7033062a-1e19-46e0-abfa-858e5a341bed",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/281075",
+    "file": "e73f6631-7b62-4cfd-a3db-874a62e4eb44",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/301912",
+    "file": "f82f376f-1616-497f-9e0b-0181beeeb47b",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/283780",
+    "file": "98a1b277-8e07-4f89-a567-63ef0fd1d057",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/303832",
+    "file": "fd82510f-48c7-44ef-a3f9-d3e57beaade4",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/278727",
+    "file": "4ee3e6e6-c0d8-4985-bd2b-72e442e7ea2a",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/310210",
+    "file": "52220466-c973-4fe7-8609-20f115d6deb2",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/283155",
+    "file": "28ab89e2-65bb-43f6-af61-2c77d7914701",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/306419",
+    "file": "7d115655-d3e9-47e9-9519-278c4e9611a6",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/284285",
+    "file": "80d2462f-fe47-4548-9188-09d91c18497d",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/299055",
+    "file": "82451bf8-d135-4fd0-aaa2-49d33ad5f905",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/267367",
+    "file": "fc0eb1ba-8598-47fe-83d2-d11389de3282",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/310405",
+    "file": "dd707d38-3d00-4927-8ab5-a452f2f4eaf6",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2015/281143",
+    "file": "f90ed4c3-2a7a-4307-b4d9-6cf75482e1b2",
+    "policy": "C",
+    "status": "pending"
+  },
+  {
+    "cluster": "2016/309674",
+    "file": "22958d1e-9600-40f2-8b1c-9005868aba8b",
+    "policy": "C",
+    "status": "pending"
+  }
+]

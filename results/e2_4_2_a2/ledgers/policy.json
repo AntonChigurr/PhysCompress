@@ -1,0 +1,8 @@
+{
+  "A": {
+    "d661cf42-bd11-416c-b6a4-c4633037a9e4": "development prefix only"
+  },
+  "B": {},
+  "C": "All unresolved A frame rows, including unsupported schemas. No certification.",
+  "evidence": "E2_4_2_A2_PROVENANCE_RESOLUTION.md"
+}

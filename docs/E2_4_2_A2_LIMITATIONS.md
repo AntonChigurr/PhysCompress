@@ -1,0 +1,5 @@
+# Conditions before evaluation
+
+Keep the [original conditional protocol](E2_4_2_VALIDATION_PROTOCOL.md) at one million events, 20 clusters per year and 25 windows of 1,000 per cluster. Neither the primary nor a 200,000-event design with five windows per cluster meets admission. Fewer windows preserve cluster diversity but reduce within-run coverage and can increase variability of paired totals and fallback denominators. No power guarantee. Any change requires a separately committed pre-evaluation protocol.
+
+Resolve Main stream and production lineage with [ATLAS support](ATLAS_SUPPORT_REQUEST.md), verify accessor applicability, bind every source to a reviewed policy, obtain complete identity and exclusion coverage, assess shared fills and dependence, demonstrate bounded staging and freeze a reproducible eligible draw before any physics access. The measured access sample is too small to estimate population failure rates. Neither cached indices nor three local inspections establish release-wide completeness. The interrupted file is unverified and unusable. No evidence of duplicates in inspected keys gives no assurance about uninspected files.

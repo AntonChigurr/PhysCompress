@@ -1,0 +1,26 @@
+{
+  "CutBookkeepersAux./CutBookkeepersAux.inputStream": [
+    [
+      "StreamAOD",
+      "StreamAOD",
+      "StreamAOD",
+      "StreamAOD"
+    ]
+  ],
+  "FileMetaDataAux./FileMetaDataAux.lumiBlocks": [
+    [
+      12
+    ]
+  ],
+  "FileMetaDataAux./FileMetaDataAux.runNumbers": [
+    [
+      283608
+    ]
+  ],
+  "FileMetaDataAuxDyn.conditionsTag": [
+    "CONDBR2-BLKPA-RUN2-09"
+  ],
+  "FileMetaDataAuxDyn.geometryVersion": [
+    "ATLAS-R2-2016-01-00-01"
+  ]
+}
