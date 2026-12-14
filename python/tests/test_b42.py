@@ -68,3 +68,21 @@ def test_missing_method():
     with pytest.raises(KeyError):
         stats.vector({"methods":{}})
 
+def test_b42_evidence():
+    from benchmarks.b42.reconcile import reconcile
+    reconcile()
+
+
+def test_b42_aggregate_and_bounds():
+    import csv
+    from benchmarks.b42.report import record, group, S, F
+    rows=[record(i) for i in range(200)]
+    with (S/"aggregate.csv").open() as source:
+        ref=list(csv.DictReader(source))[-1]
+    actual=group("all",rows)
+    assert {k:str(v) for k,v in actual.items()}==ref
+    result,draws=stats.paired(rows)
+    assert json.loads(b.pack(result))==b.load(S/"bounds.json")["1"]
+    with (F/"05_bootstrap.csv").open() as source:
+        assert [list(map(float,row.values())) for row in csv.DictReader(source)]==draws
+    assert len(list(F.glob("*.svg")))==len(list(F.glob("*.png")))==len(list(F.glob("*.csv")))==16

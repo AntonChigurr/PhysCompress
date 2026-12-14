@@ -41,3 +41,7 @@
 ## 2026-12-14 | E3.3
 
 [Registration](E3_3_BENCHMARK_PROTOCOL.md) af58838 preceded the external campaign on the exposed A3 windows. [Measurements](E3_3_RESULTS.md) reproduce all A3 strict bytes. Shuffle with Zstandard 19 narrows the common lossless gap to 16.16%. Verified MXB1 wins the principal size comparison, while verified Athena wins at 0.01% and 0.1%. MXB1 had more selection changes and whole copies. Keep runs 283608 and 300487 outside future unseen validation. No Track A launch.
+
+## 2026-12-14 | E2.4.2-B
+
+[Registration](E2_4_2_B_FINAL_PROTOCOL.md) 52d9276 preceded any independent physics read. [Results](E2_4_2_B_RESULTS.md) cover 40 guarded acquisition blocks, 200,000 events and ten methods. Both original endpoints passed under conditional block assumptions. Strict physical verification covered 12,880,786 pairs. Preserve the 275 changed decisions and one operational memory restart. Exclude the newly exposed runs from future unseen sampling. The million-event proposal remains unexecuted.

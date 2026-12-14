@@ -1,8 +1,12 @@
 # PhysCompress
 
+**[E2.4.2-B results](docs/E2_4_2_B_RESULTS.md)** | [Protocol](docs/E2_4_2_B_FINAL_PROTOCOL.md) | [Evidence](results/e2_4_2_b/) | [Scope](docs/E2_4_2_B_LIMITATIONS.md)
+
+On 200,000 registered ATLAS events across 40 guarded run blocks, MXB1 saved 25.14% against the strongest original lossless control and reduced whole-event fallback by 97.79%. Both lower bounds passed under the registered dependence assumptions. The verified Athena wrapper used more bytes and changed fewer decisions (3 versus 275). These are selected-record results at 1%.
+
 **[E3.3 external benchmark](docs/E3_3_RESULTS.md)** | [All measurements](docs/E3_3_TABLES.md) | [Rate curves](results/e3_3/figures/05-tolerance.png) | [Reproduce](docs/E3_3_REPRODUCIBILITY.md)
 
-On the reused two-run ATLAS corpus, strict MXB1 at 1% stored 20,000 selected events in 1,923,971 bytes. This was 16.16% smaller than the strongest common-container lossless encoding. The verified Athena-based wrapper was smaller at 0.01% and 0.1%. The 40-cluster study remains pending.
+On the reused two-run ATLAS corpus, strict MXB1 at 1% stored 20,000 selected events in 1,923,971 bytes. This was 16.16% smaller than the strongest common-container lossless encoding. The verified Athena-based wrapper was smaller at 0.01% and 0.1%. The later E2.4.2-B study uses a separate 200,000-event sample.
 
 [ATLAS collision pilot](docs/E2_4_1_RESULTS.md) | [Reproduction](docs/E2_4_1_REPRODUCIBILITY.md) | [Figures](results/e2_4_1/figures/)
 

@@ -1,0 +1,8 @@
+# Scope of the result
+
+* The 40 blocks model local acquisition dependence by ordered runs with guards. No fill census or independence proof exists here. Shared calibrations, long periods, trigger changes and size-based eligibility can affect the estimand. Guard distances in run index are not measured time gaps. Confidence statements require the [registered assumptions](E2_4_2_B_CLUSTER_DESIGN.md).
+* One file per block and five windows per file cannot describe all within-run variation. The 55 to 150 MB online stratum, release and four-collection schema restrict transferability. Results do not extend to all PHYSLITE or unsupported accessors. These 40 runs are now exposed.
+* Exact mass words and invariant guarantees permit threshold migrations. MXB1 changed more decisions than all three verified competitors and made more whole copies than Athena and ZFP. The 87 undefined collection masses carry no real-mass claim.
+* The secondary comparisons are conditional exploratory estimates. Complete files use selected-record research containers, with fixed window overhead and shared public decoder definitions. No production ROOT or ATLAS superiority follows. The [earlier comparison](E3_3_RESULTS.md) includes other tolerances and methods and remains unchanged.
+* One operational memory interruption required restart. Peak RSS is sampled. The two timing windows cannot establish hardware-independent throughput. Source files and compressed streams are local or reacquirable, with committed identities, hashes and evidence.
+* This successor did not execute the historical million-event design. No release was started.
