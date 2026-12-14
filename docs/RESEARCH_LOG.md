@@ -45,3 +45,7 @@
 ## 2026-12-14 | E2.4.2-B
 
 [Registration](E2_4_2_B_FINAL_PROTOCOL.md) 52d9276 preceded any independent physics read. [Results](E2_4_2_B_RESULTS.md) cover 40 guarded acquisition blocks, 200,000 events and ten methods. Both original endpoints passed under conditional block assumptions. Strict physical verification covered 12,880,786 pairs. Preserve the 275 changed decisions and one operational memory restart. Exclude the newly exposed runs from future unseen sampling. The million-event proposal remains unexecuted.
+
+## 2026-12-14 | E4
+
+[Studio 1.0.0-rc.1](E4_RELEASE_READINESS.md) integrates registered policy checks, bounded storage, independent verification and selected-record exports. The [raw supplement](E4_HISTORICAL_RAW_SIZE_ACCOUNTING.md) recovered 200 original input hashes without new sampling. The [Windows test report](E4_TEST_REPORT.md) records actual application workflows, memory limits and release gaps. E5 review remains pending.

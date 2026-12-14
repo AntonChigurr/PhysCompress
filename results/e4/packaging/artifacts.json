@@ -1,0 +1,17 @@
+[
+  {
+    "name": "PhysCompressStudio.exe",
+    "bytes": 25990138,
+    "sha256": "6ef1c4e466ab6ab2257c801c4777e5ed4ef64b2009efce57d122e42d78462a49"
+  },
+  {
+    "name": "PhysCompressStudio-1.0.0-rc.1-x64.zip",
+    "bytes": 177908451,
+    "sha256": "c7aca87d28c55f6fb58e5337943556f79730fe0da9a6f1cf63d3d1e90e67a390"
+  },
+  {
+    "name": "PhysCompressStudio-1.0.0-rc.1-x64-Setup.exe",
+    "bytes": 143910147,
+    "sha256": "ef0ba7ab70a7e759f8ce6fc4141a97aa8c65654707c9214d697a60f72507c3f9"
+  }
+]

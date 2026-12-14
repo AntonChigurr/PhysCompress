@@ -1,0 +1,21 @@
+{
+  "native_bytes": 29534632,
+  "raw_bytes": 50601872,
+  "met_bytes": 14600000,
+  "px_fast": 33001584,
+  "strict": 24315658,
+  "native": 34296269,
+  "columns": 33457275,
+  "shuffle": 32480131,
+  "lossless": 32613133,
+  "z19": 29230189,
+  "athena": 25575557,
+  "szRel": 26092933,
+  "zfp": 25874330,
+  "historical_transfer": 8836523756,
+  "source_bytes": 4339422243,
+  "complete_bytes": 24315658,
+  "saved_bytes": 26286214,
+  "ratio": 2.0810406199988503,
+  "reduction_pct": 51.94711768766182
+}

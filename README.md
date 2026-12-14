@@ -1,5 +1,17 @@
 # PhysCompress
 
+## Studio 1.0.0-rc.1 for Windows x64
+
+[English manual](docs/E4_USER_MANUAL.md) | [Русский старт](docs/E4_QUICK_START_RU.md) | [Packaging](docs/E4_PACKAGING.md) | [Checksums](results/e4/packaging/artifacts.json) | [Test report](docs/E4_TEST_REPORT.md) | [Review limits](docs/E4_LIMITATIONS.md)
+
+On the release workstation, open **dist/release-rc1**. Run the unsigned per-user Setup executable or extract the entire portable ZIP and open **PhysCompressStudio.exe**. The local application needs no separate Python or WSL installation. Binaries are local build artifacts, excluded from this repository. This is a release candidate for review.
+
+Press F1, choose **Try offline demo**, then **Compression → Compress and verify**. Read Overview for actual bytes, ratio and savings. Open Decompression for selected JSON or ROOT export. Keep original files for independent verification.
+
+![Studio overview](results/e4/screenshots/01.png)
+
+[Recovered B accounting](docs/E4_HISTORICAL_RAW_SIZE_ACCOUNTING.md) measured 50,601,872 raw selected-record bytes across the original 200,000 events. MXB1 used 24,315,658 complete bytes, a **51.95% reduction** (2.0810 times compression). The 4,339,422,243 bytes of complete input ROOT files are excluded from that denominator. Source-relative certification does not guarantee unchanged cuts.
+
 **[E2.4.2-B results](docs/E2_4_2_B_RESULTS.md)** | [Protocol](docs/E2_4_2_B_FINAL_PROTOCOL.md) | [Evidence](results/e2_4_2_b/) | [Scope](docs/E2_4_2_B_LIMITATIONS.md)
 
 On 200,000 registered ATLAS events across 40 guarded run blocks, MXB1 saved 25.14% against the strongest original lossless control and reduced whole-event fallback by 97.79%. Both lower bounds passed under the registered dependence assumptions. The verified Athena wrapper used more bytes and changed fewer decisions (3 versus 275). These are selected-record results at 1%.
@@ -14,9 +26,9 @@ PhysCompress studies mathematical certificates for preserving observables under 
 
 Given two events indexed by the same finite set, the goal is to bound the change in the Minkowski square of the total four-momentum for every subset. The conditions use the original and reconstructed Gram entries, exact preservation of individual mass shells, and, when needed, a finite absolute-error budget shared across all subsets.
 
-## PhysCompress Studio 0.1.0-alpha
+## Developer launch and historical Studio documentation
 
-Windows x64 desktop for bounded PHYSLITE and canonical datasets. From a checkout with CPython 3.14.10 in PowerShell
+For the current desktop, build the Windows native release first. From a checkout with CPython 3.14.10 in PowerShell
 
 ```powershell
 py -3.14 -m venv .venv
@@ -24,7 +36,7 @@ py -3.14 -m venv .venv
 .\scripts\run_studio.ps1
 ```
 
-[User guide](docs/E3_0_USER_GUIDE.md) | [Windows build](docs/E3_0_BUILD_GUIDE.md) | [Screenshots](results/e3_0/screenshots/) | [Test report](docs/E3_0_TEST_REPORT.md) | [Architecture](docs/E3_0_STUDIO_ARCHITECTURE.md) | [Limits](docs/E3_0_LIMITATIONS.md)
+Historical alpha [user guide](docs/E3_0_USER_GUIDE.md) | [Windows build](docs/E3_0_BUILD_GUIDE.md) | [Screenshots](results/e3_0/screenshots/) | [Test report](docs/E3_0_TEST_REPORT.md) | [Architecture](docs/E3_0_STUDIO_ARCHITECTURE.md) | [Limits](docs/E3_0_LIMITATIONS.md)
 
 ## Verified foundations
 

@@ -1,0 +1,174 @@
+[
+  {
+    "sha256": "0660cc3be48c5127596d9e722e5aef2f45114b1e6c3fdb8e8fc5814d582138c9",
+    "entries": 129415,
+    "producer": {
+      "productionRelease": [
+        "Athena-24.0.21"
+      ],
+      "dataType": [
+        "StreamDAOD_PHYSLITE"
+      ],
+      "runNumbers": [
+        [
+          309674
+        ]
+      ],
+      "inputStream": [
+        "StreamAOD"
+      ],
+      "amiTag": [
+        "r13286_p4910_p6026"
+      ],
+      "conditionsTag": [
+        "CONDBR2-BLKPA-RUN2-09"
+      ],
+      "geometryVersion": [
+        "ATLAS-R2-2016-01-00-01"
+      ]
+    },
+    "policy": "044dedee87502a6abdd1be928f973edf8c600bb70cf318c15ff7ce2eeaa724c0",
+    "uuid": "b87d87d6-bb97-11ee-8ab8-0c041cacbeef",
+    "source_bytes": 1000084895,
+    "status": "Compatible / indexed production group, conditional stored semantics",
+    "mode": "inspect",
+    "wall": 12.127673599985428
+  },
+  {
+    "source_bytes": 1000084895,
+    "source_hash": "0660cc3be48c5127596d9e722e5aef2f45114b1e6c3fdb8e8fc5814d582138c9",
+    "events": 1000,
+    "objects": 10622,
+    "pairs": 66357,
+    "physical": 1000,
+    "status": "Source audit passed",
+    "artifact_sha256": "e63ec6f970f01c52780747115ebe6d39976eba43a29678de4b771666683f7e8b",
+    "coverage": {
+      "decode_s": 0.21010289996047504,
+      "derived": 592,
+      "signed_objects": 144,
+      "arb_s": 1.035658599837916,
+      "max_conversion_mu": 5.945330485701561e-13,
+      "max_conversion_q": 1.0969194184011119e-16,
+      "max_conversion_slope": 7.087512526207398e-15,
+      "max_compression_mu": 0,
+      "max_compression_q": 0.005428161698390962,
+      "max_compression_slope": 0.0009763301476808373,
+      "max_export_mu": 5.945330485701561e-13,
+      "max_export_q": 4.880667839804411e-16,
+      "max_export_slope": 4.672177808467919e-14,
+      "max_total_mu": 0,
+      "max_total_q": 0.005428161698390783,
+      "max_total_slope": 0.0009763301476806542,
+      "max_conversion_pair_abs": 1.231655636671515e-09,
+      "max_conversion_pair_rel": 2.3155662007199784e-13,
+      "max_compression_pair_abs": 29089.412632701155,
+      "max_compression_pair_rel": 0.009961744813743621,
+      "max_export_pair_abs": 4.8842958496219504e-09,
+      "max_export_pair_rel": 3.825991476617674e-13,
+      "max_total_pair_abs": 29089.412632704843,
+      "max_total_pair_rel": 0.009961744813743609,
+      "SS": 64220,
+      "causal": 871,
+      "events": 1000,
+      "objects": 10622,
+      "canonical": 10448,
+      "escaped": 174,
+      "whole": 4,
+      "mixed": 125,
+      "pairs": 66357,
+      "SE": 1953,
+      "signed_pair_s": 0.0678532999008894,
+      "subset_s": 0.028031399910105392,
+      "signed_reserve": 99,
+      "EE": 184,
+      "masks": 2871,
+      "signed_enum": 26,
+      "signed_exact": 4,
+      "signed": 129
+    },
+    "raw_bytes": 272860,
+    "native_bytes": 167584,
+    "complete_bytes": 131663,
+    "elapsed_s": 7.6846217999991495,
+    "peak_MiB": 231.37890625,
+    "encode_s": 1.4972057999984827,
+    "verify_s": 4.633101799990982,
+    "mode": "compress",
+    "wall": 10.851036999985809
+  },
+  {
+    "source_hash": "0660cc3be48c5127596d9e722e5aef2f45114b1e6c3fdb8e8fc5814d582138c9",
+    "events": 1000,
+    "objects": 10622,
+    "pairs": 0,
+    "physical": 0,
+    "status": "Structural integrity only",
+    "artifact_sha256": "e63ec6f970f01c52780747115ebe6d39976eba43a29678de4b771666683f7e8b",
+    "coverage": {
+      "events": 1000,
+      "objects": 10622
+    },
+    "elapsed_s": 0.3439759999746457,
+    "peak_MiB": 141.0625,
+    "mode": "decode",
+    "wall": 1.6836735999968369
+  },
+  {
+    "source_hash": "0660cc3be48c5127596d9e722e5aef2f45114b1e6c3fdb8e8fc5814d582138c9",
+    "events": 1000,
+    "objects": 10622,
+    "pairs": 66357,
+    "physical": 1000,
+    "status": "Source-relative audit passed",
+    "artifact_sha256": "e63ec6f970f01c52780747115ebe6d39976eba43a29678de4b771666683f7e8b",
+    "coverage": {
+      "decode_s": 0.21433669995167293,
+      "derived": 592,
+      "signed_objects": 144,
+      "arb_s": 1.0236753997742198,
+      "max_conversion_mu": 5.945330485701561e-13,
+      "max_conversion_q": 1.0969194184011119e-16,
+      "max_conversion_slope": 7.087512526207398e-15,
+      "max_compression_mu": 0,
+      "max_compression_q": 0.005428161698390962,
+      "max_compression_slope": 0.0009763301476808373,
+      "max_export_mu": 5.945330485701561e-13,
+      "max_export_q": 4.880667839804411e-16,
+      "max_export_slope": 4.672177808467919e-14,
+      "max_total_mu": 0,
+      "max_total_q": 0.005428161698390783,
+      "max_total_slope": 0.0009763301476806542,
+      "max_conversion_pair_abs": 1.231655636671515e-09,
+      "max_conversion_pair_rel": 2.3155662007199784e-13,
+      "max_compression_pair_abs": 29089.412632701155,
+      "max_compression_pair_rel": 0.009961744813743621,
+      "max_export_pair_abs": 4.8842958496219504e-09,
+      "max_export_pair_rel": 3.825991476617674e-13,
+      "max_total_pair_abs": 29089.412632704843,
+      "max_total_pair_rel": 0.009961744813743609,
+      "SS": 64220,
+      "causal": 871,
+      "events": 1000,
+      "objects": 10622,
+      "canonical": 10448,
+      "escaped": 174,
+      "whole": 4,
+      "mixed": 125,
+      "pairs": 66357,
+      "SE": 1953,
+      "signed_pair_s": 0.06947089990717359,
+      "subset_s": 0.028100800176616758,
+      "signed_reserve": 99,
+      "EE": 184,
+      "masks": 2871,
+      "signed_enum": 26,
+      "signed_exact": 4,
+      "signed": 129
+    },
+    "elapsed_s": 5.880950999999186,
+    "peak_MiB": 227.4375,
+    "mode": "external",
+    "wall": 9.029788799991366
+  }
+]

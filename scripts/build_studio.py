@@ -17,13 +17,14 @@ im.save(ico)
 name='PhysCompressStudio'
 dist=base/'dist'
 if (base/'build/windows-release/physcompress.exe').exists():
-    dist=dist/'native'
+    dist=dist/'release-rc1'
 build=base/'build'
 build.mkdir(exist_ok=True)
 version=build/'studio-version.txt'
-version.write_text("""VSVersionInfo(ffi=FixedFileInfo(filevers=(0,1,0,0),prodvers=(0,1,0,0),mask=63,flags=2,OS=262148,fileType=1,subtype=0,date=(0,0)),kids=[StringFileInfo([StringTable('040904B0',[StringStruct('ProductName','PhysCompress Studio'),StringStruct('ProductVersion','0.1.0-alpha'),StringStruct('FileVersion','0.1.0-alpha')])]),VarFileInfo([VarStruct('Translation',[1033,1200])])])""")
+version.write_text("""VSVersionInfo(ffi=FixedFileInfo(filevers=(1,0,0,1),prodvers=(1,0,0,1),mask=63,flags=2,OS=262148,fileType=1,subtype=0,date=(0,0)),kids=[StringFileInfo([StringTable('040904B0',[StringStruct('ProductName','PhysCompress Studio'),StringStruct('ProductVersion','1.0.0-rc.1'),StringStruct('FileVersion','1.0.0-rc.1')])]),VarFileInfo([VarStruct('Translation',[1033,1200])])])""")
 native=build/'windows-release'/'physcompress.exe'
 extra=['--add-binary',str(native)+';.'] if native.is_file() else []
+assert native.is_file()
 py.run([*extra,'--noconfirm','--onedir','--windowed','--name',name,'--icon',str(ico),'--version-file',str(version),
         '--distpath',str(dist),'--workpath',str(build),'--specpath',str(build),
         '--paths',str(base),'--paths',str(base/'python'),'--add-data',str(res)+';studio/resources',
@@ -31,7 +32,7 @@ py.run([*extra,'--noconfirm','--onedir','--windowed','--name',name,'--icon',str(
         '--collect-all','awkward_cpp','--hidden-import','matplotlib.backends.backend_qtagg',
         '--hidden-import','matplotlib.backends.backend_svg',
         '--exclude-module','tkinter','--exclude-module','IPython','--exclude-module','torch',
-        str(base/'studio/app.py')])
+        str(base/'studio/launch.py')])
 out=dist/name/'licenses'
 out.mkdir(exist_ok=True)
 for file in ('requirements-e1.txt','requirements-atlas.txt','requirements-studio.txt'):
@@ -51,3 +52,7 @@ if native.is_file():
     shutil.copytree(base/'cpp'/'licenses',out/'native',dirs_exist_ok=True)
 for file in base.glob('LICENSE*'):
     shutil.copy(file,out)
+
+(out/'inventory.txt').write_text(''.join(sorted(f'{p.name}=={p.version}\n' for p in md.distributions())),encoding='utf8')
+from e4_notices import notices
+notices(out)

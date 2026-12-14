@@ -51,7 +51,7 @@ class Queue(QObject):
             self.running[j['id']]=(j,p,tmp,base,time.monotonic())
             p.finished.connect(lambda code,status,key=j['id']:self.finish(key,code))
             p.errorOccurred.connect(lambda err,key=j['id']:self.launch_error(key,err))
-            args=[] if getattr(sys,'frozen',False) else ['-m','studio.app']
+            args=[] if getattr(sys,'frozen',False) else ['-m','studio.launch' if req.get('release') else 'studio.app']
             p.start(sys.executable,args+['--worker',str(base)])
             self.save()
 
@@ -90,6 +90,12 @@ class Queue(QObject):
             if 'native_seconds' in result:
                 j['timings']={k:result[k] for k in ('native_seconds','python_and_io_seconds','exchange_seconds')}
                 j['log'].append([1,1,'Job timing '+json.dumps(j['timings'])])
+            if j['req']['mode']=='compress' and 'raw_bytes' in result:
+                j['measurement']=result
+            if j['req'].get('release') and j['req']['mode']=='benchmark':
+                j['benchmark']=[{k:x.get(k) for k in ('method','raw_bytes','bytes','encode_s','verify_s','elapsed_s','peak_MiB')} for x in result['table']]
+            if j['req'].get('release') and j['req']['mode'] in ('decode','analysis','external'):
+                j['readback']={k:result.get(k) for k in ('events','objects','pairs','physical','elapsed_s','peak_MiB','artifact_sha256')}
             self.ready.emit(j,result)
         else:
             j['state']='Cancelled' if code==2 and j['state']=='Stopping' else 'Failed'

@@ -1,0 +1,20 @@
+[
+  {
+    "method": "v4_scalar",
+    "format": "PHYC v4",
+    "events": 2,
+    "objects": 2
+  },
+  {
+    "method": "px_fast",
+    "format": "PX5",
+    "events": 2,
+    "objects": 2
+  },
+  {
+    "method": "at1",
+    "format": "shuffle",
+    "events": 5,
+    "objects": 17
+  }
+]
