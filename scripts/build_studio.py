@@ -17,11 +17,11 @@ im.save(ico)
 name='PhysCompressStudio'
 dist=base/'dist'
 if (base/'build/windows-release/physcompress.exe').exists():
-    dist=dist/'release-rc1'
+    dist=dist/'v1'
 build=base/'build'
 build.mkdir(exist_ok=True)
 version=build/'studio-version.txt'
-version.write_text("""VSVersionInfo(ffi=FixedFileInfo(filevers=(1,0,0,1),prodvers=(1,0,0,1),mask=63,flags=2,OS=262148,fileType=1,subtype=0,date=(0,0)),kids=[StringFileInfo([StringTable('040904B0',[StringStruct('ProductName','PhysCompress Studio'),StringStruct('ProductVersion','1.0.0-rc.1'),StringStruct('FileVersion','1.0.0-rc.1')])]),VarFileInfo([VarStruct('Translation',[1033,1200])])])""")
+version.write_text("""VSVersionInfo(ffi=FixedFileInfo(filevers=(1,0,0,0),prodvers=(1,0,0,0),mask=63,flags=0,OS=262148,fileType=1,subtype=0,date=(0,0)),kids=[StringFileInfo([StringTable('040904B0',[StringStruct('ProductName','PhysCompress Studio'),StringStruct('ProductVersion','1.0.0'),StringStruct('FileVersion','1.0.0')])]),VarFileInfo([VarStruct('Translation',[1033,1200])])])""")
 native=build/'windows-release'/'physcompress.exe'
 extra=['--add-binary',str(native)+';.'] if native.is_file() else []
 assert native.is_file()

@@ -5,7 +5,7 @@ from PySide6.QtCore import QUrl,QTimer
 from PySide6.QtGui import QDesktopServices,QShortcut,QKeySequence
 import os,html,uuid,shutil
 
-RELEASE="1.0.0-rc.1"
+RELEASE="1.0.0"
 PROFILES={"strict":"Physics certified   /   MXB1 signed strict","rows":"Lossless   /   Native rows",
           "shuffle":"Lossless   /   Byte shuffle","px_fast":"Canonical JSON   /   PX5 fast",
           "px_scalar":"Canonical JSON   /   PX5 scalar","v4_scalar":"Canonical JSON   /   PHYC v4 scalar",
@@ -25,7 +25,7 @@ class Desktop(Window):
         self.summary_result={}
         super().__init__(home)
         self.setWindowTitle("PhysCompress Studio   /   "+RELEASE)
-        self.menuWidget().setText("   PhysCompress    /    STUDIO                                     1.0.0   RC 1")
+        self.menuWidget().setText("   PhysCompress    /    STUDIO                                     1.0.0")
         self.nav.setFixedWidth(216)
         self.nav.addItem("10    Help and About")
         self.pages.addWidget(QWidget())

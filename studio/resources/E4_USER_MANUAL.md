@@ -1,14 +1,14 @@
-﻿# PhysCompress Studio 1.0.0-rc.1
+# PhysCompress Studio 1.0.0
 
 ## Start on Windows 11 x64
 
-Use the per-user installer or extract the complete portable ZIP to a writable local directory. Run PhysCompressStudio.exe next to its _internal folder. Leave all bundled files together. No Python, compiler, WSL, Lean, administrator rights, account or network connection is needed for local work. The candidate is unsigned. Check its SHA-256 before use. Close the application before uninstalling or moving it.
+Use the per-user installer or extract the complete portable ZIP to a writable local directory. Run PhysCompressStudio.exe next to its _internal folder. Leave all bundled files together. No Python, compiler, WSL, Lean, administrator rights, account or network connection is needed for local work. The software is unsigned. Check its SHA-256 before use. Close the application before uninstalling or moving it.
 
 ### Five-minute offline demonstration
 
 1. Start Studio. Press F1 for Help and About. Click **Try offline demo**. Wait for the source inspection to complete.
 2. Open Compression. Leave 96 events, all four collections, Physics certified and 1%. Choose a new output path with Save as. Click **Compress and verify**.
-3. Read Overview. The complete selected-record serialization is the raw denominator. A negative saving means growth. Save JSON, CSV or HTML from the current MW42 result.
+3. Read Overview. The complete selected-record serialization is the raw denominator. A negative saving means growth. Save JSON, SUMMARY (CSV) or HTML from the current MW42 result.
 4. In Decompression click **Decode and check**. Double-click a row. Export Selected JSON or Selected ROOT to a new path, including the extension. These are reconstructed selected records. The source file is unnecessary for decoding.
 5. With the same source and output selected, open Verification and click **Audit against source**. Then open Physics Analysis and click Analyze. Compare distributions, differences, absolute or relative error and the decision table. Export PNG or SVG and Chart CSV.
 6. In Benchmarks select Current session and Run matched comparison. The first row supplies the comparison denominator. Historical tables have different scopes.
@@ -55,7 +55,7 @@ Strict MW42 analysis accepts outputs up to 1,000 events. For larger jobs create 
 
 Start with one job, four native threads and a 1,536 MiB process target. Guards are sampled, not OS quotas. Leave room for source, temporary windows, assembled output and export. Use local NTFS paths supporting hard links. If a job fails, read Jobs, free space or close other jobs and Retry / resume with the same request. Complete matching windows are verified again before use. Changed scope, output, source or window size starts a separate job. Cancellation takes effect at a checkpoint. Keep partial work in the configured temp folder until recovery is complete. Close all jobs before manually removing abandoned pc- directories. Use one application instance per profile.
 
-Save preferences in Settings. Restore defaults populates the form, then Save applies those choices. Profile data and local paths remain in .physcompress-rc1 in the user home. Uninstalling the application leaves user data intact.
+Save preferences in Settings. Restore defaults populates the form, then Save applies those choices. Profile data and local paths remain in .physcompress-v1 in the user home. Uninstalling the application leaves user data intact.
 
 ![Jobs](../results/e4/screenshots/08.png)
 ![Settings](../results/e4/screenshots/09.png)

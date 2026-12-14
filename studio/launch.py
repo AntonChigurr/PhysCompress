@@ -1,4 +1,4 @@
-﻿import os,sys,json,traceback,time
+import os,sys,json,traceback,time
 from pathlib import Path
 
 def worker(folder):
@@ -35,7 +35,7 @@ def main():
     from PySide6.QtWidgets import QApplication
     from studio.desktop import Desktop
     app=QApplication(sys.argv)
-    home=Path(os.environ.get("PHYS_STUDIO_HOME",Path.home()/".physcompress-rc1"))
+    home=Path(os.environ.get("PHYS_STUDIO_HOME",Path.home()/".physcompress-v1"))
     w=Desktop(home)
     w.show()
     if "--acceptance" in sys.argv:

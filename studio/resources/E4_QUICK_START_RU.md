@@ -1,4 +1,4 @@
-﻿# PhysCompress Studio 1.0.0-rc.1
+# PhysCompress Studio 1.0.0
 
 1. Запустите установщик для текущего пользователя или распакуйте ZIP целиком. Откройте PhysCompressStudio.exe. Для локальной работы не нужны Python и интернет.
 2. Нажмите F1 и выберите **Try offline demo**. Дождитесь проверки примера.
