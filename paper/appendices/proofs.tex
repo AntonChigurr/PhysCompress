@@ -1,0 +1,23 @@
+\section{Extrema and allocation details}\label{app:precision}
+On $u=-a$ the objective becomes
+$(KL e^{-a}+B e^a)e^v+F e^{-a}e^{-v}$.
+On $v=-b$ it becomes
+$(KL e^{-b}+F e^b)e^u+B e^{-b}e^{-u}$.
+For $\alpha e^x+\beta e^{-x}$ with positive coefficients the derivative vanishes at $\frac12\log(\beta/\alpha)$. Clip to the allowed interval by convexity. If only $\alpha$ vanishes take the right endpoint, if only $\beta$ vanishes take the left, and if both vanish the edge is constant. This includes zero-width boxes.
+
+To derive the lower-loss budget, observe that
+\[
+ D-e^{-R}L=D(1-e^{-R})+e^{-R}(D-L)
+ \le DR+2\sum_k d_kA_k .
+\]
+Indeed $d^2-(d-A)_+^2\le2dA$ even when $A>d$. The tangent bound $e^x\ge1+x$ gives
+$B e^{v-u}+F e^{u-v}\ge B+F+(B-F)(v-u)$.
+Together these prove the sufficient inequality. For fixed topology write each positive slope radius as an exponential of a free variable and keep positive log-energy radii in direct coordinates. Disabled slots are fixed to zero. Expanding $U$ gives nonnegative sums of exponentials of affine functions, including constants. Multiplication by any corner exponential preserves that form. Both the upper constraints and the lower-loss expression are therefore convex for nonnegative mass squares. The sum of log radii is affine in transformed slope variables and concave in direct radii. Changing topology or lane ownership is a discrete choice outside this argument.
+\section{Formal correspondence}\label{app:lean}
+The repository's \texttt{PhysCompress} directory contains the following proof entry points. Check their hypotheses before reusing a result.
+\begin{description}
+\item[SignedGeometry.] The \texttt{Signed} results \texttt{shell}, \texttt{inverse}, \texttt{cross} and \texttt{expansion} relate the chart to the bilinear expression. See \texttt{absolute}, \texttt{relative}, \texttt{zero}, \texttt{causal}, \texttt{fixedBound} and \texttt{reserve} for certificate steps. \texttt{SignedWitnesses} gives the cancellation controls.
+\item[MasslessExtrema.] \texttt{null\_bounds}, \texttt{null\_attainment} and \texttt{null\_error\_dominance} separate containment, sharpness and the active side.
+\item[MassiveExtrema.] See \texttt{massive\_physical\_extrema} for box extrema. The tree equivalence is \texttt{MassiveTree.robust\_iff} in \texttt{MassiveTreeCertificate}.
+\item[Allocation.] \texttt{mixed\_improved\_convex} and \texttt{mixed\_objective\_concave} handle the fixed-domain program. Convexity alone gives no feasibility guarantee for positive radii.
+\end{description}

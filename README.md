@@ -1,12 +1,24 @@
 # PhysCompress
 
-## Studio 1.0.0-rc.1 for Windows x64
+PhysCompress compresses selected reconstructed particle records and checks signed invariant mass squared for every subset under a versioned source policy. Exact storage is available when lossy compression is inappropriate.
 
-[English manual](docs/E4_USER_MANUAL.md) | [Русский старт](docs/E4_QUICK_START_RU.md) | [Packaging](docs/E4_PACKAGING.md) | [Checksums](results/e4/packaging/artifacts.json) | [Test report](docs/E4_TEST_REPORT.md) | [Review limits](docs/E4_LIMITATIONS.md)
+**Studio 1.0.0 for Windows x64 is awaiting owner approval.** [Review notes](RELEASE_NOTES.md) · [User manual](docs/E5_USER_MANUAL.md) · [Russian quick start](docs/E5_QUICK_START_RU.md) · [Windows checks](docs/E5_CLEAN_WINDOWS_TEST.md)
 
-On the release workstation, open **dist/release-rc1**. Run the unsigned per-user Setup executable or extract the entire portable ZIP and open **PhysCompressStudio.exe**. The local application needs no separate Python or WSL installation. Binaries are local build artifacts, excluded from this repository. This is a release candidate for review.
+[Read the paper](paper/PhysCompress.pdf) · [Mathematical appendix](paper/appendices/proofs.tex) · [Lean sources](PhysCompress/) · [Scientific audit](docs/E5_SCIENTIFIC_AUDIT.md) · [Reproduction guide](docs/E5_REPRODUCIBILITY.md) · [Figures and data](paper/figures/)
 
-Press F1, choose **Try offline demo**, then **Compression → Compress and verify**. Read Overview for actual bytes, ratio and savings. Open Decompression for selected JSON or ROOT export. Keep original files for independent verification.
+## Install and try the offline example
+
+The reviewed binaries are unsigned and excluded from Git. With the review package, compare Get-FileHash against [SHA256SUMS](results/e5/SHA256SUMS.txt). Run the per-user installer or extract the whole ZIP and launch PhysCompressStudio.exe. Choose **F1 → Try offline demo → Compression → Compress and verify**. Check Overview for complete bytes. Decode the file, then compare against the original in Verification.
+
+| Input or output | Supported scope |
+|---|---|
+| PHYSLITE ROOT | Selected fields only, strict mode requires admitted semantics |
+| MW42 | Exact or verified strict records, decoding, audit and selected JSON or ROOT export |
+| Canonical JSON | Legacy PX5 and PHYC profiles with separate accounting |
+| Arbitrary ROOT, CSV, Parquet, HDF5 | Unsupported as general desktop inputs |
+
+External codecs are research benchmarks outside the desktop application. For scientific use cite Murad Abdullayev, PhysCompress 1.0.0, the exact commit and configuration using [CITATION.cff](CITATION.cff). The project uses the [MIT license](LICENSE). Bundled components carry separate notices.
+
 
 ![Studio overview](results/e4/screenshots/01.png)
 

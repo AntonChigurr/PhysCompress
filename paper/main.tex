@@ -1,0 +1,183 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,graphicx,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newcommand{\fig}[2]{\begin{figure}[!htbp]\centering\includegraphics[width=.95\linewidth,height=.295\textheight,keepaspectratio]{figures/#1.pdf}\caption{#2}\label{f:#1}\end{figure}}
+\newcommand{\eps}{\varepsilon}
+\setlength{\emergencystretch}{2em}
+\title{PhysCompress: Formally Supported Observable-Preserving Compression of Reconstructed High-Energy Physics Data}
+\author{Murad Abdullayev}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Which errors in stored particle coordinates can be tolerated if an analysis may later choose any subset of particles? We express subset invariant mass squared as diagonal and pair terms. For future causal momenta, pair bounds suffice. Signed jet masses permit cancellations, so we combine exact escapes with reference enclosures, explicit subset checks and a sufficient reserve test. Lean 4 supports the mathematical arguments. A separate numerical audit checks decoded records against their sources. Across 200,000 registered ATLAS Open Data events from 40 runs, the 1\% configuration reduced 50,601,872 selected-record bytes to 24,315,658 bytes. This was 16.81\% smaller than the strongest tested lossless control and 4.93\% smaller than verified Athena-based storage. We observed no final contract violations but counted 275 changed diagnostic decisions. Results depend on source semantics, run sampling and tolerance. They do not establish an advantage over production ATLAS storage.
+\end{abstract}
+\section{Introduction}
+A later analysis might form a dijet, a lepton pair or a composite system unknown to the encoder. Controlling coordinate error alone gives little guidance when two nearly parallel directions make their invariant tiny. Checking a few selected resonances leaves every other grouping exposed. Conversely, checking all groupings directly takes exponentially many evaluations.
+
+We study a narrower question than preservation of every analysis result. Given a finite ordered event, we ask for relative control of every subset's signed Minkowski square, with equality at zero. We exploit structure twice. A light-cone chart gives tractable worst-case pair errors over precision boxes. At decoding, signs decide whether pair checks can be summed directly or need an additional certificate. Exact source words can coexist with compressed particles even within one event. We evaluate this combination, including its cost when the sufficient conditions fail.
+\section{Related work and scope}
+ATLAS PHYSLITE distributes reconstructed information for analysis \citep{atlas,y15,y16}. The storage study of \citet{marcon} motivates separating precision reduction from subsequent byte compression. Athena's FloatCompressor rounds mantissas \citep{ath}. ROOT TTrees and RNTuples organize data into columns and storage units with their own metadata \citep{root,nt}. A selected projection cannot measure the cost of all production branches, links and dictionaries.
+
+Zstandard supplies a lossless frame codec \citep{zstd}. SZ3 composes prediction and error-controlled quantization \citep{sz}. ZFP uses block transforms with several numerical modes \citep{zfp}. Their fieldwise settings alone do not resolve invariant cancellation. QPET explicitly targets derived quantities \citep{qpet}. Its scalar test here does not encode a varying event's entire family of subset constraints. BOA Constrictor explores learned lossless coding \citep{boa,archive}, for which standalone model costs matter. Our contribution is the combination of a particular universal invariant contract, a geometric precision model and a mixed exact representation with decoded checks. We make no priority claim for observable-aware compression in general.
+\fig{architecture}{Information flow for the selected projection. Exact mass and auxiliary information accompany the coordinate lanes.}
+\section{Geometry of the contract}
+Use signature $(+,-,-,-)$, energy units GeV and a finite index set $I$. Write $\mu_i=p_i^2$ (possibly negative), $C_{ij}=2p_i\cdot p_j$ and $M_S=(\sum_{i\in S}p_i)^2$. A hat denotes the decoded quantity and $\Delta$ denotes decoded minus source. We require
+\[
+ |\Delta M_S|\le\eps |M_S|\quad(S\subseteq I),\qquad
+ |\Delta C_{ij}|\le\eps |C_{ij}|\quad(i<j).
+\]
+The second test is imposed separately. At zero either test demands equality. Mass words and derived mass rules are fixed. A negative $M_S$ has no real square-root mass. Even at positive $M_S$ the controlled quantity is its square.
+\subsection{Canonical coordinates}
+For $q=E+p_z>0$ put $s=(p_x,p_y)/q$. The unique inverse at fixed $\mu$ is
+\[
+ p_T^{\rm vec}=qs,\quad E=\tfrac12[q(1+\|s\|^2)+\mu/q],\quad
+ p_z=\tfrac12[q(1-\|s\|^2)-\mu/q].
+\]
+Indeed $(E-p_z)q=\mu+q^2\|s\|^2$ fixes the difference as well as the sum. Multiplication gives the stated shell. For two chart points $(q,s,\mu),(r,t,\nu)$,
+\[
+ C=qr\|s-t\|^2+\mu r/q+\nu q/r .
+\]
+To see this, expand $(E-p_z)r+q(E'-p'_z)-2qr s\cdot t$. The algebra needs nonzero denominators. Positivity is essential for the bounds below. The backward null ray $(E,0,0,-E)$ lies outside this chart.
+\begin{proposition}[Causal reduction]
+For nonnegative diagonals and pair terms with unchanged diagonals, the pair tests imply every subset test. For null objects the two families of tests are equivalent.
+\end{proposition}
+\begin{proof}
+Bilinearity gives the signed identity
+$M_S=\sum_{i\in S}\mu_i+\sum_{i<j\in S}C_{ij}$.
+Apply the triangle inequality to its difference and use $\sum C_{ij}\le M_S$. For null objects a two-element subset has square exactly $C_{ij}$. For massive objects the same subset can have a larger reference, so the converse argument fails.
+\end{proof}
+\section{Robust precision design}
+Consider independent log-coordinate perturbations $u,v$ of $q,r$ with $|u|\le a$, $|v|\le b$. In direction $k=1,2$ let $d_k=|s_k-t_k|$ and let $A_k$ sum the two slope-error radii. Define
+\[
+ D=\sum d_k^2,\quad L=\sum(d_k-A_k)_+^2,\quad
+ U=\sum(d_k+A_k)^2,\quad K=qr,\quad R=a+b .
+\]
+Each difference moves over a full interval. Projecting zero onto it minimizes the square and moving away maximizes it. Coordinate independence attains both sums. For additive tree errors the common path cancels, leaving the sum of radii on the symmetric difference of the paths. Pairwise attainability needs no simultaneous extremizer for all pairs.
+\begin{proposition}[Sharp box tests]
+For null particles the exact range endpoints are $Ke^{-R}L$ and $Ke^RU$. The upper deviation is the larger. For $\mu,\nu\ge0$ put $B=\mu r/q$, $F=\nu q/r$ and
+\[
+ f_h(u,v)=Kh e^{u+v}+B e^{v-u}+F e^{u-v}.
+\]
+The maximum is the largest corner value of $f_U$. The minimum is the smaller of the minima of $f_L$ on $u=-a$ and $v=-b$.
+\end{proposition}
+\begin{proof}
+The null expression separates. Since $U+L\ge2D$ coordinatewise and $U\ge L$, $e^RU+e^{-R}L$ is nondecreasing for $R\ge0$ and at least $2D$. For massive pairs the angular coefficient is positive. Separate convexity bounds $f_U$ by the largest corner. Decreasing both arguments equally preserves the last two terms and cannot increase the first, until a lower edge is reached. Appendix~\ref{app:precision} evaluates those edges.
+\end{proof}
+Thus comparing both extrema to $(1\pm\eps)C$ is necessary and sufficient over this box. For a collinear null pair the upper test forces zero difference uncertainty. The statement concerns the full uncertainty set, which can be more conservative than a particular rounded decode.
+\subsection{Convex sufficient allocation}
+Enforce the upper corner tests and the following sufficient lower-loss budget:
+\[
+ 2K\sum_k d_k A_k+(KD+|B-F|)R\le\eps C .
+\]
+The proof and variable domains appear in Appendix~\ref{app:precision}. Maximizing the sum of log radii on enabled slots rewards multiplicative precision volume. This surrogate ignores symbol frequencies, byte alignment and escape costs. The executable uses candidate search and verification. There is no claim that it solves an exact minimum-file problem.
+\section{Signed events and mixed ownership}
+A signed jet can have $\mu<0$. Even an exactly preserved negative diagonal can cancel a changing cross term. Let $p=(1,0,0,0)$ move to
+$p'=(1000001,2000,0,0)/999999$ and hold $h=(1,2,z,0)$ fixed. Both versions of $p$ square to one. Here $h^2=-3-z^2$, $C=2$ and $\Delta C=-7996/999999$. This passes a 1\% pair test. Yet $(p+h)^2=-z^2$, so the subset fails at zero and its relative error diverges as nonzero $z$ tends to zero. Exact escape of $h$ alone cannot solve the problem.
+
+\begin{proposition}[Signed certificate]
+Suppose $|\Delta\mu_i|\le d_i^*$ and $|\Delta C_{ij}|\le b_{ij}$. Then
+\[
+ |\Delta M_S|\le H_S=\sum_{i\in S}d_i^*+\sum_{i<j\in S}b_{ij}.
+\]
+If $M_S\in[l,h]$, $H_S\le\eps\max(0,l,-h)$ suffices for relative control. An enclosure crossing zero gives no positive allowance.
+\end{proposition}
+\begin{proof}
+Apply the triangle inequality to the signed expansion. The distance of the enclosure from zero lower bounds $|M_S|$. A zero budget forces exact agreement. Direct equality can also be proved when individual error bounds are loose.
+\end{proof}
+An exact object has zero diagonal error. Two exact objects have zero pair error. Across a mixed edge the difference is $2\Delta p\cdot h$, bounded in magnitude by twice the sum of componentwise absolute products. Mixed edges therefore remain in the audit.
+
+For small signed events (at most eight objects), test nontrivial moving subsets directly, discharging fixed subsets and singletons by identity. For larger events define $T=\sum_i(-\mu_i)_+$. Require nonnegative fixed pair terms and $|\Delta C_{ij}|\le\eps(C_{ij}-T)$ for every moving edge, with positive $\eps$ and unchanged diagonals. In any subset containing a moving edge the sum of its moving terms minus $T$ is a lower bound for $M_S$. Summing the edge budgets subtracts $T$ at least once. This proves sufficiency even with several negative diagonals. It can reject valid decodes, including events whose positive diagonals would cover the deficit. Exact whole-event storage gives equality independently of sign.
+\fig{certificate}{Decoded decision paths. A numerical failure cannot be converted to a positive certificate by omitting a pair.}
+\section{Compression and verification}
+The producer policy converts admitted records to vectors, retains native masses and partitions objects into supported and exact lanes. The native PX5 candidate encodes the supported geometry. The search can halve its trial tolerance across four attempts and promote objects in failing events, first selectively and then through the remaining active records. These are numerical heuristics. The source-relative gate retains the original tolerance, $q'/q\in[1/1.01,1.01]$ and absolute slope changes at most $0.001$ for the principal setting. A failed certificate calls for exact preservation or rejection. An unknown producer cannot acquire a physical interpretation from a byte copy.
+
+\subsection{MXB1 blocks and MW42 framing}
+Event keys, collection counts and original ordering define ordinals. A bitmap assigns each ordinal to one lane. A rank operation counts preceding escapes, avoiding a second permutation. Reason codes, MET terms, original non-muon mass words, escaped coordinate triples and length-delimited PX5 columns travel with the block. When the mass column is elided, the decoder rebuilds it from the policy and mass stream with specified rounding. The encoder checks reconstruction before elision. Lengths, padding, ownership, checksum and exhaustion checks protect framing. A checksum does not authenticate origin. MW42 carries the blocks as a stream. Decoding needs the format and policy rules but no original coordinates. A separate comparison with the original is indispensable to source-relative claims.
+
+\subsection{Where the proof ends}
+The Lean 4 development contains 425 named theorems and 797 kernel reports including auxiliary declarations. Appendix~\ref{app:lean} connects the mathematical statements to the source. This count includes intermediate results. It measures neither independent discoveries nor verified lines of application code. The Python and C++ paths, floating-point conversions, parser, producer semantics and experiments remain outside the end-to-end formal proof.
+
+The independent auditor reconstructs decoded and original records, checks keys, ordinals, boundaries, masses and auxiliary words and tests pairs and universal certificates. Arb enclosure checks use increased precision (160 and 320 bits) where needed. Inconclusive required comparisons cannot pass by rounding the threshold. Independence here concerns checking actual output separately from candidate selection. Shared source assumptions, common library defects and upstream reconstruction errors remain possible.
+\section{Experimental methods}
+\subsection{Stored semantics and accounting}
+We use CERN records 80000 and 80001 \citep{y15,y16}. The admitted Athena 24.0.21 policy binds the observed schema, production metadata and accessors. Electrons, photons, muons and jets retain collection order. Native Float32 transverse momentum in MeV, pseudorapidity and azimuth in radians are distinguished from derived chart coordinates. Stored masses retain their exact bits. Muons use the accessor constant 105.6583715 MeV. A negative jet mass word denotes negative squared magnitude under the admitted interpretation and energy-domain guards. No claim extends these rules to arbitrary production tags or complete calibration lineage.
+
+The selected raw layout uses 32 bytes per event, 29,534,632 native object bytes and 14,600,000 MET bytes. File totals include reconstruction state and framing. Historical transfers of 8,836,523,756 application bytes included screening and reacquisition. The 40 unique ROOT files occupied 4,339,422,243 bytes and contained additional information. Neither number is a compression denominator.
+\subsection{Design and controls}
+A historical 1,000-event corpus supported parameter selection. An exposed two-file, 20,000-event comparison supplies the tolerance sweep only. Stress tests used 42 projected examples through 64 initial objects, including mixed and nearly collinear events. All five principal strict routes passed. A separate signed suite produced 70 acceptances and 28 rejections among 98 controls, including seven negative-cross and seven reserve cases.
+
+For the registered 200,000-event experiment we partitioned sorted indexed runs within year into quintets, excluded exposed neighborhoods and reserved both outer runs as guards. Seeded hash ranking within the remaining frame screened up to three candidate files per block in the online 55--150 MB stratum. Each of 20 blocks per year supplied a distinct admitted run and file, with five frozen windows of 1,000 entries. The two years contributed 634,454 and 1,232,378 objects respectively. Guard runs limit adjacency but incomplete public run-to-fill mappings prevent proving independence. This design differs from the unexecuted million-event proposal.
+
+Each window received ten frozen configurations. Primary controls were historical PX5 and four exact layouts. Secondary controls included shuffle plus Zstandard level 19, Athena release 24.0.21 at 14 bits, SZ3 3.4.0 REL $10^{-5}$ and ZFP 1.0.1 via zfpy 1.0.1.post0 at accuracies $(5,0.00005,0.00005)$ for the three native fields. External numerical candidates were decoded, screened, locally repaired with exact records and audited again. Their totals include repair metadata and protection of 28,617 negative jets. The wrapper is our implementation. These are neither native-only guarantees nor the deployed ATLAS variable policy.
+\section{Results}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Configuration & Complete bytes & Saving by MXB1 & Whole copies\\
+\midrule
+Native rows &34,296,269&29.1012\%&---\\
+Native columns &33,457,275&27.3233\%&---\\
+MW42 exact &32,613,133&25.4421\%&---\\
+Primary shuffle &32,480,131&25.1368\%&---\\
+Shuffle level 19 &29,230,189&16.8132\%&---\\
+\midrule
+Historical PX5 &33,001,584&26.3197\%&79,375\\
+Verified SZ3 &26,092,933&6.8113\%&2,281\\
+Verified ZFP &25,874,330&6.0240\%&95\\
+Verified Athena &25,575,557&4.9262\%&288\\
+Strict MXB1 &24,315,658&---&1,757\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each saving is one minus the ratio to the indicated total. Exact controls recover all source words by design. Comparing these sizes measures the cost of different contracts. MXB1 saves 26,286,214 of 50,601,872 raw bytes (ratio 2.08104062, reduction 51.94711769\%). All 2,000 configurations completed. Timing repeats are excluded.
+\fig{raw}{Decimal storage for the same selected information before coding and after strict coding.}
+\fig{complete}{Complete container totals over 200 registered windows. The strongest exact secondary control changes the descriptive comparison.}
+\subsection{Physical outcomes}
+Of 1,866,832 objects, 1,820,359 used canonical storage and 46,473 escaped. There were 21,409 mixed events. We checked 12,299,546 supported pairs, 440,824 mixed pairs and 140,416 exact pairs (12,880,786 total). Maximum relative cross error was 0.99999791\%. The 176,834 causal events and 23,166 signed events exhausted the sample. Signed proofs comprised 16,112 reserve cases, 5,297 enumerations covering 521,936 masks and 1,757 whole copies. We observed no lost events or objects, stored mass violations, unresolved required checks or final physical violations.
+\fig{fallback}{Reduction in whole copies relative to historical PX5 by block.}
+A small cross-term error can still change analysis decisions. Across four diagnostics applied to 200,000 events each, 175 transverse-momentum, 39 pseudorapidity, 23 proximity and 38 mass decisions changed. These 275 decisions need not concern distinct events. The mass selection had 19 entries and 19 exits, invisible in the net yield. Athena, ZFP and SZ3 changed 3, 6 and 21 decisions respectively. Real full-collection masses were undefined for 87 negative squares on each side. Maximum absolute changes included 24.355 GeV in transverse momentum and 11.451 GeV in pair mass.
+\fig{errors}{Binned absolute pair-mass errors from the source-relative audit. Observable-specific domains matter when reading the tails.}
+\fig{selection}{Entries plus exits by selection. Each cut has 200,000 defined decisions per method.}
+\subsection{Conditional paired inference}
+Pool bytes across blocks before taking ratios. For each of 10,000 paired draws resample 20 blocks with replacement within each year, holding methods together. Recompute the minimum of the four primary exact totals in each draw. For whole fallback use historical PX5 as denominator. The 250th smallest draw gives each one-sided 97.5\% lower bound.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Endpoint & Estimate & Lower & Required lower\\\midrule
+Primary saving &25.136823\%&24.736986\%&$>2\%$\\
+Fallback reduction &97.786457\%&97.412762\%&$>50\%$\\\bottomrule
+\end{tabular}
+\end{center}
+Both inequalities hold under the guarded-block model. Primary savings ranged from 20.9061\% to 28.6269\% by block. Merging chronological quartets gave descriptive lower values of 24.5873\% and 97.3184\%. Dependence beyond these groups or nonexchangeability can invalidate inference. Without the model the estimates remain descriptive. Neither windows nor events count as independent replicates.
+\fig{blocks}{Primary savings by guarded acquisition block. Equal event counts imply unequal byte weights.}
+\fig{bootstrap}{Paired resampling with fixed year allocation. Secondary contrasts do not replace registered endpoints.}
+\clearpage
+\subsection{Rate and distortion on the exposed corpus}
+On the separate 20,000-event sweep, MXB1 used 6.05\% and 2.77\% more space than verified Athena at 0.01\% and 0.1\%. It used 2.02\%, 5.29\% and 12.86\% less at 0.5\%, 1\% and 5\%. These five settings cannot locate an exact crossover. Neither actual error nor repair incidence need match at the same requested tolerance.
+\fig{rate}{Reused two-file corpus only. Each point includes the wrapper and required repairs.}
+\fig{athena}{Signed size saving relative to verified FloatCompressor-based storage on the same sweep. Negative values favor Athena.}
+At 1\% the exposed sample used 1,923,971 MXB1 bytes. Selected ROOT 6.42.00 RNTuple LZMA used 2,133,882 exact bytes at a different storage granularity. QPET's scalar proxy (revision a80e686 with SZ3) with verification and repair used 2,037,842 bytes. The standalone BOA transfer test (pretrained CMS model v1.2.1 on CPU) repeatedly charged model state (93,095,700 of 97,773,462 bytes across twenty units). That accounting cannot predict a shared-model service.
+\clearpage
+\subsection{Computational cost}
+One XRootD reader and up to five single-threaded WSL workers ran on a Ryzen 7 7840HS with 16 GB RAM. On the registered sample MXB1 candidate encoding took 334.76 worker seconds versus 0.91 for Athena, 1.44 for ZFP and 1.93 for SZ3. MXB1 decoding took 35.62 s and final auditing 950.72 s. External screening followed by final verification increased their total times above MXB1's 1,321.09 s. Avoid interpreting that protocol cost as a native codec speed advantage.
+\fig{runtime}{Summed method stages on unique windows. External verification includes a separate candidate screen.}
+\fig{pareto}{Observed size and method time. Larger symbols identify nondominated points within each class, with PX5 alone in its class. A faster point need not offer the same guarantees.}
+Execution sessions took 2,983.76 wall seconds including overlap and recovery. A PX5 memory guard interrupted execution after 180 windows. Resumption verified prior digests and finished the remaining 20. Sampled summed RSS peaked at 6.260 GB. Sampling can miss spikes and summed counters can double-count shared pages. This is no guaranteed memory ceiling.
+\clearpage
+\section{Limitations and conclusion}
+The mathematical advantage of causal signs is that a single pair budget can serve every subset containing that pair. Signed cancellation removes this property. Exact lanes and selective enumeration recover useful scope at a cost in proof time and storage. The observations support a particular lossy operating point on a restricted stored projection. They cannot establish lossless superiority, a production storage improvement, or equivalence of downstream analyses. In particular, a threshold-sensitive analysis should validate its own selections or retain exact records. Tighter requested precision, lower latency requirements and a preference for fewer whole copies can all favor alternatives.
+
+The statistical unit is conditional on the indexed population and acquisition safeguards. A larger experiment would still need defensible acquisition mappings. The original million-event design remains unexecuted. Nothing in the source-relative audit verifies detector truth or transports the producer policy to other releases.
+\section{Data, software and reproducibility}
+The public data are ATLAS Open Data \citep{atlas,y15,y16}. This is an independent analysis. Source code, proofs, registrations, failures, window records and analysis scripts are available at \url{https://github.com/AntonChigurr/PhysCompress}. \par Scientific snapshot: \texttt{8504beab203beff39c779bd3ee6efe9f8e26caf7}.
+\par Registration: \texttt{52d9276f44d7c5dd184316359e8587f37db775a2}.
+The E5 supplement supplies a digest inventory and a recomputed summary. From the publication checkout use the environment in \texttt{docs/E5\_REPRODUCIBILITY.md}, then run \texttt{scripts/e5\_audit.py} and \texttt{scripts/e5\_figures.py}. The offline path recomputes aggregates without fetching physical data. Replaying compression additionally needs the registered files and native software. Original containers remain local. Reacquisition of these data is replication on exposed events.
+\appendix
+\input{appendices/proofs}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

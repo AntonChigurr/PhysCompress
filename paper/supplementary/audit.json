@@ -1,0 +1,84 @@
+{
+  "checks": {
+    "athena": {
+      "changes": {
+        "close04": 1,
+        "eta25": 1,
+        "mass90": 0,
+        "pt25": 1
+      },
+      "masks": 572361,
+      "pairs": 12880786,
+      "whole": 288
+    },
+    "strict": {
+      "changes": {
+        "close04": 23,
+        "eta25": 39,
+        "mass90": 38,
+        "pt25": 175
+      },
+      "masks": 521936,
+      "pairs": 12880786,
+      "whole": 1757
+    },
+    "szRel": {
+      "changes": {
+        "close04": 2,
+        "eta25": 1,
+        "mass90": 6,
+        "pt25": 12
+      },
+      "masks": 566733,
+      "pairs": 12880786,
+      "whole": 2281
+    },
+    "zfp": {
+      "changes": {
+        "close04": 3,
+        "eta25": 1,
+        "mass90": 1,
+        "pt25": 1
+      },
+      "masks": 576101,
+      "pairs": 12880786,
+      "whole": 95
+    }
+  },
+  "configurations": 2000,
+  "events": 200000,
+  "measurements": {
+    "athena": 25575557,
+    "columns": 33457275,
+    "complete_bytes": 24315658,
+    "historical_transfer": 8836523756,
+    "lossless": 32613133,
+    "met_bytes": 14600000,
+    "native": 34296269,
+    "native_bytes": 29534632,
+    "px_fast": 33001584,
+    "ratio": 2.0810406199988503,
+    "raw_bytes": 50601872,
+    "reduction_pct": 51.94711768766182,
+    "saved_bytes": 26286214,
+    "shuffle": 32480131,
+    "source_bytes": 4339422243,
+    "strict": 24315658,
+    "szRel": 26092933,
+    "z19": 29230189,
+    "zfp": 25874330
+  },
+  "rate_points": 25,
+  "savings": {
+    "athena": 4.926184012336465,
+    "columns": 27.32325630225414,
+    "lossless": 25.4421278691624,
+    "native": 29.10115674681698,
+    "px_fast": 26.319724532010348,
+    "shuffle": 25.13682287796192,
+    "strict": 0.0,
+    "szRel": 6.811327036328185,
+    "z19": 16.81320295260492,
+    "zfp": 6.024009124100993
+  }
+}

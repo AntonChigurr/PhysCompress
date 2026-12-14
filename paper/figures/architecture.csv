@@ -1,0 +1,13 @@
+step,title,detail
+1,1   Select,"IDs, groups, MET
+Float32 source words"
+2,2   Map,"Positive light cone
+Signed words bypass"
+3,3   Encode,"PX5 candidates
+Exact escape stream"
+4,4   Frame,"MI42 within MW42
+Policy and checksum"
+5,5   Decode,"Read actual bytes
+Restore ordinal order"
+6,6   Audit,"Compare to source
+Publish only on pass"

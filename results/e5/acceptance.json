@@ -1,0 +1,26 @@
+{
+  "run": "49259657548",
+  "installed": 14,
+  "artifacts": [
+    {
+      "name": "PhysCompressStudio.exe",
+      "bytes": 20819789,
+      "sha256": "290155806ac7716bfdccc6d78605f53bd55a741b5a5c8f1f445f24c163552757"
+    },
+    {
+      "name": "PhysCompressStudio-1.0.0-x64.zip",
+      "bytes": 138189688,
+      "sha256": "ad308a814722091b5fbdf03c0a8a7ada173b3d5fb83e951592f9d85b50ef2934"
+    },
+    {
+      "name": "PhysCompressStudio-1.0.0-x64-Setup.exe",
+      "bytes": 113717022,
+      "sha256": "fbe411e4b97a07dfe46c0ea24c350e700b5f1e4ebbe2a7648ebe45625a4fab49"
+    }
+  ],
+  "files": 2004,
+  "image": "20261207.335.1",
+  "uninstall": 0,
+  "sha": "8b5f122555c09575baa30ae10c228bdc703783a7",
+  "portable": 14
+}
