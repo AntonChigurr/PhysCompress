@@ -10,7 +10,7 @@ $env:PATH="$env:SystemRoot\System32;$env:SystemRoot"
 $env:QT_QPA_PLATFORM="offscreen"
 $env:QT_QPA_FONTDIR="$env:SystemRoot\Fonts"
 foreach($k in 'PYTHONHOME','PYTHONPATH','QT_PLUGIN_PATH','QML2_IMPORT_PATH','PHYSCOMPRESS_NATIVE'){
-    [Environment]::SetEnvironmentVariable($k,$null,'Process')
+    Remove-Item -LiteralPath "Env:$k" -ErrorAction SilentlyContinue
 }
 $root=(New-Item -ItemType Directory qa).FullName
 Set-Content -Encoding ascii -Path "$root\offline.json" -Value '{}'
@@ -44,3 +44,4 @@ Start-Sleep -Seconds 4
 if ($remove.ExitCode -or (Test-Path "$target\PhysCompressStudio.exe") -or (Test-Path HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\PhysCompressStudio1_is1)){throw 'Uninstall failure'}
 @{sha=$env:GITHUB_SHA;run=$env:GITHUB_RUN_ID;image=$env:ImageVersion;files=$files.Count;portable=14;installed=14;uninstall=$remove.ExitCode;artifacts=$manifest}|ConvertTo-Json -Depth 5|Set-Content acceptance.json
 Get-Content acceptance.json
+
